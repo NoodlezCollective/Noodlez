@@ -1,7 +1,100 @@
 # Winback v3 weekly catch-up campaigns: Week 1 draft preparation
 
 Date: 28 Dec 2026 (UTC) · Klaviyo account QWzdRr (TheSculpStore), confirmed before the only write attempt.
-Status: **BLOCKED at step 1 (segment creation).** No segments, templates or campaigns were created. Nothing is scheduled or sent. No personal data in this file.
+Status (first attempt, superseded by section 0): **BLOCKED at step 1 (segment creation).** No segments, templates or campaigns were created. Nothing is scheduled or sent. No personal data in this file.
+
+> **Superseded status (kept below as history):** the "BLOCKED" status in sections 1–9 below is from the first attempt. The current state is in section 0.
+
+## 0. Second pass, 28 Dec 2026: current state (supersedes sections 1, 4, 6 and 9 where they conflict)
+
+Status: **3 W1 segments + 3 DRAFT campaigns created and QA'd. Nothing is scheduled or sent.** Every write was preceded by `get_account_details` = QWzdRr / TheSculpStore. Winback v2 and v3 flows, the original Winback templates (SzBUvU, XeE22Y, SAdayg, flow copies SGLUE4/TSbKxU/TfaGVh, backups UkRMQD/R7HyhX/WN6u6P) and the December calendar artifact were not touched.
+
+### 0.1 Objects created
+
+| Object | ID | Notes |
+|---|---|---|
+| Segment "WB3 catch-up W1 — Base (orders 29 Oct–5 Nov)" | UjJM8F | 237 profiles (28 Dec 06:45 UTC) |
+| Segment "WB3 catch-up W1 — Bras (orders 29 Oct–5 Nov)" | U8tghn | 62 |
+| Segment "WB3 catch-up W1 — Shapewear (orders 29 Oct–5 Nov)" | TTaKhy | 134 |
+| Template clone "WB3 catch-up — Bras" (from SGLUE4) | T9vsb2 | campaign copy XeJfgb |
+| Template clone "WB3 catch-up — Shapewear" (from TSbKxU) | Ys9Qm5 | campaign copy WUddSB |
+| Template clone "WB3 catch-up — Mixed" (from TfaGVh) | SgACwd | campaign copy XmXKNs |
+| Campaign "Winback v3 catch-up – W1 – Bras" | 01MAXPQNY08SV6DQH79SVBE45E | msg 01MAXPQP1YX1SHBCKCTBK9AN0S, incl. U8tghn; excl. UcpjR4, SJPazY |
+| Campaign "Winback v3 catch-up – W1 – Shapewear" | 01MAXPQXDXZ9QQHB56VH0ZDNZA | msg 01MAXPQXGK3DDXN9JNZ908HKVD, incl. TTaKhy; excl. U8tghn, UcpjR4, SJPazY |
+| Campaign "Winback v3 catch-up – W1 – Mixed" | 01MAXPR5BQ9Z16W4X7NHRCA5FF | msg 01MAXPR5FX8M3B2ZBG28DW0SZP, incl. UjJM8F; excl. U8tghn, TTaKhy, UcpjR4, SJPazY |
+| Temporary test segment Vzi8my | deleted after QA | used only for the equivalence/diagnostic counts below |
+
+All three campaigns were re-read: status **draft**, stored static send time 2027-01-04T10:00:00Z (= 10:00 Europe/London; campaign timezone Europe/London), Smart Sending on (`throttle-for-campaigns-and-flows`, same as the regular campaigns), from/reply-to TheSculpStore &lt;info@thesculpstore.com&gt;, Klaviyo auto-UTM **off** (links carry hard-coded UTMs, `utm_campaign=winback_v3_catchup`). Subjects/previews exactly as approved.
+
+### 0.2 Segment definitions (as saved)
+Each segment = the section 3 definition with two changes:
+1. **Sunset group** replaced by one OR group: `Sunset Suppressed` equals false OR not set (UcpjR4 cannot be referenced inside a segment). UcpjR4 is still excluded at campaign level.
+2. **AfterSell hold list SJPazY** is accepted inside segments (group "not in SJPazY") and is also excluded at campaign level.
+3. **Qualifying order condition (new finding, see 0.4):** "Placed Order in [29 Oct 02:55:53, 5 Nov 02:55:53) UTC" now uses `measurement: sum` (of order value) `> 5` instead of `count ≥ 1 where $value > 5`.
+
+### 0.3 Sunset equivalence (counts only)
+Compared actual membership of the replacement rule against UcpjR4, both directions, on the temporary segment:
+- Replacement rule ("false OR not set"): 7,038 profiles. UcpjR4: 1,995 (all 1,995 IDs paged and de-duplicated).
+- Intersection 0 and union 9,033 = all profiles (7,038 + 1,995).
+- Result: in both 0 · only UcpjR4 1,995 · only replacement 7,038 · in neither 0. **The replacement is the exact complement of UcpjR4**, so it yields the same eligible audience as "not in UcpjR4".
+
+### 0.4 Finding: `$value` event filter matches nothing in segment conditions
+Tested on the temporary segment, same window (29 Oct–5 Nov), Placed Order (XteH8d):
+
+| Condition | Profiles |
+|---|---|
+| count ≥ 1 (no event filter) | 453 |
+| count ≥ 1 where `Item Count` > 0 | 453 (numeric event filters work) |
+| count ≥ 1 where `$value` > 5 | **0** |
+| count ≥ 1 where `$value` > 0 | **0** |
+| count ≥ 1 where `value` > 5 | 0 |
+| **sum (order value) > 5** | **432** (the other 21 have a window order-value total ≤ £5) |
+
+So a `$value` filter inside a **segment** `profile-metric` condition silently matches no events. This is why the W1 segments first showed 0. Fixed for W1 by using `sum > 5`. Approximation: a customer with only several ≤ £5 orders summing over £5 in the week would qualify; exchanges are £0, so this is unlikely in practice.
+
+**Implication outside this task (not changed, needs review):** the same `metric_filters: [{"property":"$value",…}]` pattern is used in live/draft **flow profile filters** (e.g. Cross Sell XS1 additional filter "no order ≤ £5 in last 45 days", Total Discounts/value exchange rule, and the Winback v3 profile filter "no order > £5 since flow start"). Whether flow filters evaluate `$value` differently from segments has **not** been tested. If they behave like segments, "count = 0 where $value ≤ 5" is always true, i.e. the exchange exclusion would never exclude anyone, and the Winback v3 "> £5 since start" exit would never fire. Do not describe the exchange protection as verified until this is tested against historical profiles in the flow context.
+
+### 0.5 Branch counts vs estimate (≈231: 69/129/33)
+| Branch | Segment | Effective audience after campaign exclusions |
+|---|---|---|
+| Bras | U8tghn 62 | 62 |
+| Shapewear | TTaKhy 134 | 134 (overlap with Bras = 0, checked by ID) |
+| Mixed | UjJM8F 237 | 41 (= 237 − 62 − 134) |
+| **Total** | | **237** (estimate 231) |
+Bras/Shapewear/Mixed are mutually exclusive by construction (campaign exclusions) and the ID check found no Bras/Shapewear overlap. Final numbers will move: sunset, AfterSell, 1-day recent-email and repeat-order conditions are dynamic. Re-check counts on send day.
+
+### 0.6 Pricing decision
+- Shopify sells in several markets and currencies (GBP, EUR, AUD, NZD). Country does not reliably determine currency (presentment currency is set per order).
+- The automatic discounts (multi-buy 10/15/20/25% and "Buy 2, get 1 free" on selected bras) were found to have no market restriction. `draftOrderCalculate` confirmed: GB 3 bras £69.90, GB 2 bodysuits £62.92, GB bra+bodysuit £62.92; IE 3 bras €91.90 (BXGY applied), IE bra+bodysuit €82.72 (10% applied); AU 3 bras A$142 (BXGY applied). (An NZ check could not be run: the Shopify connector needed re-authentication mid-session.)
+- Campaigns have no order event, so the flow's `{% if event.extra.shipping_address.country_code == 'GB' and event.extra.presentment_currency == 'GBP' %}` price blocks could never be shown reliably. **Decision: no-price version for everyone.** All price blocks (individual prices and "3 for £69.90" / "2 for £62.92" boxes) were removed from the three clones. Offer copy without prices ("Buy 2, Get 1 Free" on selected bras; multi-buy 10/15/20/25%) is kept because it applies in every market.
+- To re-confirm on send day: both automatic discounts still active (end dates were not re-checked in this pass).
+
+### 0.7 Template QA (clones T9vsb2 / Ys9Qm5 / SgACwd and campaign copies)
+| Check | Result |
+|---|---|
+| `utm_campaign=winback_v3_catchup` | Bras 11, Shapewear 5, Mixed 9 (same counts as originals); 0 old `winback_v3` values left |
+| Conditional/event tags | 0 left; no prices (£) in any clone |
+| Render (`render_email_template`, campaign copies) | OK; unsubscribe, manage-preferences and web-view tags present |
+| Links + images (23 unique URLs, curl, 2 s apart) | 23 × HTTP 200 |
+| Product names | Posture Support, Max Control, Seamless Underwire, Strapless Shapewear Bodysuit, Butt Lift Gym Leggings: product pages return 200. Product status in Shopify not re-checked in this pass (connector needs sign-in). |
+| Delivery promises / "new" | none |
+| Mobile 375 px (Playwright, DPR 1) | no horizontal overflow (scrollWidth 375), 0 broken images. PNGs: `qa-2026-12-28/catchup_W1_bras_375.png`, `…_shapewear_375.png`, `…_mixed_375.png` |
+| Visual note for Cheryl | Bras email "Max Control" card uses the image file `sculpstore-max-control-high-impact-sports-bra.png`, which in the 375 px render looks like a nude underwired-style bra rather than a sports bra. Please confirm it is the right product shot. |
+| Gmail tests to Cheryl's approved test inbox (context first_name "Cheryl") | Bras XeJfgb job 8294a22dd6974d1d86d58d54b58d57a7 · Shapewear WUddSB job f9b848c9974045b395fea1c6f784b97a · Mixed XmXKNs job 32db0d77ad9143d59b5d3702081e3067 (queued). Inbox rendering to be checked by Cheryl. |
+
+### 0.8 January calendar
+A January plan already exists (artifact "SCULP January emails", 12 emails, pending approval), so no new calendar file was written and the existing artifacts were not edited. Klaviyo has no January campaigns other than these three drafts. Conflicts with the 7 catch-up Mondays (4 Jan–15 Feb, 10:00):
+- **18 Jan (Mon, Blue Monday 10:00) = same day as catch-up W3. Direct conflict.**
+- Adjacent days (< 1 day gap): 3 Jan (Sun 18:00) and 5 Jan (Tue 10:00) around W1 on 4 Jan; 12 Jan (Tue) after W2 on 11 Jan; 26 Jan (Tue) after W4 on 25 Jan.
+Rule proposed: no other campaign on a catch-up day; ≥ 1 clear day between a catch-up and any regular campaign to the same customers (or exclude the catch-up recipients from the adjacent regular campaign).
+
+### 0.9 Decisions needed
+1. Move Blue Monday (18 Jan) or catch-up W3; handle the 3/5/12/26 Jan adjacency (move, or exclude catch-up recipients from those sends).
+2. Accept `sum > 5` as the "qualifying order over £5" rule for catch-up segments.
+3. Approve testing (read-only) whether the `$value` filters in live Cross Sell and draft Winback v3 flow filters work; they may be silently ineffective.
+4. Confirm the Max Control image.
+5. Approval to schedule W1 (not done). Before scheduling: refresh counts, confirm discounts active, check SJPazY membership is current, check no other campaign is within a day.
+
 
 ## 1. Outcome
 

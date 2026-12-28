@@ -1,0 +1,328 @@
+{
+ "captured_at_utc": "2026-12-28",
+ "account": "QWzdRr / TheSculpStore",
+ "note": "Backup before setting action 116526562 to manual",
+ "get_flow_SL2sGn": {
+  "result": {
+   "data": {
+    "type": "flow",
+    "id": "SL2sGn",
+    "attributes": {
+     "name": "Cross-sell v2",
+     "status": "live",
+     "archived": false,
+     "created": "2026-09-05T12:54:42+00:00",
+     "updated": "2026-11-11T09:03:48+00:00",
+     "trigger_type": "Metric",
+     "definition": {
+      "triggers": [
+       {
+        "type": "metric",
+        "id": "QTUrUx",
+        "trigger_filter": null
+       }
+      ],
+      "profile_filter": {
+       "condition_groups": [
+        {
+         "conditions": [
+          {
+           "type": "profile-metric",
+           "metric_id": "XteH8d",
+           "measurement": "count",
+           "measurement_filter": {
+            "type": "numeric",
+            "operator": "equals",
+            "value": 0
+           },
+           "timeframe_filter": {
+            "type": "date",
+            "operator": "flow-start"
+           },
+           "metric_filters": null
+          }
+         ]
+        },
+        {
+         "conditions": [
+          {
+           "type": "profile-metric",
+           "metric_id": "QTUrUx",
+           "measurement": "count",
+           "measurement_filter": {
+            "type": "numeric",
+            "operator": "equals",
+            "value": 0
+           },
+           "timeframe_filter": {
+            "type": "date",
+            "operator": "after",
+            "date": "2026-11-13T00:00:00+00:00"
+           },
+           "metric_filters": null
+          }
+         ]
+        }
+       ]
+      },
+      "actions": [
+       {
+        "id": "116526561",
+        "type": "time-delay",
+        "data": {
+         "unit": "days",
+         "value": 21,
+         "secondary_value": null,
+         "timezone": "profile"
+        },
+        "links": {
+         "next": "116526562"
+        }
+       },
+       {
+        "id": "116526562",
+        "type": "send-email",
+        "data": {
+         "message": {
+          "from_email": "info@thesculpstore.com",
+          "from_label": "TheSculpStore",
+          "reply_to_email": "info@thesculpstore.com",
+          "cc_email": null,
+          "bcc_email": null,
+          "subject_line": "Complete the set",
+          "preview_text": "What goes with what.",
+          "template_id": "UtWCtb",
+          "smart_sending_enabled": true,
+          "transactional": false,
+          "add_tracking_params": true,
+          "custom_tracking_params": [
+           {
+            "param": "utm_source",
+            "value": "Klaviyo"
+           },
+           {
+            "param": "utm_medium",
+            "value": "{message_type}"
+           },
+           {
+            "param": "utm_campaign",
+            "value": "cross-sell"
+           }
+          ],
+          "additional_filters": {
+           "condition_groups": [
+            {
+             "conditions": [
+              {
+               "type": "profile-group-membership",
+               "is_member": false,
+               "group_ids": [
+                "SJPazY"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          "name": "PP2 — Complete the set",
+          "id": "UyskcR"
+         },
+         "status": "live"
+        },
+        "links": {
+         "next": "124162586"
+        }
+       },
+       {
+        "id": "124162586",
+        "type": "send-email",
+        "data": {
+         "message": {
+          "from_email": "info@thesculpstore.com",
+          "from_label": "TheSculpStore",
+          "reply_to_email": "info@thesculpstore.com",
+          "cc_email": null,
+          "bcc_email": null,
+          "subject_line": "Complete the set",
+          "preview_text": "What goes with what.",
+          "template_id": "WRb4G3",
+          "smart_sending_enabled": true,
+          "transactional": false,
+          "add_tracking_params": true,
+          "custom_tracking_params": [
+           {
+            "param": "utm_source",
+            "value": "Klaviyo"
+           },
+           {
+            "param": "utm_medium",
+            "value": "{message_type}"
+           },
+           {
+            "param": "utm_campaign",
+            "value": "cross-sell"
+           }
+          ],
+          "additional_filters": null,
+          "name": "PP2 — Second colour — TEST.",
+          "id": "V4Kbby"
+         },
+         "status": "draft"
+        },
+        "links": {
+         "next": null
+        }
+       }
+      ],
+      "entry_action_id": "116526561"
+     }
+    }
+   }
+  }
+ },
+ "get_flow_action": {
+  "116526561": {
+   "result": {
+    "data": {
+     "type": "flow-action",
+     "id": "116526561",
+     "attributes": {
+      "created": "2026-09-05T12:54:42+00:00",
+      "updated": "2026-09-05T12:54:42+00:00",
+      "definition": {
+       "id": "116526561",
+       "type": "time-delay",
+       "data": {
+        "unit": "days",
+        "value": 21,
+        "secondary_value": null,
+        "timezone": "profile"
+       },
+       "links": {
+        "next": "116526562"
+       }
+      }
+     }
+    }
+   }
+  },
+  "116526562": {
+   "result": {
+    "data": {
+     "type": "flow-action",
+     "id": "116526562",
+     "attributes": {
+      "created": "2026-09-05T12:54:42+00:00",
+      "updated": "2026-09-06T02:39:19+00:00",
+      "definition": {
+       "id": "116526562",
+       "type": "send-email",
+       "data": {
+        "message": {
+         "from_email": "info@thesculpstore.com",
+         "from_label": "TheSculpStore",
+         "reply_to_email": "info@thesculpstore.com",
+         "cc_email": null,
+         "bcc_email": null,
+         "subject_line": "Complete the set",
+         "preview_text": "What goes with what.",
+         "template_id": "UtWCtb",
+         "smart_sending_enabled": true,
+         "transactional": false,
+         "add_tracking_params": true,
+         "custom_tracking_params": [
+          {
+           "param": "utm_source",
+           "value": "Klaviyo"
+          },
+          {
+           "param": "utm_medium",
+           "value": "{message_type}"
+          },
+          {
+           "param": "utm_campaign",
+           "value": "cross-sell"
+          }
+         ],
+         "additional_filters": {
+          "condition_groups": [
+           {
+            "conditions": [
+             {
+              "type": "profile-group-membership",
+              "is_member": false,
+              "group_ids": [
+               "SJPazY"
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         "name": "PP2 — Complete the set",
+         "id": "UyskcR"
+        },
+        "status": "live"
+       },
+       "links": {
+        "next": "124162586"
+       }
+      }
+     }
+    }
+   }
+  },
+  "124162586": {
+   "result": {
+    "data": {
+     "type": "flow-action",
+     "id": "124162586",
+     "attributes": {
+      "created": "2026-11-09T00:25:32+00:00",
+      "updated": "2026-11-09T00:26:04+00:00",
+      "definition": {
+       "id": "124162586",
+       "type": "send-email",
+       "data": {
+        "message": {
+         "from_email": "info@thesculpstore.com",
+         "from_label": "TheSculpStore",
+         "reply_to_email": "info@thesculpstore.com",
+         "cc_email": null,
+         "bcc_email": null,
+         "subject_line": "Complete the set",
+         "preview_text": "What goes with what.",
+         "template_id": "WRb4G3",
+         "smart_sending_enabled": true,
+         "transactional": false,
+         "add_tracking_params": true,
+         "custom_tracking_params": [
+          {
+           "param": "utm_source",
+           "value": "Klaviyo"
+          },
+          {
+           "param": "utm_medium",
+           "value": "{message_type}"
+          },
+          {
+           "param": "utm_campaign",
+           "value": "cross-sell"
+          }
+         ],
+         "additional_filters": null,
+         "name": "PP2 — Second colour — TEST.",
+         "id": "V4Kbby"
+        },
+        "status": "draft"
+       },
+       "links": {
+        "next": null
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

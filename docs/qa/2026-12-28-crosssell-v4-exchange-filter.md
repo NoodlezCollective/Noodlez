@@ -156,3 +156,22 @@ To roll back only the exchange rules and keep the hold list, set XS1 `additional
 - `saved_config_evaluation.txt`: output of the evaluator on the saved JSON.
 - `overlap.py`, `complete_the_set_overlap.txt`: v4 and SL2sGn overlap analysis.
 - `verification_diff.txt`: before/after diff, excluding filters and timestamps.
+
+## 11. Update (28 Dec, later): is rule Y verified? **No. Rules X and Y are NOT verified and probably do not work.**
+Full evidence: `docs/qa/2026-12-28-total-discounts-and-cutover-tests.md`.
+- **Total Discounts is evaluated numerically.** The section 6 risk is closed. TEST segments on real December orders matched the numeric predictions (TD ≥ 20: 159 vs 158; TD < 20: 1,158 vs 1,157; TD ≥ 50: 29 vs 29 with an identical profile set). The string-comparison predictions (397 / 916 / 215) were clearly rejected.
+- **But per-event `$value` metric filters match nothing in Klaviyo segments.**
+  - The full rule Y (TD ≥ 20 AND `$value` ≤ 30) returned 0 against 53 expected.
+  - `$value` ≤ 30 alone returned 0 against 105.
+  - The `sum` measurement and Total Discounts filters work.
+- If flows behave like segments (same condition schema; not provable through the API), the count is always 0. **Rule X and rule Y would then pass every profile, and XS1 exchange protection excludes nobody.**
+  - The failure is safe: no genuine customer is wrongly excluded.
+  - But the "~15 removals a month" and the "20 of the 16–24 Dec entries" in sections 4–5 will **not** happen.
+  - Group Z (AfterSell hold list SJPazY) is unaffected.
+- The statement in section 6 that "Rule X ($value is numeric) still removes the £0 exchanges" is **withdrawn**.
+- Exchange protection must **not** be described as verified.
+- Prepared alternative (not applied; needs a flow-level simulation and approval): replace groups X and Y with one OR group. The JSON is in the new doc, section 2:
+  - [Placed Order with TD ≥ 20, count = 0 in the last 45 days] **OR** [sum of value of Placed Orders with TD ≥ 20 in the last 45 days > £30].
+  - Verified as a segment on real data (53 = 53 expected).
+- Cross-sell v4 `YyJFb4` was **not** modified.
+- Complete the Set `SL2sGn`: PP2 (116526562) was set to **Manual** after confirming 0 pending recipients (0 sends 4–28 Dec). The flow now reads `manual`, and the draft TEST action and the 13-Nov gate are preserved. Backups: `docs/klaviyo-backups/2026-12-28/SL2sGn_before_manual.json` and `SL2sGn_after_manual.json`. The section 7 duplicate risk is removed even if the gate is ever edited, as long as PP2 stays Manual.
