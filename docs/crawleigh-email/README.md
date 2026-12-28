@@ -7,6 +7,8 @@ These files are the permanent reference for future Crawleigh email work.
 | [AUDIENCE_QUALIFICATION_STANDARD.md](AUDIENCE_QUALIFICATION_STANDARD.md) | **Mandatory** audience rules for every Crawleigh campaign: current purchase intent, standing exclusions, the send-day refresh and the website trust gate. |
 | [campaign-09-audit-2026-12-28.md](campaign-09-audit-2026-12-28.md) | Campaign 09 audience history and findings, the website audit, the HOLD decision, a 30-day flow audit and landing-page alternatives. |
 | [flow-audit-2026-12-28.md](flow-audit-2026-12-28.md) | Audit of 5 flows (setup, copy, links, performance) and the corrections it recommends. |
+| [EMAIL_QA_STANDARD.md](EMAIL_QA_STANDARD.md) | **Mandatory** QA checks for every email before it goes live: claims, links and availability, currency, recent-buyer targeting, gender branching, saved-config read-back, mobile. |
+| [implementation-2026-12-28.md](implementation-2026-12-28.md) | Live template changes made on 28 Dec 2026, with verification, the browse exclusion analysis, monitoring dates and open items. |
 
 Rules for anyone editing these files:
 - Aggregate figures only. Never add profile IDs, email addresses or other customer data.
