@@ -1,0 +1,45 @@
+{
+  "captured_utc": "2026-12-28",
+  "definition": {
+    "data": {
+      "message": {
+        "add_tracking_params": true,
+        "additional_filters": null,
+        "bcc_email": null,
+        "cc_email": null,
+        "custom_tracking_params": [
+          {
+            "param": "utm_source",
+            "value": "Klaviyo"
+          },
+          {
+            "param": "utm_medium",
+            "value": "{message_type}"
+          },
+          {
+            "param": "utm_campaign",
+            "value": "abandoned-checkout"
+          }
+        ],
+        "from_email": "info@thesculpstore.com",
+        "from_label": "TheSculpStore",
+        "id": "VG3kWn",
+        "name": "AC3 — Abandoned checkout 46h — £5 off SCULP5",
+        "preview_text": "",
+        "reply_to_email": "info@thesculpstore.com",
+        "smart_sending_enabled": false,
+        "subject_line": "{% if person|lookup:'$country' == 'Ireland' %}€5{% elif person|lookup:'$country' == 'New Zealand' %}NZ$10{% elif person|lookup:'$country' == 'Australia' %}A$10{% else %}£5{% endif %} off your basket",
+        "template_id": "XutesR",
+        "transactional": false
+      },
+      "status": "live"
+    },
+    "id": "124529840",
+    "links": {
+      "next": null
+    },
+    "type": "send-email"
+  },
+  "flow_action_id": "124529840",
+  "flow_id": "QVLK3y"
+}

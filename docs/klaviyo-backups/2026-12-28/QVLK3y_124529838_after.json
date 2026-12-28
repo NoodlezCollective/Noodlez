@@ -1,0 +1,60 @@
+{
+  "captured_utc": "2026-12-28",
+  "definition": {
+    "data": {
+      "message": {
+        "add_tracking_params": true,
+        "additional_filters": {
+          "condition_groups": [
+            {
+              "conditions": [
+                {
+                  "group_ids": [
+                    "SJPazY"
+                  ],
+                  "is_member": false,
+                  "type": "profile-group-membership"
+                }
+              ]
+            }
+          ]
+        },
+        "bcc_email": null,
+        "cc_email": null,
+        "custom_tracking_params": [
+          {
+            "param": "utm_source",
+            "value": "Klaviyo"
+          },
+          {
+            "param": "utm_medium",
+            "value": "{message_type}"
+          },
+          {
+            "param": "utm_campaign",
+            "value": "abandoned-checkout"
+          }
+        ],
+        "from_email": "info@thesculpstore.com",
+        "from_label": "TheSculpStore",
+        "id": "Y7uh5u",
+        "name": "AC2 — Abandoned checkout 22h — Your checkout is saved v5",
+        "preview_text": "Everything you picked is still in your checkout.",
+        "reply_to_email": "info@thesculpstore.com",
+        "smart_sending_enabled": false,
+        "subject_line": "Your checkout is saved",
+        "template_id": "RRUJTp",
+        "transactional": false
+      },
+      "status": "live"
+    },
+    "id": "124529838",
+    "links": {
+      "next": "124529839"
+    },
+    "type": "send-email"
+  },
+  "flow_action_id": "124529838",
+  "flow_id": "QVLK3y",
+  "note": "Re-read from Klaviyo API after update_flow_action on 2026-12-28; all other fields identical to re-read."
+}

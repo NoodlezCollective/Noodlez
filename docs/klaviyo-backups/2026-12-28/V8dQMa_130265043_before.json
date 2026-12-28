@@ -1,0 +1,32 @@
+{
+  "captured_utc": "2026-12-28",
+  "definition": {
+    "data": {
+      "message": {
+        "add_tracking_params": false,
+        "additional_filters": null,
+        "bcc_email": null,
+        "cc_email": null,
+        "custom_tracking_params": null,
+        "from_email": "info@thesculpstore.com",
+        "from_label": "TheSculpStore",
+        "id": "QUm39z",
+        "name": "WB3-B — Bras (60d)",
+        "preview_text": "Buy 2 selected bras, get the third free.",
+        "reply_to_email": "info@thesculpstore.com",
+        "smart_sending_enabled": true,
+        "subject_line": "One on. One in the wash. One spare.",
+        "template_id": "SGLUE4",
+        "transactional": false
+      },
+      "status": "draft"
+    },
+    "id": "130265043",
+    "links": {
+      "next": null
+    },
+    "type": "send-email"
+  },
+  "flow_action_id": "130265043",
+  "flow_id": "V8dQMa"
+}

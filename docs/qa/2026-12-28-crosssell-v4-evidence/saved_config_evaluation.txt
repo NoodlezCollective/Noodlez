@@ -1,0 +1,29 @@
+additional_filters evaluated: {"condition_groups": [{"conditions": [{"type": "profile-metric", "metric_id": "XteH8d", "measurement": "count", "measurement_filter": {"type": "numeric", "operator": "equals", "value": 0}, "timeframe_filter": {"type": "date", "operator": "in-the-last", "unit": "day", "quantity": 45}, "metric_filters": [{"property": "$value", "filter": {"type": "numeric", "operator": "less-than-or-equal", "value": 5}}]}]}, {"conditions": [{"type": "profile-metric", "metric_id": "XteH8d", "measurement": "count", "measurement_filter": {"type": "numeric", "operator": "equals", "value": 0}, "timeframe_filter": {"type": "date", "operator": "in-the-last", "unit": "day", "quantity": 45}, "metric_filters": [{"property": "Total Discounts", "filter": {"type": "numeric", "operator": "greater-than-or-equal", "value": 20}}, {"property": "$value", "filter": {"type": "numeric", "operator": "less-than-or-equal", "value": 30}}]}]}, {"conditions": [{"type": "profile-group-membership", "is_member": false, "group_ids": ["SJPazY"]}]}]}
+deliveries 7000 range 2026-07-31 2026-12-24 PO max 2026-12-28 00:07:58+00:00
+STEADY STATE (30d re-entry, whole history): baseline XS1 recipients 6367 removed by additional_filters 51 Counter({'ex0': 27, 'topup': 16, 'gen': 8})
+ removals by failing group(s) (0=X $value<=5, 1=Y disc>=20&val<=30, 2=Z SJPazY): {(0, 1): 29, (1,): 16, (2,): 6}
+ genuine-delivery removals: 8
+   delivery 2026-09-16 triggering orders (cls, days rel to delivery, value, disc): []
+   delivery 2026-10-03 triggering orders (cls, days rel to delivery, value, disc): [('topup', -0.0, 10.0, 38.94)]
+   delivery 2026-10-19 triggering orders (cls, days rel to delivery, value, disc): []
+   delivery 2026-10-20 triggering orders (cls, days rel to delivery, value, disc): []
+   delivery 2026-10-23 triggering orders (cls, days rel to delivery, value, disc): []
+   delivery 2026-10-31 triggering orders (cls, days rel to delivery, value, disc): [('topup', -11.8, 21.96, 101.88)]
+   delivery 2026-11-06 triggering orders (cls, days rel to delivery, value, disc): []
+   delivery 2026-11-09 triggering orders (cls, days rel to delivery, value, disc): []
+ removals triggered ONLY by genuine orders (wrongful): 0
+ genuine orders (all history) that match a rule: {}
+ monthly (by delivery month):
+   2026-07 {'recv_base': 3}
+   2026-08 {'recv_base': 109, 'removed_ex0': 1}
+   2026-09 {'recv_base': 958, 'removed_topup': 1, 'removed_gen': 1}
+   2026-10 {'recv_base': 2255, 'removed_gen': 5, 'removed_topup': 5, 'removed_ex0': 8}
+   2026-11 {'recv_base': 1744, 'removed_ex0': 7, 'removed_topup': 8, 'removed_gen': 2}
+   2026-12 {'recv_base': 1298, 'removed_ex0': 11, 'removed_topup': 2}
+FIRST 30 DAYS AFTER A FLOW START (proxy start dates):
+  start 2026-09-16 : exchange/top-up deliveries that WOULD get XS1 with no filter: first-month 22 vs steady-state 5 | removed by filter first-month 24 Counter({'ex0': 11, 'topup': 11, 'gen': 2}) steady 7 | exch still receiving after filter first-month 0 steady 0
+  start 2026-10-16 : exchange/top-up deliveries that WOULD get XS1 with no filter: first-month 56 vs steady-state 14 | removed by filter first-month 60 Counter({'ex0': 34, 'topup': 20, 'gen': 6}) steady 20 | exch still receiving after filter first-month 2 steady 0
+  start 2026-11-16 : exchange/top-up deliveries that WOULD get XS1 with no filter: first-month 61 vs steady-state 16 | removed by filter first-month 59 Counter({'ex0': 46, 'topup': 13}) steady 15 | exch still receiving after filter first-month 2 steady 1
+ACTUAL v4 (entries since 2026-12-16): 511 entries passing flow filter at send (sends due 2026-12-30 00:09:13+00:00 ->2027-01-07 21:45:06+00:00; order data only to 2026-12-28 ) removed 20 Counter({'ex0': 17, 'topup': 3})
+RECONCILE: genuine deliveries with a <=£5 order within 45d before..send (raw, old definition): 181 already excluded by live "no order since flow start": 178 remaining 3
+  send-time window [S-45,S]: 180 already excluded 178 remaining 2

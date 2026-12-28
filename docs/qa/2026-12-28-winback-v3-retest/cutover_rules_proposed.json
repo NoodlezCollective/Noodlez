@@ -1,0 +1,203 @@
+{
+ "T": "2026-12-29T03:00:00+00:00",
+ "v2_new_group": {
+  "conditions": [
+   {
+    "type": "profile-metric",
+    "metric_id": "XteH8d",
+    "measurement": "count",
+    "measurement_filter": {
+     "type": "numeric",
+     "operator": "equals",
+     "value": 0
+    },
+    "timeframe_filter": {
+     "type": "date",
+     "operator": "after",
+     "date": "2026-12-29T03:00:00+00:00"
+    },
+    "metric_filters": null
+   }
+  ]
+ },
+ "v3_new_group": {
+  "conditions": [
+   {
+    "type": "profile-metric",
+    "metric_id": "XteH8d",
+    "measurement": "count",
+    "measurement_filter": {
+     "type": "numeric",
+     "operator": "greater-than-or-equal",
+     "value": 1
+    },
+    "timeframe_filter": {
+     "type": "date",
+     "operator": "after",
+     "date": "2026-12-29T03:00:00+00:00"
+    },
+    "metric_filters": [
+     {
+      "property": "$value",
+      "filter": {
+       "type": "numeric",
+       "operator": "greater-than",
+       "value": 5
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "v2_alternative_group": {
+  "conditions": [
+   {
+    "type": "profile-metric",
+    "metric_id": "XteH8d",
+    "measurement": "count",
+    "measurement_filter": {
+     "type": "numeric",
+     "operator": "equals",
+     "value": 0
+    },
+    "timeframe_filter": {
+     "type": "date",
+     "operator": "after",
+     "date": "2026-12-29T03:00:00+00:00"
+    },
+    "metric_filters": [
+     {
+      "property": "$value",
+      "filter": {
+       "type": "numeric",
+       "operator": "greater-than",
+       "value": 5
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "v2_profile_filter_after": {
+  "condition_groups": [
+   {
+    "conditions": [
+     {
+      "type": "profile-group-membership",
+      "is_member": false,
+      "group_ids": [
+       "UcpjR4"
+      ]
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-metric",
+      "metric_id": "XteH8d",
+      "measurement": "count",
+      "measurement_filter": {
+       "type": "numeric",
+       "operator": "equals",
+       "value": 0
+      },
+      "timeframe_filter": {
+       "type": "date",
+       "operator": "after",
+       "date": "2026-12-29T03:00:00+00:00"
+      },
+      "metric_filters": null
+     }
+    ]
+   }
+  ]
+ },
+ "v3_profile_filter_after": {
+  "condition_groups": [
+   {
+    "conditions": [
+     {
+      "type": "profile-group-membership",
+      "is_member": false,
+      "group_ids": [
+       "UcpjR4"
+      ]
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-marketing-consent",
+      "consent": {
+       "channel": "email",
+       "can_receive_marketing": true,
+       "consent_status": {
+        "subscription": "subscribed",
+        "filters": null
+       }
+      }
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-metric",
+      "metric_id": "XteH8d",
+      "measurement": "count",
+      "measurement_filter": {
+       "type": "numeric",
+       "operator": "equals",
+       "value": 0
+      },
+      "timeframe_filter": {
+       "type": "date",
+       "operator": "flow-start"
+      },
+      "metric_filters": [
+       {
+        "property": "$value",
+        "filter": {
+         "type": "numeric",
+         "operator": "greater-than",
+         "value": 5
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-metric",
+      "metric_id": "XteH8d",
+      "measurement": "count",
+      "measurement_filter": {
+       "type": "numeric",
+       "operator": "greater-than-or-equal",
+       "value": 1
+      },
+      "timeframe_filter": {
+       "type": "date",
+       "operator": "after",
+       "date": "2026-12-29T03:00:00+00:00"
+      },
+      "metric_filters": [
+       {
+        "property": "$value",
+        "filter": {
+         "type": "numeric",
+         "operator": "greater-than",
+         "value": 5
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

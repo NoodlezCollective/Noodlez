@@ -1,0 +1,45 @@
+{
+  "captured_utc": "2026-12-28",
+  "definition": {
+    "data": {
+      "message": {
+        "add_tracking_params": true,
+        "additional_filters": null,
+        "bcc_email": null,
+        "cc_email": null,
+        "custom_tracking_params": [
+          {
+            "param": "utm_source",
+            "value": "Klaviyo"
+          },
+          {
+            "param": "utm_medium",
+            "value": "{message_type}"
+          },
+          {
+            "param": "utm_campaign",
+            "value": "added-to-cart"
+          }
+        ],
+        "from_email": "info@thesculpstore.com",
+        "from_label": "TheSculpStore",
+        "id": "TKNwV4",
+        "name": "ATC1 — Added to cart 4h",
+        "preview_text": "We've saved it for you — no need to start again.",
+        "reply_to_email": "info@thesculpstore.com",
+        "smart_sending_enabled": true,
+        "subject_line": "Still in your bag",
+        "template_id": "QT7mmb",
+        "transactional": false
+      },
+      "status": "live"
+    },
+    "id": "116525689",
+    "links": {
+      "next": "116525691"
+    },
+    "type": "send-email"
+  },
+  "flow_action_id": "116525689",
+  "flow_id": "Wbft4a"
+}

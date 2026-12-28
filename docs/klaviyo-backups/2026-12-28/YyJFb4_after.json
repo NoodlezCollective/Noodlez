@@ -1,0 +1,434 @@
+{
+ "_captured_utc": "2026-12-28 (after update_flow_action)",
+ "_account": "QWzdRr / TheSculpStore",
+ "responses": {
+  "get_flow(YyJFb4,definition)": {
+   "result": {
+    "data": {
+     "type": "flow",
+     "id": "YyJFb4",
+     "attributes": {
+      "name": "Cross-sell v4 — Make it a set of three (DRAFT — awaiting approval)",
+      "status": "live",
+      "archived": false,
+      "created": "2026-12-16T04:07:58+00:00",
+      "updated": "2026-12-16T04:37:23+00:00",
+      "trigger_type": "Metric",
+      "definition": {
+       "triggers": [
+        {
+         "type": "metric",
+         "id": "QTUrUx",
+         "trigger_filter": null
+        }
+       ],
+       "profile_filter": {
+        "condition_groups": [
+         {
+          "conditions": [
+           {
+            "type": "profile-metric",
+            "metric_id": "XteH8d",
+            "measurement": "count",
+            "measurement_filter": {
+             "type": "numeric",
+             "operator": "equals",
+             "value": 0
+            },
+            "timeframe_filter": {
+             "type": "date",
+             "operator": "flow-start"
+            },
+            "metric_filters": null
+           }
+          ]
+         },
+         {
+          "conditions": [
+           {
+            "type": "profile-group-membership",
+            "is_member": false,
+            "group_ids": [
+             "UcpjR4"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "actions": [
+        {
+         "id": "129040593",
+         "type": "time-delay",
+         "data": {
+          "unit": "days",
+          "value": 14,
+          "secondary_value": null,
+          "timezone": "profile"
+         },
+         "links": {
+          "next": "129040594"
+         }
+        },
+        {
+         "id": "129040594",
+         "type": "send-email",
+         "data": {
+          "message": {
+           "from_email": "info@thesculpstore.com",
+           "from_label": "TheSculpStore",
+           "reply_to_email": "info@thesculpstore.com",
+           "cc_email": null,
+           "bcc_email": null,
+           "subject_line": "Make it a set of three",
+           "preview_text": "Buy 2, get 1 free on selected bras. Mix styles, colours and sizes.",
+           "template_id": "W9hK3W",
+           "smart_sending_enabled": true,
+           "transactional": false,
+           "add_tracking_params": true,
+           "custom_tracking_params": [
+            {
+             "param": "utm_source",
+             "value": "Klaviyo"
+            },
+            {
+             "param": "utm_medium",
+             "value": "{message_type}"
+            },
+            {
+             "param": "utm_campaign",
+             "value": "cross-sell"
+            }
+           ],
+           "additional_filters": {
+            "condition_groups": [
+             {
+              "conditions": [
+               {
+                "type": "profile-metric",
+                "metric_id": "XteH8d",
+                "measurement": "count",
+                "measurement_filter": {
+                 "type": "numeric",
+                 "operator": "equals",
+                 "value": 0
+                },
+                "timeframe_filter": {
+                 "type": "date",
+                 "operator": "in-the-last",
+                 "unit": "day",
+                 "quantity": 45
+                },
+                "metric_filters": [
+                 {
+                  "property": "$value",
+                  "filter": {
+                   "type": "numeric",
+                   "operator": "less-than-or-equal",
+                   "value": 5
+                  }
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "conditions": [
+               {
+                "type": "profile-metric",
+                "metric_id": "XteH8d",
+                "measurement": "count",
+                "measurement_filter": {
+                 "type": "numeric",
+                 "operator": "equals",
+                 "value": 0
+                },
+                "timeframe_filter": {
+                 "type": "date",
+                 "operator": "in-the-last",
+                 "unit": "day",
+                 "quantity": 45
+                },
+                "metric_filters": [
+                 {
+                  "property": "Total Discounts",
+                  "filter": {
+                   "type": "numeric",
+                   "operator": "greater-than-or-equal",
+                   "value": 20
+                  }
+                 },
+                 {
+                  "property": "$value",
+                  "filter": {
+                   "type": "numeric",
+                   "operator": "less-than-or-equal",
+                   "value": 30
+                  }
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "conditions": [
+               {
+                "type": "profile-group-membership",
+                "is_member": false,
+                "group_ids": [
+                 "SJPazY"
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           "name": "XS1 — Make it a set of three",
+           "id": "SyrY2Y"
+          },
+          "status": "live"
+         },
+         "links": {
+          "next": null
+         }
+        }
+       ],
+       "entry_action_id": "129040593",
+       "reentry_criteria": {
+        "duration": 30,
+        "unit": "day"
+       }
+      }
+     },
+     "relationships": {
+      "flow-actions": {
+       "links": {
+        "self": "https://a.klaviyo.com/api/flows/YyJFb4/relationships/flow-actions/",
+        "related": "https://a.klaviyo.com/api/flows/YyJFb4/flow-actions/"
+       }
+      },
+      "tags": {
+       "links": {
+        "self": "https://a.klaviyo.com/api/flows/YyJFb4/relationships/tags/",
+        "related": "https://a.klaviyo.com/api/flows/YyJFb4/tags/"
+       }
+      }
+     },
+     "links": {
+      "self": "https://a.klaviyo.com/api/flows/YyJFb4/"
+     }
+    },
+    "links": {
+     "self": "https://a.klaviyo.com/api/flows/YyJFb4?additional-fields%5Bflow%5D=definition"
+    }
+   }
+  },
+  "get_flow_action(129040593)": {
+   "result": {
+    "data": {
+     "type": "flow-action",
+     "id": "129040593",
+     "attributes": {
+      "created": "2026-12-16T04:07:58+00:00",
+      "updated": "2026-12-16T04:07:58+00:00",
+      "definition": {
+       "id": "129040593",
+       "type": "time-delay",
+       "data": {
+        "unit": "days",
+        "value": 14,
+        "secondary_value": null,
+        "timezone": "profile"
+       },
+       "links": {
+        "next": "129040594"
+       }
+      }
+     },
+     "relationships": {
+      "flow": {
+       "data": {
+        "type": "flow",
+        "id": "YyJFb4"
+       },
+       "links": {
+        "self": "https://a.klaviyo.com/api/flow-actions/129040593/relationships/flow/",
+        "related": "https://a.klaviyo.com/api/flow-actions/129040593/flow/"
+       }
+      },
+      "flow-messages": {
+       "links": {
+        "self": "https://a.klaviyo.com/api/flow-actions/129040593/relationships/flow-messages/",
+        "related": "https://a.klaviyo.com/api/flow-actions/129040593/flow-messages/"
+       }
+      }
+     },
+     "links": {
+      "self": "https://a.klaviyo.com/api/flow-actions/129040593/"
+     }
+    },
+    "links": {
+     "self": "https://a.klaviyo.com/api/flow-actions/129040593"
+    }
+   }
+  },
+  "get_flow_action(129040594)": {
+   "result": {
+    "data": {
+     "type": "flow-action",
+     "id": "129040594",
+     "attributes": {
+      "created": "2026-12-16T04:07:58+00:00",
+      "updated": "2026-12-16T04:37:22+00:00",
+      "definition": {
+       "id": "129040594",
+       "type": "send-email",
+       "data": {
+        "message": {
+         "from_email": "info@thesculpstore.com",
+         "from_label": "TheSculpStore",
+         "reply_to_email": "info@thesculpstore.com",
+         "cc_email": null,
+         "bcc_email": null,
+         "subject_line": "Make it a set of three",
+         "preview_text": "Buy 2, get 1 free on selected bras. Mix styles, colours and sizes.",
+         "template_id": "W9hK3W",
+         "smart_sending_enabled": true,
+         "transactional": false,
+         "add_tracking_params": true,
+         "custom_tracking_params": [
+          {
+           "param": "utm_source",
+           "value": "Klaviyo"
+          },
+          {
+           "param": "utm_medium",
+           "value": "{message_type}"
+          },
+          {
+           "param": "utm_campaign",
+           "value": "cross-sell"
+          }
+         ],
+         "additional_filters": {
+          "condition_groups": [
+           {
+            "conditions": [
+             {
+              "type": "profile-metric",
+              "metric_id": "XteH8d",
+              "measurement": "count",
+              "measurement_filter": {
+               "type": "numeric",
+               "operator": "equals",
+               "value": 0
+              },
+              "timeframe_filter": {
+               "type": "date",
+               "operator": "in-the-last",
+               "unit": "day",
+               "quantity": 45
+              },
+              "metric_filters": [
+               {
+                "property": "$value",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "less-than-or-equal",
+                 "value": 5
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "conditions": [
+             {
+              "type": "profile-metric",
+              "metric_id": "XteH8d",
+              "measurement": "count",
+              "measurement_filter": {
+               "type": "numeric",
+               "operator": "equals",
+               "value": 0
+              },
+              "timeframe_filter": {
+               "type": "date",
+               "operator": "in-the-last",
+               "unit": "day",
+               "quantity": 45
+              },
+              "metric_filters": [
+               {
+                "property": "Total Discounts",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "greater-than-or-equal",
+                 "value": 20
+                }
+               },
+               {
+                "property": "$value",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "less-than-or-equal",
+                 "value": 30
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "conditions": [
+             {
+              "type": "profile-group-membership",
+              "is_member": false,
+              "group_ids": [
+               "SJPazY"
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         "name": "XS1 — Make it a set of three",
+         "id": "SyrY2Y"
+        },
+        "status": "live"
+       },
+       "links": {
+        "next": null
+       }
+      }
+     },
+     "relationships": {
+      "flow": {
+       "data": {
+        "type": "flow",
+        "id": "YyJFb4"
+       },
+       "links": {
+        "self": "https://a.klaviyo.com/api/flow-actions/129040594/relationships/flow/",
+        "related": "https://a.klaviyo.com/api/flow-actions/129040594/flow/"
+       }
+      },
+      "flow-messages": {
+       "links": {
+        "self": "https://a.klaviyo.com/api/flow-actions/129040594/relationships/flow-messages/",
+        "related": "https://a.klaviyo.com/api/flow-actions/129040594/flow-messages/"
+       }
+      }
+     },
+     "links": {
+      "self": "https://a.klaviyo.com/api/flow-actions/129040594/"
+     }
+    },
+    "links": {
+     "self": "https://a.klaviyo.com/api/flow-actions/129040594"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+  "captured_utc": "2026-12-28",
+  "definition": {
+    "data": {
+      "message": {
+        "add_tracking_params": true,
+        "additional_filters": {
+          "condition_groups": [
+            {
+              "conditions": [
+                {
+                  "group_ids": [
+                    "SJPazY"
+                  ],
+                  "is_member": false,
+                  "type": "profile-group-membership"
+                }
+              ]
+            }
+          ]
+        },
+        "bcc_email": null,
+        "cc_email": null,
+        "custom_tracking_params": [
+          {
+            "param": "utm_source",
+            "value": "Klaviyo"
+          },
+          {
+            "param": "utm_medium",
+            "value": "{message_type}"
+          },
+          {
+            "param": "utm_campaign",
+            "value": "added-to-cart"
+          }
+        ],
+        "from_email": "info@thesculpstore.com",
+        "from_label": "TheSculpStore",
+        "id": "UVdmNU",
+        "name": "ATC2 — Added to cart 24h — Still in your bag v2",
+        "preview_text": "Your bag is saved. Here’s what you added.",
+        "reply_to_email": "info@thesculpstore.com",
+        "smart_sending_enabled": true,
+        "subject_line": "Still in your bag",
+        "template_id": "WUFn3g",
+        "transactional": false
+      },
+      "status": "live"
+    },
+    "id": "116525692",
+    "links": {
+      "next": null
+    },
+    "type": "send-email"
+  },
+  "flow_action_id": "116525692",
+  "flow_id": "Wbft4a",
+  "note": "Re-read from Klaviyo API after update_flow_action on 2026-12-28; all other fields identical to re-read."
+}

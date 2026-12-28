@@ -1,0 +1,60 @@
+{
+  "captured_utc": "2026-12-28",
+  "definition": {
+    "data": {
+      "message": {
+        "add_tracking_params": true,
+        "additional_filters": {
+          "condition_groups": [
+            {
+              "conditions": [
+                {
+                  "group_ids": [
+                    "SJPazY"
+                  ],
+                  "is_member": false,
+                  "type": "profile-group-membership"
+                }
+              ]
+            }
+          ]
+        },
+        "bcc_email": null,
+        "cc_email": null,
+        "custom_tracking_params": [
+          {
+            "param": "utm_source",
+            "value": "Klaviyo"
+          },
+          {
+            "param": "utm_medium",
+            "value": "{message_type}"
+          },
+          {
+            "param": "utm_campaign",
+            "value": "reviews"
+          }
+        ],
+        "from_email": "info@thesculpstore.com",
+        "from_label": "TheSculpStore",
+        "id": "SLiJUD",
+        "name": "R2B — Which one is it (openers who didn't click)",
+        "preview_text": "Pick one. It takes a second and it genuinely helps.",
+        "reply_to_email": "info@thesculpstore.com",
+        "smart_sending_enabled": true,
+        "subject_line": "Two words, that's all",
+        "template_id": "UyJCr8",
+        "transactional": false
+      },
+      "status": "live"
+    },
+    "id": "129040603",
+    "links": {
+      "next": null
+    },
+    "type": "send-email"
+  },
+  "flow_action_id": "129040603",
+  "flow_id": "RATU2M",
+  "note": "Re-read from Klaviyo API after update_flow_action on 2026-12-28; all other fields identical to re-read."
+}

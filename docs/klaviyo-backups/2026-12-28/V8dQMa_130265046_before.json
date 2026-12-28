@@ -1,0 +1,32 @@
+{
+  "captured_utc": "2026-12-28",
+  "definition": {
+    "data": {
+      "message": {
+        "add_tracking_params": false,
+        "additional_filters": null,
+        "bcc_email": null,
+        "cc_email": null,
+        "custom_tracking_params": null,
+        "from_email": "info@thesculpstore.com",
+        "from_label": "TheSculpStore",
+        "id": "RsJPqN",
+        "name": "WB3-C — Mixed (60d)",
+        "preview_text": "Add the pieces that go with your SCULP favourites.",
+        "reply_to_email": "info@thesculpstore.com",
+        "smart_sending_enabled": true,
+        "subject_line": "Complete what you started.",
+        "template_id": "TfaGVh",
+        "transactional": false
+      },
+      "status": "draft"
+    },
+    "id": "130265046",
+    "links": {
+      "next": null
+    },
+    "type": "send-email"
+  },
+  "flow_action_id": "130265046",
+  "flow_id": "V8dQMa"
+}

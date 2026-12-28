@@ -1,0 +1,1068 @@
+{
+ "account": "QWzdRr / TheSculpStore (verified via get_account_details 2026-12-28)",
+ "fetched_utc": "2026-12-28",
+ "note": "READ-ONLY snapshot. get_flow(V8dQMa, additional_fields=definition) raw response + get_flow_action for every action.",
+ "get_flow": {
+  "result": {
+   "data": {
+    "type": "flow",
+    "id": "V8dQMa",
+    "attributes": {
+     "name": "Winback v3 — bras / shapewear / mixed, 60d (DRAFT — not for activation)",
+     "status": "draft",
+     "archived": false,
+     "created": "2026-12-28T04:42:04+00:00",
+     "updated": "2026-12-28T04:42:04+00:00",
+     "trigger_type": "Metric",
+     "definition": {
+      "triggers": [
+       {
+        "type": "metric",
+        "id": "XteH8d",
+        "trigger_filter": {
+         "condition_groups": [
+          {
+           "conditions": [
+            {
+             "type": "metric-property",
+             "metric_id": "XteH8d",
+             "field": "$value",
+             "filter": {
+              "type": "numeric",
+              "operator": "greater-than",
+              "value": 5
+             }
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ],
+      "profile_filter": {
+       "condition_groups": [
+        {
+         "conditions": [
+          {
+           "type": "profile-group-membership",
+           "is_member": false,
+           "group_ids": [
+            "UcpjR4"
+           ]
+          }
+         ]
+        },
+        {
+         "conditions": [
+          {
+           "type": "profile-marketing-consent",
+           "consent": {
+            "channel": "email",
+            "can_receive_marketing": true,
+            "consent_status": {
+             "subscription": "subscribed",
+             "filters": null
+            }
+           }
+          }
+         ]
+        },
+        {
+         "conditions": [
+          {
+           "type": "profile-metric",
+           "metric_id": "XteH8d",
+           "measurement": "count",
+           "measurement_filter": {
+            "type": "numeric",
+            "operator": "equals",
+            "value": 0
+           },
+           "timeframe_filter": {
+            "type": "date",
+            "operator": "flow-start"
+           },
+           "metric_filters": [
+            {
+             "property": "$value",
+             "filter": {
+              "type": "numeric",
+              "operator": "greater-than",
+              "value": 5
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "actions": [
+       {
+        "id": "130265041",
+        "type": "time-delay",
+        "data": {
+         "unit": "days",
+         "value": 60,
+         "secondary_value": null,
+         "timezone": "profile"
+        },
+        "links": {
+         "next": "130265042"
+        }
+       },
+       {
+        "id": "130265042",
+        "type": "conditional-split",
+        "data": {
+         "profile_filter": {
+          "condition_groups": [
+           {
+            "conditions": [
+             {
+              "type": "profile-metric",
+              "metric_id": "VENPBJ",
+              "measurement": "count",
+              "measurement_filter": {
+               "type": "numeric",
+               "operator": "greater-than-or-equal",
+               "value": 1
+              },
+              "timeframe_filter": {
+               "type": "date",
+               "operator": "in-the-last",
+               "unit": "day",
+               "quantity": 61
+              },
+              "metric_filters": [
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 11060052361555
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "conditions": [
+             {
+              "type": "profile-metric",
+              "metric_id": "VENPBJ",
+              "measurement": "count",
+              "measurement_filter": {
+               "type": "numeric",
+               "operator": "equals",
+               "value": 0
+              },
+              "timeframe_filter": {
+               "type": "date",
+               "operator": "in-the-last",
+               "unit": "day",
+               "quantity": 61
+              },
+              "metric_filters": [
+               {
+                "property": "Collections",
+                "filter": {
+                 "type": "list",
+                 "operator": "not-contains-any",
+                 "value": [
+                  "Bras",
+                  "Full Bust Bras (D+)",
+                  "Curve Bras"
+                 ]
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 10838515450195
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 11141472977235
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 10873418580307
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 10873685606739
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 10873864520019
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 11060052361555
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "conditions": [
+             {
+              "type": "profile-metric",
+              "metric_id": "VENPBJ",
+              "measurement": "count",
+              "measurement_filter": {
+               "type": "numeric",
+               "operator": "equals",
+               "value": 0
+              },
+              "timeframe_filter": {
+               "type": "date",
+               "operator": "in-the-last",
+               "unit": "day",
+               "quantity": 61
+              },
+              "metric_filters": [
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "equals",
+                 "value": 10763254235475
+                }
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        },
+        "links": {
+         "next_if_true": "130265043",
+         "next_if_false": "130265044"
+        }
+       },
+       {
+        "id": "130265043",
+        "type": "send-email",
+        "data": {
+         "message": {
+          "from_email": "info@thesculpstore.com",
+          "from_label": "TheSculpStore",
+          "reply_to_email": "info@thesculpstore.com",
+          "cc_email": null,
+          "bcc_email": null,
+          "subject_line": "One on. One in the wash. One spare.",
+          "preview_text": "Buy 2 selected bras, get the third free.",
+          "template_id": "SGLUE4",
+          "smart_sending_enabled": true,
+          "transactional": false,
+          "add_tracking_params": false,
+          "custom_tracking_params": null,
+          "additional_filters": null,
+          "name": "WB3-B — Bras (60d)",
+          "id": "QUm39z"
+         },
+         "status": "draft"
+        },
+        "links": {
+         "next": null
+        }
+       },
+       {
+        "id": "130265044",
+        "type": "conditional-split",
+        "data": {
+         "profile_filter": {
+          "condition_groups": [
+           {
+            "conditions": [
+             {
+              "type": "profile-metric",
+              "metric_id": "VENPBJ",
+              "measurement": "count",
+              "measurement_filter": {
+               "type": "numeric",
+               "operator": "greater-than-or-equal",
+               "value": 1
+              },
+              "timeframe_filter": {
+               "type": "date",
+               "operator": "in-the-last",
+               "unit": "day",
+               "quantity": 61
+              },
+              "metric_filters": [
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 11060052361555
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "conditions": [
+             {
+              "type": "profile-metric",
+              "metric_id": "VENPBJ",
+              "measurement": "count",
+              "measurement_filter": {
+               "type": "numeric",
+               "operator": "equals",
+               "value": 0
+              },
+              "timeframe_filter": {
+               "type": "date",
+               "operator": "in-the-last",
+               "unit": "day",
+               "quantity": 61
+              },
+              "metric_filters": [
+               {
+                "property": "Collections",
+                "filter": {
+                 "type": "list",
+                 "operator": "not-contains-any",
+                 "value": [
+                  "Shapewear Bodysuits",
+                  "Bodysuits",
+                  "Plus Size Bodysuits",
+                  "Shorts",
+                  "Underwear",
+                  "Thongs",
+                  "Waist Trainer",
+                  "Jumpsuits"
+                 ]
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 10340154409299
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 10725147181395
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 10893848183123
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 10877688512851
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 11038282547539
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 11141532942675
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 11141542838611
+                }
+               },
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "not-equals",
+                 "value": 11060052361555
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "conditions": [
+             {
+              "type": "profile-metric",
+              "metric_id": "VENPBJ",
+              "measurement": "count",
+              "measurement_filter": {
+               "type": "numeric",
+               "operator": "equals",
+               "value": 0
+              },
+              "timeframe_filter": {
+               "type": "date",
+               "operator": "in-the-last",
+               "unit": "day",
+               "quantity": 61
+              },
+              "metric_filters": [
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "equals",
+                 "value": 10815623397715
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "conditions": [
+             {
+              "type": "profile-metric",
+              "metric_id": "VENPBJ",
+              "measurement": "count",
+              "measurement_filter": {
+               "type": "numeric",
+               "operator": "equals",
+               "value": 0
+              },
+              "timeframe_filter": {
+               "type": "date",
+               "operator": "in-the-last",
+               "unit": "day",
+               "quantity": 61
+              },
+              "metric_filters": [
+               {
+                "property": "ProductID",
+                "filter": {
+                 "type": "numeric",
+                 "operator": "equals",
+                 "value": 10861122027859
+                }
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        },
+        "links": {
+         "next_if_true": "130265045",
+         "next_if_false": "130265046"
+        }
+       },
+       {
+        "id": "130265045",
+        "type": "send-email",
+        "data": {
+         "message": {
+          "from_email": "info@thesculpstore.com",
+          "from_label": "TheSculpStore",
+          "reply_to_email": "info@thesculpstore.com",
+          "cc_email": null,
+          "bcc_email": null,
+          "subject_line": "Wear what you want.",
+          "preview_text": "The dress. The fitted top. The neckline you love.",
+          "template_id": "TSbKxU",
+          "smart_sending_enabled": true,
+          "transactional": false,
+          "add_tracking_params": false,
+          "custom_tracking_params": null,
+          "additional_filters": null,
+          "name": "WB3-A — Shapewear (60d)",
+          "id": "Y64zbv"
+         },
+         "status": "draft"
+        },
+        "links": {
+         "next": null
+        }
+       },
+       {
+        "id": "130265046",
+        "type": "send-email",
+        "data": {
+         "message": {
+          "from_email": "info@thesculpstore.com",
+          "from_label": "TheSculpStore",
+          "reply_to_email": "info@thesculpstore.com",
+          "cc_email": null,
+          "bcc_email": null,
+          "subject_line": "Complete what you started.",
+          "preview_text": "Add the pieces that go with your SCULP favourites.",
+          "template_id": "TfaGVh",
+          "smart_sending_enabled": true,
+          "transactional": false,
+          "add_tracking_params": false,
+          "custom_tracking_params": null,
+          "additional_filters": null,
+          "name": "WB3-C — Mixed (60d)",
+          "id": "RsJPqN"
+         },
+         "status": "draft"
+        },
+        "links": {
+         "next": null
+        }
+       }
+      ],
+      "entry_action_id": "130265041"
+     }
+    },
+    "relationships": {
+     "flow-actions": {
+      "links": {
+       "self": "https://a.klaviyo.com/api/flows/V8dQMa/relationships/flow-actions/",
+       "related": "https://a.klaviyo.com/api/flows/V8dQMa/flow-actions/"
+      }
+     },
+     "tags": {
+      "links": {
+       "self": "https://a.klaviyo.com/api/flows/V8dQMa/relationships/tags/",
+       "related": "https://a.klaviyo.com/api/flows/V8dQMa/tags/"
+      }
+     }
+    },
+    "links": {
+     "self": "https://a.klaviyo.com/api/flows/V8dQMa/"
+    }
+   },
+   "links": {
+    "self": "https://a.klaviyo.com/api/flows/V8dQMa?additional-fields%5Bflow%5D=definition"
+   }
+  }
+ },
+ "get_flow_action": {
+  "130265041": {
+   "created": "2026-12-28T04:42:04+00:00",
+   "updated": "2026-12-28T04:42:04+00:00",
+   "definition": {
+    "id": "130265041",
+    "type": "time-delay",
+    "data": {
+     "unit": "days",
+     "value": 60,
+     "secondary_value": null,
+     "timezone": "profile"
+    },
+    "links": {
+     "next": "130265042"
+    }
+   }
+  },
+  "130265042": {
+   "created": "2026-12-28T04:42:04+00:00",
+   "updated": "2026-12-28T05:59:35+00:00",
+   "definition": {
+    "id": "130265042",
+    "type": "conditional-split",
+    "data": {
+     "profile_filter": {
+      "condition_groups": [
+       {
+        "conditions": [
+         {
+          "type": "profile-metric",
+          "metric_id": "VENPBJ",
+          "measurement": "count",
+          "measurement_filter": {
+           "type": "numeric",
+           "operator": "greater-than-or-equal",
+           "value": 1
+          },
+          "timeframe_filter": {
+           "type": "date",
+           "operator": "in-the-last",
+           "unit": "day",
+           "quantity": 61
+          },
+          "metric_filters": [
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 11060052361555
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "conditions": [
+         {
+          "type": "profile-metric",
+          "metric_id": "VENPBJ",
+          "measurement": "count",
+          "measurement_filter": {
+           "type": "numeric",
+           "operator": "equals",
+           "value": 0
+          },
+          "timeframe_filter": {
+           "type": "date",
+           "operator": "in-the-last",
+           "unit": "day",
+           "quantity": 61
+          },
+          "metric_filters": [
+           {
+            "property": "Collections",
+            "filter": {
+             "type": "list",
+             "operator": "not-contains-any",
+             "value": [
+              "Bras",
+              "Full Bust Bras (D+)",
+              "Curve Bras"
+             ]
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 10838515450195
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 11141472977235
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 10873418580307
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 10873685606739
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 10873864520019
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 11060052361555
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "conditions": [
+         {
+          "type": "profile-metric",
+          "metric_id": "VENPBJ",
+          "measurement": "count",
+          "measurement_filter": {
+           "type": "numeric",
+           "operator": "equals",
+           "value": 0
+          },
+          "timeframe_filter": {
+           "type": "date",
+           "operator": "in-the-last",
+           "unit": "day",
+           "quantity": 61
+          },
+          "metric_filters": [
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "equals",
+             "value": 10763254235475
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "links": {
+     "next_if_true": "130265043",
+     "next_if_false": "130265044"
+    }
+   }
+  },
+  "130265043": {
+   "created": "2026-12-28T04:42:04+00:00",
+   "updated": "2026-12-28T04:42:04+00:00",
+   "definition": {
+    "id": "130265043",
+    "type": "send-email",
+    "data": {
+     "message": {
+      "from_email": "info@thesculpstore.com",
+      "from_label": "TheSculpStore",
+      "reply_to_email": "info@thesculpstore.com",
+      "cc_email": null,
+      "bcc_email": null,
+      "subject_line": "One on. One in the wash. One spare.",
+      "preview_text": "Buy 2 selected bras, get the third free.",
+      "template_id": "SGLUE4",
+      "smart_sending_enabled": true,
+      "transactional": false,
+      "add_tracking_params": false,
+      "custom_tracking_params": null,
+      "additional_filters": null,
+      "name": "WB3-B — Bras (60d)",
+      "id": "QUm39z"
+     },
+     "status": "draft"
+    },
+    "links": {
+     "next": null
+    }
+   }
+  },
+  "130265044": {
+   "created": "2026-12-28T04:42:05+00:00",
+   "updated": "2026-12-28T05:59:38+00:00",
+   "definition": {
+    "id": "130265044",
+    "type": "conditional-split",
+    "data": {
+     "profile_filter": {
+      "condition_groups": [
+       {
+        "conditions": [
+         {
+          "type": "profile-metric",
+          "metric_id": "VENPBJ",
+          "measurement": "count",
+          "measurement_filter": {
+           "type": "numeric",
+           "operator": "greater-than-or-equal",
+           "value": 1
+          },
+          "timeframe_filter": {
+           "type": "date",
+           "operator": "in-the-last",
+           "unit": "day",
+           "quantity": 61
+          },
+          "metric_filters": [
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 11060052361555
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "conditions": [
+         {
+          "type": "profile-metric",
+          "metric_id": "VENPBJ",
+          "measurement": "count",
+          "measurement_filter": {
+           "type": "numeric",
+           "operator": "equals",
+           "value": 0
+          },
+          "timeframe_filter": {
+           "type": "date",
+           "operator": "in-the-last",
+           "unit": "day",
+           "quantity": 61
+          },
+          "metric_filters": [
+           {
+            "property": "Collections",
+            "filter": {
+             "type": "list",
+             "operator": "not-contains-any",
+             "value": [
+              "Shapewear Bodysuits",
+              "Bodysuits",
+              "Plus Size Bodysuits",
+              "Shorts",
+              "Underwear",
+              "Thongs",
+              "Waist Trainer",
+              "Jumpsuits"
+             ]
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 10340154409299
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 10725147181395
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 10893848183123
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 10877688512851
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 11038282547539
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 11141532942675
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 11141542838611
+            }
+           },
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "not-equals",
+             "value": 11060052361555
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "conditions": [
+         {
+          "type": "profile-metric",
+          "metric_id": "VENPBJ",
+          "measurement": "count",
+          "measurement_filter": {
+           "type": "numeric",
+           "operator": "equals",
+           "value": 0
+          },
+          "timeframe_filter": {
+           "type": "date",
+           "operator": "in-the-last",
+           "unit": "day",
+           "quantity": 61
+          },
+          "metric_filters": [
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "equals",
+             "value": 10815623397715
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "conditions": [
+         {
+          "type": "profile-metric",
+          "metric_id": "VENPBJ",
+          "measurement": "count",
+          "measurement_filter": {
+           "type": "numeric",
+           "operator": "equals",
+           "value": 0
+          },
+          "timeframe_filter": {
+           "type": "date",
+           "operator": "in-the-last",
+           "unit": "day",
+           "quantity": 61
+          },
+          "metric_filters": [
+           {
+            "property": "ProductID",
+            "filter": {
+             "type": "numeric",
+             "operator": "equals",
+             "value": 10861122027859
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "links": {
+     "next_if_true": "130265045",
+     "next_if_false": "130265046"
+    }
+   }
+  },
+  "130265045": {
+   "created": "2026-12-28T04:42:05+00:00",
+   "updated": "2026-12-28T04:42:05+00:00",
+   "definition": {
+    "id": "130265045",
+    "type": "send-email",
+    "data": {
+     "message": {
+      "from_email": "info@thesculpstore.com",
+      "from_label": "TheSculpStore",
+      "reply_to_email": "info@thesculpstore.com",
+      "cc_email": null,
+      "bcc_email": null,
+      "subject_line": "Wear what you want.",
+      "preview_text": "The dress. The fitted top. The neckline you love.",
+      "template_id": "TSbKxU",
+      "smart_sending_enabled": true,
+      "transactional": false,
+      "add_tracking_params": false,
+      "custom_tracking_params": null,
+      "additional_filters": null,
+      "name": "WB3-A — Shapewear (60d)",
+      "id": "Y64zbv"
+     },
+     "status": "draft"
+    },
+    "links": {
+     "next": null
+    }
+   }
+  },
+  "130265046": {
+   "created": "2026-12-28T04:42:05+00:00",
+   "updated": "2026-12-28T04:42:05+00:00",
+   "definition": {
+    "id": "130265046",
+    "type": "send-email",
+    "data": {
+     "message": {
+      "from_email": "info@thesculpstore.com",
+      "from_label": "TheSculpStore",
+      "reply_to_email": "info@thesculpstore.com",
+      "cc_email": null,
+      "bcc_email": null,
+      "subject_line": "Complete what you started.",
+      "preview_text": "Add the pieces that go with your SCULP favourites.",
+      "template_id": "TfaGVh",
+      "smart_sending_enabled": true,
+      "transactional": false,
+      "add_tracking_params": false,
+      "custom_tracking_params": null,
+      "additional_filters": null,
+      "name": "WB3-C — Mixed (60d)",
+      "id": "RsJPqN"
+     },
+     "status": "draft"
+    },
+    "links": {
+     "next": null
+    }
+   }
+  }
+ }
+}

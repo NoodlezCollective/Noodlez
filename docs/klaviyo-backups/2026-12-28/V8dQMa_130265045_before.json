@@ -1,0 +1,32 @@
+{
+  "captured_utc": "2026-12-28",
+  "definition": {
+    "data": {
+      "message": {
+        "add_tracking_params": false,
+        "additional_filters": null,
+        "bcc_email": null,
+        "cc_email": null,
+        "custom_tracking_params": null,
+        "from_email": "info@thesculpstore.com",
+        "from_label": "TheSculpStore",
+        "id": "Y64zbv",
+        "name": "WB3-A — Shapewear (60d)",
+        "preview_text": "The dress. The fitted top. The neckline you love.",
+        "reply_to_email": "info@thesculpstore.com",
+        "smart_sending_enabled": true,
+        "subject_line": "Wear what you want.",
+        "template_id": "TSbKxU",
+        "transactional": false
+      },
+      "status": "draft"
+    },
+    "id": "130265045",
+    "links": {
+      "next": null
+    },
+    "type": "send-email"
+  },
+  "flow_action_id": "130265045",
+  "flow_id": "V8dQMa"
+}

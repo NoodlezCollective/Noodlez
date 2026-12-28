@@ -1,0 +1,40 @@
+{
+  "audience": {
+    "definition": {
+      "excluded": [
+        "UcpjR4",
+        "VZvsiP",
+        "YunCMD"
+      ],
+      "included": [
+        "Ufd4YQ"
+      ],
+      "name": "Activewear interest 30d",
+      "priority": 0
+    },
+    "id": "01MA35J602Y6CF772JW7QG5Z3M",
+    "updated": "2026-12-17T23:36:40.089476+00:00"
+  },
+  "campaign": {
+    "archived": false,
+    "builder": "canvas",
+    "color": "F2EC91",
+    "description": null,
+    "name": "SCULP — New year, new routine — Activewear — Activewear interest 30d (Wed 30 Dec 10:00)",
+    "send_settings": {
+      "exit_condition_conversion_metric_id": null,
+      "exit_condition_enabled": false,
+      "send_passed_rltz_immediately": true,
+      "send_strategy": "simple",
+      "send_timezone": "Europe/London"
+    },
+    "updated_at": "2026-12-17T23:31:55.478846+00:00"
+  },
+  "message": {
+    "id": "01MA35J62WBVT2MQJQBHF1GM27",
+    "send_strategy": "static",
+    "send_time": "2026-12-30T10:00:00+00:00",
+    "status": "draft",
+    "updated": "2026-12-17T23:31:55.616271+00:00"
+  }
+}

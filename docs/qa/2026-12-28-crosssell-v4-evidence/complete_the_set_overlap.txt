@@ -1,0 +1,4 @@
+SL2sGn as configured: deliveries since 16 Dec that pass gate: 0
+HYPOTHETICAL gate removed: v4 XS1 recipients since 16 Dec 491 who would also get PP2 7 days later (orders known to 2026-12-28 ): 491
+ first XS1 sends [(datetime.date(2026, 12, 30), 51), (datetime.date(2026, 12, 31), 75), (datetime.date(2027, 1, 1), 25)]  first duplicate PP2 dates [(datetime.date(2027, 1, 6), 51), (datetime.date(2027, 1, 7), 75), (datetime.date(2027, 1, 8), 25)]
+ per-day avg deliveries Dec 16-24: 57.7

@@ -1,0 +1,42 @@
+{
+  "audience": {
+    "definition": {
+      "excluded": [
+        "SJPazY",
+        "UcpjR4",
+        "Ufd4YQ",
+        "YunCMD"
+      ],
+      "included": [
+        "RSFTCV",
+        "YmPEPY"
+      ],
+      "name": "Engaged + recent shoppers, excl. activewear interest",
+      "priority": 0
+    },
+    "id": "01MA35J4SQP8PB07QTRZQHZ9WH",
+    "updated": "2026-12-28T06:17:14.271033+00:00"
+  },
+  "campaign": {
+    "archived": false,
+    "builder": "canvas",
+    "color": "60D0F2",
+    "description": null,
+    "name": "SCULP — New year, new fit — Shapewear — Engaged + recent shoppers, excl. activewear interest (Tue 29 Dec 10:00)",
+    "send_settings": {
+      "exit_condition_conversion_metric_id": null,
+      "exit_condition_enabled": false,
+      "send_passed_rltz_immediately": true,
+      "send_strategy": "simple",
+      "send_timezone": "Europe/London"
+    },
+    "updated_at": "2026-12-17T23:31:54.258781+00:00"
+  },
+  "message": {
+    "id": "01MA35J4W7141BTWN8VYN6105Y",
+    "send_strategy": "static",
+    "send_time": "2026-12-29T10:00:00+00:00",
+    "status": "draft",
+    "updated": "2026-12-17T23:31:54.378956+00:00"
+  }
+}
