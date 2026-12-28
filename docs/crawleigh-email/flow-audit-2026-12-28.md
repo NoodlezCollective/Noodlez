@@ -170,9 +170,25 @@ Email 1 (Tifjgy) gets a 4.2% click rate from the same customers.
 - Browse emails TNPZkE and Wn7G4p show the price as `{{ event.Price }}`, with no £ sign or formatting.
 - The checkout email TJMZ3C says "Your bag is saved for a limited time". That is a vague urgency claim.
 
-## Priority order (all need approval; nothing is live-edited)
+## Fixed on 28 Dec (approved)
 
-1. Post-purchase: replace the dead product links in Y2Auq7, Rwpvcd and Y63eEM. This fault affects most women customers.
+The dead product links in the three live post-purchase emails were replaced with live, in-stock products. The templates were Y2Auq7, Rwpvcd and Y63eEM.
+
+| Removed (404) | Replacement | Price |
+|---|---|---|
+| Waffle Knit Turtleneck Jumper | Cable Knit Roll Neck Jumper | £59.95 |
+| Round Toe Chelsea Boots | Fleece-Lined Lace-Up Ankle Boots | £49.95 |
+| Cape Coat | Quilted Hooded Sherpa-Lined Jacket | £59.95 |
+| Suede Chelsea Ankle Boots | Fleece-Lined Lace-Up Ankle Boots | £49.95 |
+| Snowflake jumper (grid only) | Quarter-Zip Knitted Jumper | not shown |
+
+- **Not changed:** the copy, the design, and the flow settings or timing.
+- **Verified:** the live HTML matches the edited version, and all 19 storefront links return 200.
+- **Next check:** compare VD4Z4g's click rate after 7 days of sends.
+
+## Priority order (all need approval; item 1 is done)
+
+1. ~~Post-purchase: replace the dead product links in Y2Auq7, Rwpvcd and Y63eEM.~~ **Done 28 Dec.**
 2. Browse XaYTsR: swap in draft UM7wJD or move the email later. This is because of the spam complaint.
 3. Copy fixes: remove "first order" (SHsNkX, XNBG9f), "no. 1" (Yr8Leg, TvBDCE, VVDzQD) and the unverified customer counts.
 4. Checkout YyYfiH: swap in draft UA5fUM, and consider versions in the customer's language.
