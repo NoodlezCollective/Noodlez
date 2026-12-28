@@ -127,5 +127,50 @@ Change: `update_flow_action` 116526562 with the full current definition and only
 - Preserved: trigger, both flow filters (including the 13-Nov gate), 21-day delay, template UtWCtb, subject, preview text, UTM settings, smart sending, the AfterSell hold additional filter, and the draft action 124162586 (status **draft**, untouched).
 - Rollback: the same call with `"status":"live"`, after an account check.
 
-## 6. Test segments
-Created (all named "TEST — … (delete after QA)"): Ujg38i, R5wxxg, TbCWmw, XGB3gw, ThsGMC, TpgtdJ, X7mJLX, TVqZtw, SXSVtj, YhHPJ6, YsK6pr, Sb2n53, RWERaZ, SCTq2R, SQLaUw, QNswmR, XkivHm, RNWQzQ, UamLpU, WZyeik, Us3hza, XLZhxW, Rsbz2i. Deletion status: see the final section.
+## 6. Order-value property name in metric filters (follow-up test)
+- No tool lists metric property names. The local raw Placed Order events contain only two numeric top-level properties: `$value` (float) and `Item Count` (int). Everything else is a string (Total Discounts, ShippingRate, and `$extra.total_price` / `subtotal_price` are strings).
+- In the same Dec window (prediction: value > 5 = 1,270 profiles):
+
+| Property tried (> 5) | Segment | Count |
+|---|---|---|
+| `$value` | (earlier, catch-up agent and TVqZtw) | 0 |
+| `value` | YhHPJ6 | 0 |
+| `Value` | VGy8NM | **0** |
+| `$extra.total_price` | QUgwKs | **0** |
+| `Item Count` > 0 (control, catch-up agent) | – | all |
+| `measurement: "sum"` (value) | YsK6pr / Sb2n53 / catch-up agent | works |
+
+- **Conclusion: no per-event property name exposes order value to segment metric filters.** Order value can only be filtered via `measurement: "sum"`.
+
+### Corrected JSON shapes (for approval; none applied)
+**(a) Cross-sell v4 XS1:** replace additional-filter groups X and Y with the single OR group in section 2. Rationale: live X and Y are "count = 0" with a `$value` filter, so they probably pass everyone (fail-safe: they exclude nobody).
+
+**(b) Winback v3 exit / profile filter.** Replace "Placed Order with `$value` > 5, count = 0 since flow start" with one OR group:
+```json
+{"conditions":[
+ {"type":"profile-metric","metric_id":"XteH8d","measurement":"count","measurement_filter":{"type":"numeric","operator":"equals","value":0},"timeframe_filter":{"type":"date","operator":"flow-start"},"metric_filters":null},
+ {"type":"profile-metric","metric_id":"XteH8d","measurement":"sum","measurement_filter":{"type":"numeric","operator":"less-than-or-equal","value":5},"timeframe_filter":{"type":"date","operator":"flow-start"},"metric_filters":null}
+]}
+```
+- Meaning: stay in v3 if there is no order since flow start, or the orders since flow start total £5 or less.
+- Known edge: several small exchanges totalling more than £5 make the profile exit, i.e. fewer emails (safe).
+- Unverified: whether `sum` is accepted together with `flow-start`. The flow API should reject or accept it on save, and a Draft flow should be checked first.
+
+**(b2) v3 trigger filter** (`metric-property $value > 5` on the trigger event): a different mechanism (event-property filter on the triggering event), not testable with segments. Status: **unverified**.
+- If it behaves like segment metric filters, v3 would trigger for nobody (fail-safe, no wrong sends).
+- It can only be verified after activation, by watching whether trigger entries are > 0 within 24 h of genuine orders.
+
+**(c) Cutover groups**, T = London midnight, identical string in both:
+- v2 (no value filter, unaffected):
+```json
+{"conditions":[{"type":"profile-metric","metric_id":"XteH8d","measurement":"count","measurement_filter":{"type":"numeric","operator":"equals","value":0},"timeframe_filter":{"type":"date","operator":"after","date":"T"},"metric_filters":null}]}
+```
+- v3:
+```json
+{"conditions":[{"type":"profile-metric","metric_id":"XteH8d","measurement":"sum","measurement_filter":{"type":"numeric","operator":"greater-than","value":5},"timeframe_filter":{"type":"date","operator":"after","date":"T"},"metric_filters":null}]}
+```
+  This replaces the never-matching "`$value` > 5 count ≥ 1 after T". The v2 "any value" variant A remains recommended; variant B (v2 `$value` > 5 filter) is **not viable**.
+
+## 7. Test segments
+All named "TEST — … (delete after QA)": Ujg38i, R5wxxg, TbCWmw, XGB3gw, ThsGMC, TpgtdJ, X7mJLX, TVqZtw, SXSVtj, YhHPJ6, YsK6pr, Sb2n53, RWERaZ, SCTq2R, SQLaUw, QNswmR, XkivHm, RNWQzQ, UamLpU, WZyeik, Us3hza, XLZhxW, Rsbz2i, VGy8NM, QUgwKs.
+**All 25 deleted** with `delete_segment`, after an account check (QWzdRr) before each delete.
