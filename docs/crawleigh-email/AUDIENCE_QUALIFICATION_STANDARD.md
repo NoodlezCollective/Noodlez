@@ -30,7 +30,20 @@ A person qualifies when **all** of the base conditions hold and **at least one**
 | 1 | **Marketing click** | Non-bot click on a campaign email. Clicks on marketing flows also count: Welcome WVjBYy, Abandoned cart RXzvFX, Abandoned checkout VyqwJ3, Browse abandonment XMZW5u. |
 | 2 | **Unresolved cart or checkout** | Added to Cart, or Checkout Started (including Lasso), with no order since. |
 | 3 | **Genuine new subscription** | Subscribed to the Email list UP4R5A with **no order within ±60 minutes of that sign-up** (compare against every order, not just the latest). |
-| 4 | **Recent browsing** | Viewed Product in the **last 14 days**. Someone whose only signal is browsing 15–30 days ago does **not** qualify. Signals 1–3 qualify independently of browsing age. |
+| 4 | **Recent browsing** | Viewed Product on **at least 2 different days within the last 14 days**. Browsing 15–30 days ago does **not** qualify, and neither does browsing on a single day, when it is the person's only signal. Signals 1–3 qualify on their own, whatever the browsing. |
+
+### Genuine shopping vs. checking an existing order
+
+Product views right after a purchase are often the customer checking what they bought. They may open the product from an order or shipping email, or from their account. Treat browsing as **order-checking, not shopping intent** when the browsing is the person's only signal and all of these are true:
+- they ordered in the last 90 days;
+- they clicked a transactional email (order or shipping updates) in the same period;
+- they have no campaign click in the last 90 days.
+
+Evidence from 28 Dec, among people whose only signal was browsing:
+- One-day browsers: 115 of 120 had ordered in the last 90 days and 109 had clicked a transactional email. Their campaign click rate was 0.23%.
+- The 49 removed under the single-day rule had **zero** campaign clicks in 90 days.
+
+Report people who browsed on several days but match this pattern as a separate group before every send. On 28 Dec there were 55 still in the list for campaign 09. Remove them only with the account owner's approval.
 
 ## 3. Standing exclusions (always applied as dynamic segments)
 
