@@ -143,3 +143,22 @@ Changing the email copy alone does not solve this, because any link to the shop 
 4. **Hold campaign 09 until the five claims are fixed** on the site, then reuse the approved design and the 294 audience, refreshed on the send day.
 
 Not viable: a Klaviyo-hosted lookbook or landing page. Its "shop" buttons would still lead to the same product pages.
+
+## Flow audit, last 30 days (read-only, 28 Dec)
+
+| Flow | Recipients | Orders / revenue | Bounce rate | Unsubscribe rate | Notes |
+|---|---|---|---|---|---|
+| Welcome WVjBYy | 256 | 13 / £796 | 2.7% | 1.2% | Best performer. Email 1 (QV2UQu) brought 13 orders; its bounce rate is 3.6%. |
+| Abandoned checkout VyqwJ3 | 1,313 | 14 / £800 | **4.3%** | 1.3% | Email 1 (WrFkpK) bounces 7.0%. Since the bot filter went in on 21 Dec, the 7-day bounce rate is about 2.3% (baseline 5.3%), so it is improving. |
+| Browse abandonment XMZW5u | 888 | 2 / £158 | 0.5% | 1.5% | Message XaYTsR: 2.7% unsubscribes and **1 spam complaint (0.30%, above the 0.1% limit)**. |
+| Post-purchase v2 Vbit8r | 1,187 | 1 / £10 | 0.8% | 0.9% | Message VD4Z4g: 505 recipients, 1% click rate, 1% unsubscribes, no orders. |
+| Abandoned cart RXzvFX | 84 | 1 / £99 | 2.4% | 0% | Low volume. |
+| Order journey XKJgAY | 1,712 | n/a | 1.1% | 0.06% | 35% click rate, from people tracking orders. |
+
+Also in the report: TGrCSn (now set to manual) and UV7yht (now in draft) still show sends from earlier in the 30-day window. Nothing was changed. Any edit to a live flow needs the owner's approval.
+
+**Recommendations, all awaiting approval:**
+1. Rework or pause browse-abandonment message XaYTsR, because of its spam complaint and unsubscribe rate.
+2. Review the content and timing of post-purchase message VD4Z4g.
+3. Extend the bot and typo-domain filter to abandoned-checkout emails 3 and 4 (item B2 in the action plan).
+4. Turn on address validation in Lasso checkout, which needs Justin (item B4).
