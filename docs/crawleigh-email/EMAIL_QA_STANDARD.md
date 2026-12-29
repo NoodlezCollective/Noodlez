@@ -39,6 +39,9 @@ Every claim must be backed by evidence available today.
 | Urgency ("limited time", "ends soon") | Only with a real, stated end date. |
 | Returns and exchanges | Must match the refund policy: 30 days, unworn, tags on; contact first for exchanges. |
 | Channels | No Instagram links or blocks. |
+| Service promises ("real people read every message", "a real person will help") | Not allowed unless staffing is verified. Use "Reply to this email and we'll help." |
+| "Bought together", "pairs with what you ordered" | Only when the products are generated from order data for that recipient. Static picks use neutral headings. |
+| "Favourites", "most-loved", "customer favourites" (incl. preheaders and headings) | Same rule as "best-selling": evidence required, otherwise neutral ("pieces to explore", "more for winter"). |
 
 Also check text inside images, such as hero banners, not just the HTML copy.
 
@@ -48,7 +51,8 @@ Also check text inside images, such as hero banners, not just the HTML copy.
 - Every product shown is available, checked via `/products/<handle>.js`.
 - Every price shown equals the live price.
 - Every photo shows the linked product, using the brand's own original photography: no other brand's assets, no AI-altered garments.
-- Re-run this check monthly on all live flow templates. Products get retired, and on 28 Dec 2026 five had gone dead (404).
+- Re-run this check monthly on all live flow templates. Products get retired. On 28 Dec 2026 five had gone dead (404), and two more were found in the Order journey emails the same day.
+- Replacement products: match the old item's category and price where possible, and update every reference (link, image, alt, name, description) in every locale branch.
 
 ## 3. Currency accuracy
 
@@ -97,3 +101,28 @@ Also check text inside images, such as hero banners, not just the HTML copy.
   - unsubscribe rate
   - spam complaints
 - Roll back from the backup if unsubscribes or spam complaints rise materially.
+
+## 9. Footer and compliance
+
+- Every marketing email footer contains:
+  - `{% unsubscribe_link %}` or `[unsubscribe_tag]`
+  - `{% manage_preferences_link %}`
+  - `{{ organization.name }}, {{ organization.full_address }}`
+- Never hard-code the address. It comes from the Klaviyo account settings (VXSrV6: Hong Kong address on file). Changing the account address needs explicit approval.
+- `render_email_template` leaves `organization.*` empty, so a footer that shows only ", " in an API preview is expected. Confirm the real footer from a Gmail test.
+
+## 10. Dynamic variables
+
+- Every variable must exist on the flow's trigger event. Check this against a sample of real events (property keys only, no PII).
+- Use one consistent access path per template (e.g. `event.extra` vs `event|lookup:'$extra'`). Verify it resolves on a real event before relying on it to show or hide content.
+- `first_name` always has a default.
+- Product names from cart events may already include the variant ("Name - Black / M"). Don't append the variant again.
+
+## 11. Transactional and order emails
+
+- Order, shipping and delivery emails carry order information first. Add no new promotional content (discount blocks, multi-buy tiers, urgency) without explicit approval.
+- Existing promotional blocks in these emails are listed for review in each audit; they stay until the owner decides.
+
+## 12. Audit cadence
+
+- Run a full one-pass audit of every live email (checks 1–11) monthly and after any product range change. Latest: [live-email-audit-2026-12-29.md](live-email-audit-2026-12-29.md).

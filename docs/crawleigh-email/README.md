@@ -9,6 +9,7 @@ These files are the permanent reference for future Crawleigh email work.
 | [flow-audit-2026-12-28.md](flow-audit-2026-12-28.md) | Audit of 5 flows (setup, copy, links, performance) and the corrections it recommends. |
 | [EMAIL_QA_STANDARD.md](EMAIL_QA_STANDARD.md) | **Mandatory** QA checks for every email before it goes live: claims, links and availability, currency, recent-buyer targeting, gender branching, saved-config read-back, mobile. |
 | [implementation-2026-12-28.md](implementation-2026-12-28.md) | Live template changes made on 28 Dec 2026, with verification, the browse exclusion analysis, monitoring dates and open items. |
+| [live-email-audit-2026-12-29.md](live-email-audit-2026-12-29.md) | One-pass audit of all live emails (28–29 Dec 2026): fixes applied, footer finding, items awaiting approval, international/WELCOME10 findings. |
 
 Rules for anyone editing these files:
 - Aggregate figures only. Never add profile IDs, email addresses or other customer data.
