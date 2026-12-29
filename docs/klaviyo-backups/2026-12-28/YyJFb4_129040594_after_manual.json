@@ -1,0 +1,134 @@
+{
+ "captured_at": "2026-12-29T00:08:26Z (after setting XS1 to manual; read back from Klaviyo)",
+ "account": "QWzdRr",
+ "flow": "YyJFb4",
+ "action": {
+  "id": "129040594",
+  "type": "send-email",
+  "created": "2026-12-16T04:07:58+00:00",
+  "updated": "2026-12-29T00:08:26+00:00",
+  "definition": {
+   "id": "129040594",
+   "type": "send-email",
+   "data": {
+    "message": {
+     "from_email": "info@thesculpstore.com",
+     "from_label": "TheSculpStore",
+     "reply_to_email": "info@thesculpstore.com",
+     "cc_email": null,
+     "bcc_email": null,
+     "subject_line": "Make it a set of three",
+     "preview_text": "Buy 2, get 1 free on selected bras. Mix styles, colours and sizes.",
+     "template_id": "W9hK3W",
+     "smart_sending_enabled": true,
+     "transactional": false,
+     "add_tracking_params": true,
+     "custom_tracking_params": [
+      {
+       "param": "utm_source",
+       "value": "Klaviyo"
+      },
+      {
+       "param": "utm_medium",
+       "value": "{message_type}"
+      },
+      {
+       "param": "utm_campaign",
+       "value": "cross-sell"
+      }
+     ],
+     "additional_filters": {
+      "condition_groups": [
+       {
+        "conditions": [
+         {
+          "type": "profile-metric",
+          "metric_id": "XteH8d",
+          "measurement": "count",
+          "measurement_filter": {
+           "type": "numeric",
+           "operator": "equals",
+           "value": 0
+          },
+          "timeframe_filter": {
+           "type": "date",
+           "operator": "in-the-last",
+           "unit": "day",
+           "quantity": 45
+          },
+          "metric_filters": [
+           {
+            "property": "$value",
+            "filter": {
+             "type": "numeric",
+             "operator": "less-than-or-equal",
+             "value": 5
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "conditions": [
+         {
+          "type": "profile-metric",
+          "metric_id": "XteH8d",
+          "measurement": "count",
+          "measurement_filter": {
+           "type": "numeric",
+           "operator": "equals",
+           "value": 0
+          },
+          "timeframe_filter": {
+           "type": "date",
+           "operator": "in-the-last",
+           "unit": "day",
+           "quantity": 45
+          },
+          "metric_filters": [
+           {
+            "property": "Total Discounts",
+            "filter": {
+             "type": "numeric",
+             "operator": "greater-than-or-equal",
+             "value": 20
+            }
+           },
+           {
+            "property": "$value",
+            "filter": {
+             "type": "numeric",
+             "operator": "less-than-or-equal",
+             "value": 30
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "conditions": [
+         {
+          "type": "profile-group-membership",
+          "is_member": false,
+          "group_ids": [
+           "SJPazY"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "name": "XS1 \u2014 Make it a set of three",
+     "id": "SyrY2Y"
+    },
+    "status": "manual"
+   },
+   "links": {
+    "next": null
+   }
+  }
+ },
+ "flow_status_after": "manual"
+}

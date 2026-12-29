@@ -175,3 +175,33 @@ Full evidence: `docs/qa/2026-12-28-total-discounts-and-cutover-tests.md`.
   - Verified as a segment on real data (53 = 53 expected).
 - Cross-sell v4 `YyJFb4` was **not** modified.
 - Complete the Set `SL2sGn`: PP2 (116526562) was set to **Manual** after confirming 0 pending recipients (0 sends 4–28 Dec). The flow now reads `manual`, and the draft TEST action and the 13-Nov gate are preserved. Backups: `docs/klaviyo-backups/2026-12-28/SL2sGn_before_manual.json` and `SL2sGn_after_manual.json`. The section 7 duplicate risk is removed even if the gate is ever edited, as long as PP2 stays Manual.
+
+## 12. Temporary hold: XS1 set to Manual (29 Dec 2026, 00:08 UTC)
+
+**Approved by Cheryl.** Account QWzdRr / TheSculpStore confirmed before and after the change.
+
+**What changed:** only the status of XS1 "Make it a set of three" (action 129040594, message SyrY2Y, flow YyJFb4) changed. It went from `live` to `manual`, and the flow status now reads `manual`.
+
+**Unchanged** (the before and after configs match field for field):
+- trigger (Delivered Shipment)
+- 14-day delay
+- message filters (rules X, Y and the SJPazY exclusion)
+- template W9hK3W
+- subject and preview text
+- sender
+- smart sending
+- UTM parameters
+
+**Backups:** `docs/klaviyo-backups/2026-12-28/YyJFb4_129040594_before_manual.json` and `..._after_manual.json`.
+
+**Why it's on hold:**
+- Rules X and Y filter on each order's value (`$value`). Tests on 28 Dec showed that Klaviyo matches nothing with per-order value filters, so both rules exclude nobody.
+- With the email live, exchange and top-up customers would have received XS1 from about 30 Dec, so the exchange protection was not working.
+- The hold stays until a corrected rule based on total order value has been tested against historical orders and Cheryl approves turning it back on.
+
+**Customers waiting:**
+- No customer had reached XS1 when it was set to Manual. There have been 0 sends since the flow went live on 16 Dec, and the first customers were due to reach it around 30 Dec.
+- Customers with deliveries since 16 Dec are still waiting in the 14-day delay. If they reach XS1 while it is Manual, Klaviyo holds them in its manual queue and does not send.
+- Turning the email back on does not send held messages automatically. Before reactivating, Cheryl decides whether to send or discard the queue.
+
+**Rollback:** run the same `update_flow_action` call with status `live`. Do this only with Cheryl's approval.
