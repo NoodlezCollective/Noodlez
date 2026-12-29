@@ -129,3 +129,47 @@ I created three segments named "TEST — XS1 corrected rule check (delete)". The
 - `corrected_rule_evaluation.txt`: full output for the corrected rule, plus summaries for the saved config (as evaluated, and if `$value` worked), the X′ variant, and the 44/46-day windows.
 - `segment_predict.py`: local prediction of the TEST segment counts.
 - Raw inputs are in the session scratchpad (`d29x/`, `day28/dsx/`, `exch/`, `wb3qa/`) and contain personal data, so they are not committed.
+
+## 8. Applied 29 Dec (approved by Cheryl): queued-customer verification
+**Change (made by the coordinator session, not in this check).** XS1 action 129040594 `additional_filters` were replaced with `proposed_corrected_additional_filters.json`. Status stays **manual**, and the SJPazY hold group is kept.
+- Read-back: the saved filters match the proposal exactly.
+- Backups: `docs/klaviyo-backups/2026-12-28/YyJFb4_129040594_before_corrected_rule.json` and `..._after_corrected_rule.json`.
+- The action's `updated` timestamp stayed at **2026-12-29T00:08:26Z** (from the Manual change), even though the filters changed. The read-back, not the timestamp, confirms the save.
+
+This verification was read-only on flows, actions and campaigns. No status change, no filter edit, no queued email released, and Winback v2/v3 and Shopify were not touched.
+
+**Data refresh (00:40 UTC).**
+- 26 Delivered Shipment events since 28 Dec 23:00, of which **22 are new** (all on 29 Dec, 00:05–00:37 UTC): 20 genuine, 1 exchange, 1 top-up.
+- **0 new Placed Orders** since 28 Dec 22:38 UTC.
+- All 22 new deliveries link to known orders. They were ordered 12–23 days before delivery because of Christmas shipping.
+
+**Queued population** (deliveries since go-live 16 Dec 04:07, after 30-day re-entry and the live flow filter):
+
+| | Earlier check | Now |
+|---|---|---|
+| Deliveries | 670 | 692 |
+| Entries queued for XS1 | 659 | 681 |
+| Excluded by the applied rule | 24 (19 exchange, 5 top-up) | **24 (19 exchange, 5 top-up), the same profiles** |
+| Genuine customers excluded | 0 | **0** |
+| Left via a new order since the earlier check | – | 0 (no new orders) |
+| Exchange/top-up entries that will still be sent | 0 | **2 (new 29 Dec deliveries, due 12 Jan)** |
+
+The 2 new misses are both expected residual types, and both are safe (no genuine customer affected):
+- A top-up order worth £38.94 with a discount of £69.90: above the £30 limit.
+- A £3.99 exchange whose customer also has a genuine order in the window (£95.88, discount £23.97). The discounted orders therefore total more than £30. This is the first real instance of the "exchange plus discounted genuine order in the same 45 days" miss.
+
+**One boundary case.** One of the 24 is a £3.99 exchange due on 5 Jan at 23:19. The customer's original genuine order (£69.90, discount ≥ £20) was placed on 21 Nov at 14:16, about 9 hours before the window starts (21 Nov 23:19).
+- If flows measure the 45 days to the second, it is excluded, as predicted.
+- If flows count from midnight, as segments do, the original order falls inside the window and the email is sent.
+
+So expect **23 certain and 1 boundary-dependent exclusion**.
+
+**Klaviyo cross-check.** I ran an account check (QWzdRr), then created TEST segment XacD56 "TEST — XS1 applied rule check (delete)" with the would-be-excluded logic: count(TD ≥ 20, 45 d) ≥ 1 AND sum(value, TD ≥ 20, 45 d) ≤ 30.
+- **87 members, identical by profile id to the local prediction (87/87).**
+- **22 of the 24 predicted queued exclusions are members.** The other 2 are not members *today* but are expected to be excluded *at send time*, which is consistent. Their original discounted genuine order is still inside today's window (from 14 Nov) but falls outside the send-time window. One of these 2 is the boundary case above; the other is a £28.94 top-up due 11 Jan.
+- **0 of the 657 queued customers who pass the rule are members.** No unexpected exclusions.
+- The segment was deleted after an account check, and `get_segment` returns 404.
+
+**Still open.**
+- Flow-side evaluation of `sum` can only be confirmed after sends. Compare XS1's skipped recipients against these 24 (23 + 1 boundary) when the queue is reviewed.
+- The queued messages are **not released**. Whether to send or discard them is Cheryl's separate decision.

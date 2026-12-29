@@ -95,7 +95,7 @@ FLOW_FILTER = {'condition_groups': [{'conditions': [{'type': 'profile-metric', '
 
 # ---- Delivered Shipment data: 7,000 events (31 Jul - 24 Dec) + 154 events fetched 29 Dec (24-29 Dec) ----
 ev = []; ids = set()
-for f in sorted(glob.glob(S + 'day28/dsx/e*.json')) + [S + 'd29x/ds_raw1.json']:
+for f in sorted(glob.glob(S + 'day28/dsx/e*.json')) + [S + 'd29x/ds_raw1.json'] + sorted(glob.glob(S + 'd29x/ds_raw[2-9].json')):
     for e in json.load(open(f))['result']['data']:
         if e['id'] in ids: continue
         ids.add(e['id']); a = e['attributes']; p = a['event_properties']
