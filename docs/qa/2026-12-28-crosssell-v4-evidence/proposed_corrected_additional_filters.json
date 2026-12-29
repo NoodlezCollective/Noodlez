@@ -1,0 +1,71 @@
+{
+ "condition_groups": [
+  {
+   "conditions": [
+    {
+     "type": "profile-metric",
+     "metric_id": "XteH8d",
+     "measurement": "count",
+     "measurement_filter": {
+      "type": "numeric",
+      "operator": "equals",
+      "value": 0
+     },
+     "timeframe_filter": {
+      "type": "date",
+      "operator": "in-the-last",
+      "unit": "day",
+      "quantity": 45
+     },
+     "metric_filters": [
+      {
+       "property": "Total Discounts",
+       "filter": {
+        "type": "numeric",
+        "operator": "greater-than-or-equal",
+        "value": 20
+       }
+      }
+     ]
+    },
+    {
+     "type": "profile-metric",
+     "metric_id": "XteH8d",
+     "measurement": "sum",
+     "measurement_filter": {
+      "type": "numeric",
+      "operator": "greater-than",
+      "value": 30
+     },
+     "timeframe_filter": {
+      "type": "date",
+      "operator": "in-the-last",
+      "unit": "day",
+      "quantity": 45
+     },
+     "metric_filters": [
+      {
+       "property": "Total Discounts",
+       "filter": {
+        "type": "numeric",
+        "operator": "greater-than-or-equal",
+        "value": 20
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "conditions": [
+    {
+     "type": "profile-group-membership",
+     "is_member": false,
+     "group_ids": [
+      "SJPazY"
+     ]
+    }
+   ]
+  }
+ ]
+}

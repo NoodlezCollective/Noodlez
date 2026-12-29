@@ -1,0 +1,113 @@
+== CORRECTED (A + Z) | $value metric filters never match | window shift 0
+deliveries 7154 2026-07-31 -> 2026-12-29 | orders 7915 to 2026-12-28 22:38:47+00:00
+HISTORY (deliveries 31 Jul - 15 Dec, steady state, 30-day re-entry)
+  baseline XS1 sends 5880 | removed 44
+    36 exchange/top-up delivery
+    2 genuine delivery, same customer had an exchange/top-up order in window
+    6 hold list SJPazY
+     case: genuine delivery, same customer had an exchange/top-up order in window | 2026-10-03 delivery (gen): window orders [topup -0d value 10.00 TD 38.94]
+     case: genuine delivery, same customer had an exchange/top-up order in window | 2026-10-31 delivery (gen): window orders [topup -12d value 21.96 TD 101.88]
+  exchange/top-up deliveries reaching XS1 send: 37 | removed 36 | missed (still sent) 1 Counter({'topup': 1})
+     miss: 2026-12-06 topup | 45d window orders: [('topup', -13, 38.94, 64.9)]
+HISTORY incl. 16-24 Dec (same population as the earlier 6,367 run)
+  baseline XS1 sends 6366 | removed 51
+    43 exchange/top-up delivery
+    2 genuine delivery, same customer had an exchange/top-up order in window
+    6 hold list SJPazY
+     case: genuine delivery, same customer had an exchange/top-up order in window | 2026-10-03 delivery (gen): window orders [topup -0d value 10.00 TD 38.94]
+     case: genuine delivery, same customer had an exchange/top-up order in window | 2026-10-31 delivery (gen): window orders [topup -12d value 21.96 TD 101.88]
+  exchange/top-up deliveries reaching XS1 send: 44 | removed 43 | missed (still sent) 1 Counter({'topup': 1})
+     miss: 2026-12-06 topup | 45d window orders: [('topup', -13, 38.94, 64.9)]
+MONTHLY (by delivery month, history to 15 Dec):
+   2026-07 {'sends': 3}
+   2026-08 {'sends': 109, 'removed:exchange/top-up delivery': 1}
+   2026-09 {'sends': 958, 'removed:exchange/top-up delivery': 1, 'removed:hold list SJPazY': 1}
+   2026-10 {'sends': 2255, 'removed:genuine delivery, same c': 2, 'removed:exchange/top-up delivery': 13, 'removed:hold list SJPazY': 3}
+   2026-11 {'sends': 1744, 'removed:exchange/top-up delivery': 15, 'removed:hold list SJPazY': 2}
+   2026-12 {'sends': 811, 'removed:exchange/top-up delivery': 6}
+V4 PENDING: deliveries since 16 Dec 673 Counter({'12-24': 184, '12-28': 109, '12-17': 78, '12-21': 61, '12-16': 56, '12-22': 54, '12-23': 37, '12-20': 35, '12-19': 29, '12-18': 27, '12-25': 2, '12-29': 1})
+  entries after 30-day re-entry and passing live flow filter (orders to 2026-12-28 22:38:47+00:00 ): 662
+  removed by additional_filters 24 Counter({'exchange/top-up delivery': 24}) | by delivery class Counter({'ex0': 19, 'topup': 5})
+  exchange/top-up entries still sent: 0
+  send dates of removed: [('01-01', 1), ('01-03', 2), ('01-04', 1), ('01-05', 2), ('01-06', 2), ('01-07', 7), ('01-11', 3), ('12-30', 3), ('12-31', 3)]
+
+#### out_saved (summary lines)
+== SAVED (live X,Y,Z) as Klaviyo evaluates | $value metric filters never match | window shift 0
+  baseline XS1 sends 5880 | removed 6
+    6 hold list SJPazY
+  exchange/top-up deliveries reaching XS1 send: 37 | removed 0 | missed (still sent) 37 Counter({'ex0': 20, 'topup': 17})
+  baseline XS1 sends 6366 | removed 6
+    6 hold list SJPazY
+  exchange/top-up deliveries reaching XS1 send: 44 | removed 0 | missed (still sent) 44 Counter({'ex0': 27, 'topup': 17})
+V4 PENDING: deliveries since 16 Dec 673 Counter({'12-24': 184, '12-28': 109, '12-17': 78, '12-21': 61, '12-16': 56, '12-22': 54, '12-23': 37, '12-20': 35, '12-19': 29, '12-18': 27, '12-25': 2, '12-29': 1})
+  entries after 30-day re-entry and passing live flow filter (orders to 2026-12-28 22:38:47+00:00 ): 662
+  removed by additional_filters 0 Counter() | by delivery class Counter()
+  exchange/top-up entries still sent: 24
+
+#### out_savedw (summary lines)
+== SAVED if value filters worked | $value metric filters WORK | window shift 0
+  baseline XS1 sends 5880 | removed 44
+    36 exchange/top-up delivery
+    2 genuine delivery, same customer had an exchange/top-up order in window
+    6 hold list SJPazY
+  exchange/top-up deliveries reaching XS1 send: 37 | removed 36 | missed (still sent) 1 Counter({'topup': 1})
+  baseline XS1 sends 6366 | removed 51
+    43 exchange/top-up delivery
+    2 genuine delivery, same customer had an exchange/top-up order in window
+    6 hold list SJPazY
+  exchange/top-up deliveries reaching XS1 send: 44 | removed 43 | missed (still sent) 1 Counter({'topup': 1})
+V4 PENDING: deliveries since 16 Dec 673 Counter({'12-24': 184, '12-28': 109, '12-17': 78, '12-21': 61, '12-16': 56, '12-22': 54, '12-23': 37, '12-20': 35, '12-19': 29, '12-18': 27, '12-25': 2, '12-29': 1})
+  entries after 30-day re-entry and passing live flow filter (orders to 2026-12-28 22:38:47+00:00 ): 662
+  removed by additional_filters 24 Counter({'exchange/top-up delivery': 24}) | by delivery class Counter({'ex0': 19, 'topup': 5})
+  exchange/top-up entries still sent: 0
+
+#### out_AX (summary lines)
+== A + X' (sum all orders >5) + Z | $value metric filters never match | window shift 0
+  baseline XS1 sends 5880 | removed 44
+    36 exchange/top-up delivery
+    2 genuine delivery, same customer had an exchange/top-up order in window
+    6 hold list SJPazY
+  exchange/top-up deliveries reaching XS1 send: 37 | removed 36 | missed (still sent) 1 Counter({'topup': 1})
+  baseline XS1 sends 6366 | removed 51
+    43 exchange/top-up delivery
+    2 genuine delivery, same customer had an exchange/top-up order in window
+    6 hold list SJPazY
+  exchange/top-up deliveries reaching XS1 send: 44 | removed 43 | missed (still sent) 1 Counter({'topup': 1})
+V4 PENDING: deliveries since 16 Dec 673 Counter({'12-24': 184, '12-28': 109, '12-17': 78, '12-21': 61, '12-16': 56, '12-22': 54, '12-23': 37, '12-20': 35, '12-19': 29, '12-18': 27, '12-25': 2, '12-29': 1})
+  entries after 30-day re-entry and passing live flow filter (orders to 2026-12-28 22:38:47+00:00 ): 662
+  removed by additional_filters 24 Counter({'exchange/top-up delivery': 24}) | by delivery class Counter({'ex0': 19, 'topup': 5})
+  exchange/top-up entries still sent: 0
+
+#### out_A44 (summary lines)
+== A+Z 44d | $value metric filters never match | window shift -1.0
+  baseline XS1 sends 5880 | removed 44
+    36 exchange/top-up delivery
+    2 genuine delivery, same customer had an exchange/top-up order in window
+    6 hold list SJPazY
+  exchange/top-up deliveries reaching XS1 send: 37 | removed 36 | missed (still sent) 1 Counter({'topup': 1})
+  baseline XS1 sends 6366 | removed 51
+    43 exchange/top-up delivery
+    2 genuine delivery, same customer had an exchange/top-up order in window
+    6 hold list SJPazY
+  exchange/top-up deliveries reaching XS1 send: 44 | removed 43 | missed (still sent) 1 Counter({'topup': 1})
+V4 PENDING: deliveries since 16 Dec 673 Counter({'12-24': 184, '12-28': 109, '12-17': 78, '12-21': 61, '12-16': 56, '12-22': 54, '12-23': 37, '12-20': 35, '12-19': 29, '12-18': 27, '12-25': 2, '12-29': 1})
+  entries after 30-day re-entry and passing live flow filter (orders to 2026-12-28 22:38:47+00:00 ): 662
+  removed by additional_filters 24 Counter({'exchange/top-up delivery': 24}) | by delivery class Counter({'ex0': 19, 'topup': 5})
+  exchange/top-up entries still sent: 0
+
+#### out_A46 (summary lines)
+== A+Z 46d | $value metric filters never match | window shift 1.0
+  baseline XS1 sends 5880 | removed 44
+    36 exchange/top-up delivery
+    2 genuine delivery, same customer had an exchange/top-up order in window
+    6 hold list SJPazY
+  exchange/top-up deliveries reaching XS1 send: 37 | removed 36 | missed (still sent) 1 Counter({'topup': 1})
+  baseline XS1 sends 6366 | removed 51
+    43 exchange/top-up delivery
+    2 genuine delivery, same customer had an exchange/top-up order in window
+    6 hold list SJPazY
+  exchange/top-up deliveries reaching XS1 send: 44 | removed 43 | missed (still sent) 1 Counter({'topup': 1})
+V4 PENDING: deliveries since 16 Dec 673 Counter({'12-24': 184, '12-28': 109, '12-17': 78, '12-21': 61, '12-16': 56, '12-22': 54, '12-23': 37, '12-20': 35, '12-19': 29, '12-18': 27, '12-25': 2, '12-29': 1})
+  entries after 30-day re-entry and passing live flow filter (orders to 2026-12-28 22:38:47+00:00 ): 662
+  removed by additional_filters 23 Counter({'exchange/top-up delivery': 23}) | by delivery class Counter({'ex0': 18, 'topup': 5})
+  exchange/top-up entries still sent: 1
