@@ -1,0 +1,162 @@
+{
+ "account": "QWzdRr / TheSculpStore (get_account_details 2026-12-30 00:2x UTC)",
+ "source": "get_flow_action 130265042, read 2026-12-30",
+ "flow": "V8dQMa (status draft)",
+ "updated": "2026-12-28T05:59:35+00:00",
+ "definition": {
+  "id": "130265042",
+  "type": "conditional-split",
+  "data": {
+   "profile_filter": {
+    "condition_groups": [
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "VENPBJ",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "greater-than-or-equal",
+         "value": 1
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "in-the-last",
+         "unit": "day",
+         "quantity": 61
+        },
+        "metric_filters": [
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 11060052361555
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "VENPBJ",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "equals",
+         "value": 0
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "in-the-last",
+         "unit": "day",
+         "quantity": 61
+        },
+        "metric_filters": [
+         {
+          "property": "Collections",
+          "filter": {
+           "type": "list",
+           "operator": "not-contains-any",
+           "value": [
+            "Bras",
+            "Full Bust Bras (D+)",
+            "Curve Bras"
+           ]
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 10838515450195
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 11141472977235
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 10873418580307
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 10873685606739
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 10873864520019
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 11060052361555
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "VENPBJ",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "equals",
+         "value": 0
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "in-the-last",
+         "unit": "day",
+         "quantity": 61
+        },
+        "metric_filters": [
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "equals",
+           "value": 10763254235475
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "links": {
+   "next_if_true": "130265043",
+   "next_if_false": "130265044"
+  }
+ }
+}

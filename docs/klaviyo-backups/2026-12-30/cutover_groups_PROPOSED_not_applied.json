@@ -1,0 +1,78 @@
+{
+ "NOT_APPLIED": "Prepared for Cheryl's decision only. Nothing here has been saved to Klaviyo.",
+ "T_placeholder": "2027-01-DDT00:00:00+00:00 (London midnight; GMT in January so +00:00)",
+ "v2_Rm28YB_new_flow_filter_group": {
+  "conditions": [
+   {
+    "type": "profile-metric",
+    "metric_id": "XteH8d",
+    "measurement": "count",
+    "measurement_filter": {
+     "type": "numeric",
+     "operator": "equals",
+     "value": 0
+    },
+    "timeframe_filter": {
+     "type": "date",
+     "operator": "after",
+     "date": "2027-01-DDT00:00:00+00:00"
+    },
+    "metric_filters": null
+   }
+  ]
+ },
+ "v3_V8dQMa_new_flow_filter_group": {
+  "conditions": [
+   {
+    "type": "profile-metric",
+    "metric_id": "XteH8d",
+    "measurement": "sum",
+    "measurement_filter": {
+     "type": "numeric",
+     "operator": "greater-than",
+     "value": 5
+    },
+    "timeframe_filter": {
+     "type": "date",
+     "operator": "after",
+     "date": "2027-01-DDT00:00:00+00:00"
+    },
+    "metric_filters": null
+   }
+  ]
+ },
+ "v3_flow_filter_group3_replacement": {
+  "conditions": [
+   {
+    "type": "profile-metric",
+    "metric_id": "XteH8d",
+    "measurement": "count",
+    "measurement_filter": {
+     "type": "numeric",
+     "operator": "equals",
+     "value": 0
+    },
+    "timeframe_filter": {
+     "type": "date",
+     "operator": "flow-start"
+    },
+    "metric_filters": null
+   },
+   {
+    "type": "profile-metric",
+    "metric_id": "XteH8d",
+    "measurement": "sum",
+    "measurement_filter": {
+     "type": "numeric",
+     "operator": "less-than-or-equal",
+     "value": 5
+    },
+    "timeframe_filter": {
+     "type": "date",
+     "operator": "flow-start"
+    },
+    "metric_filters": null
+   }
+  ]
+ }
+}

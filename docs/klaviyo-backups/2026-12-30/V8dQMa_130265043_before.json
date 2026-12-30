@@ -1,0 +1,47 @@
+{
+ "account": "QWzdRr / TheSculpStore (get_account_details 2026-12-30 00:2x UTC)",
+ "source": "get_flow_action 130265043, read 2026-12-30",
+ "flow": "V8dQMa (status draft)",
+ "updated": "2026-12-28T04:42:04+00:00",
+ "definition": {
+  "id": "130265043",
+  "type": "send-email",
+  "data": {
+   "message": {
+    "from_email": "info@thesculpstore.com",
+    "from_label": "TheSculpStore",
+    "reply_to_email": "info@thesculpstore.com",
+    "cc_email": null,
+    "bcc_email": null,
+    "subject_line": "One on. One in the wash. One spare.",
+    "preview_text": "Buy 2 selected bras, get the third free.",
+    "template_id": "SGLUE4",
+    "smart_sending_enabled": true,
+    "transactional": false,
+    "add_tracking_params": false,
+    "custom_tracking_params": null,
+    "additional_filters": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SJPazY"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "name": "WB3-B — Bras (60d)",
+    "id": "QUm39z"
+   },
+   "status": "draft"
+  },
+  "links": {
+   "next": null
+  }
+ }
+}

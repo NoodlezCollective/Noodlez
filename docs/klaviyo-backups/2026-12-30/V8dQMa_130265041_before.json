@@ -1,0 +1,19 @@
+{
+ "account": "QWzdRr / TheSculpStore (get_account_details 2026-12-30 00:2x UTC)",
+ "source": "get_flow_action 130265041, read 2026-12-30",
+ "flow": "V8dQMa (status draft)",
+ "updated": "2026-12-28T04:42:04+00:00",
+ "definition": {
+  "id": "130265041",
+  "type": "time-delay",
+  "data": {
+   "unit": "days",
+   "value": 60,
+   "secondary_value": null,
+   "timezone": "profile"
+  },
+  "links": {
+   "next": "130265042"
+  }
+ }
+}

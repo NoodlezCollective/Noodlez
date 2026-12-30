@@ -1,0 +1,213 @@
+{
+ "account": "QWzdRr / TheSculpStore (get_account_details 2026-12-30 00:2x UTC)",
+ "source": "get_flow_action 130265044, read 2026-12-30",
+ "flow": "V8dQMa (status draft)",
+ "updated": "2026-12-28T05:59:38+00:00",
+ "definition": {
+  "id": "130265044",
+  "type": "conditional-split",
+  "data": {
+   "profile_filter": {
+    "condition_groups": [
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "VENPBJ",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "greater-than-or-equal",
+         "value": 1
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "in-the-last",
+         "unit": "day",
+         "quantity": 61
+        },
+        "metric_filters": [
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 11060052361555
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "VENPBJ",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "equals",
+         "value": 0
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "in-the-last",
+         "unit": "day",
+         "quantity": 61
+        },
+        "metric_filters": [
+         {
+          "property": "Collections",
+          "filter": {
+           "type": "list",
+           "operator": "not-contains-any",
+           "value": [
+            "Shapewear Bodysuits",
+            "Bodysuits",
+            "Plus Size Bodysuits",
+            "Shorts",
+            "Underwear",
+            "Thongs",
+            "Waist Trainer",
+            "Jumpsuits"
+           ]
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 10340154409299
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 10725147181395
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 10893848183123
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 10877688512851
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 11038282547539
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 11141532942675
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 11141542838611
+          }
+         },
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "not-equals",
+           "value": 11060052361555
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "VENPBJ",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "equals",
+         "value": 0
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "in-the-last",
+         "unit": "day",
+         "quantity": 61
+        },
+        "metric_filters": [
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "equals",
+           "value": 10815623397715
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "VENPBJ",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "equals",
+         "value": 0
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "in-the-last",
+         "unit": "day",
+         "quantity": 61
+        },
+        "metric_filters": [
+         {
+          "property": "ProductID",
+          "filter": {
+           "type": "numeric",
+           "operator": "equals",
+           "value": 10861122027859
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "links": {
+   "next_if_true": "130265045",
+   "next_if_false": "130265046"
+  }
+ }
+}
