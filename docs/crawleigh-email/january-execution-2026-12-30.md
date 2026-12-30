@@ -259,3 +259,5 @@ Proposed targeting (draft only, not applied):
 - The Klaviyo API/MCP can only change a flow's status, not its re-entry setting. The flow is unchanged (14 days).
 - Manual step in the Klaviyo UI: Flows → "Claude - Browse abandonment" → Trigger → Re-entry: change 14 to 30 days. Nothing else changes.
 - Monitoring: +7d 6 Jan, +14d 13 Jan, +30d 29 Jan. Each check first confirms that re-entry is 30 days.
+
+**Browse re-entry: applied (30 Dec, manually in the Klaviyo UI).** Verified through the API: XMZW5u `reentry_criteria` = 30 days. Trigger, filters, emails, templates and the 2h/1d/3d delays are unchanged; the flow is still live. Monitoring on 6, 13 and 29 Jan.
