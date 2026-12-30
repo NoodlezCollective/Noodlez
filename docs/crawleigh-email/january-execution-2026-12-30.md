@@ -285,3 +285,17 @@ The approved baseline stays `january-2027-recovery-strategy.md`; that file is un
 7. J2–J4 are decided after each 72h review, not fixed.
 8. Fallback plan B (J1 and J3 only, flow-first) applies if both 09 and 10 show unsubscribes of 1% or more.
 9. Owner-side website trust items (outside email): the open-ended "Up to 50% off" banner, leftover countdown code, and product-page claims.
+
+## Addendum 6 (30 Dec): three targeted Monday sends added
+
+Approved by the user. These are added alongside the Thursday main sends. All are proposed only. Each is built as a draft after the review of the send before it, and is scheduled only with approval.
+
+| Date | Send | Audience | Offer |
+|---|---|---|---|
+| Mon 11 Jan 19:00 | M1 Still deciding? | Viewed or added to cart in the last 14 days, no order since | Buy 2 or more, save 10% |
+| Mon 18 Jan 19:00 | M2 Complete the look | Bought 30-180 days ago, engaged in the last 90 days | Buy 2 or more, save 10% |
+| Mon 25 Jan 19:00 | M3 His winter edit | Men's product viewers in the last 60 days, excluding J4's dress audience | Buy 2 or more, save 10% |
+
+- Frequency guard: a new segment excluding anyone who got 2 or more campaigns in the previous 5 days. It's built and tested before M1 and applied to every January send. Limit: at most 2 campaigns per person in any 6 days.
+- Plan B: if it's triggered (09 and 10 both have unsubscribes of 1% or more), M1-M3 are dropped first.
+- The January strategy document is unchanged.
