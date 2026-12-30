@@ -215,3 +215,28 @@ Proposed targeting (draft only, not applied):
   - 2 of email 2's 4 attributed orders (£104) fell inside that 24h window. Attribution would likely move to email 1 rather than be lost.
 - **B2 (no-order filter on email 2):** 0 orders occurred between email 1 and email 2. The flow filter already covers this, so B2 is redundant. Drop it.
 - **B3 (re-entry 14 to 30 days):** this excludes 26 re-entries (25 profiles) in 90 days, which produced 0 attributed orders. Low risk.
+
+---
+
+## Addendum 2: decisions of 30 Dec and items staged for approval
+
+**Decisions recorded**
+- No campaign on 31 Dec. J1 stays on 7 Jan and will be finalised after the campaign 09 review.
+- Browse email 2 timing: kept at 1 day (B1 rejected). The no-order filter (B2) is dropped as redundant.
+- Welcome drafts UQdk8v / RD66Jk stay pending until the WELCOME10 terms are confirmed. No expiry, minimum-spend or eligibility claims will be added.
+- No live template is replaced until the Gmail review is complete.
+
+**Footer previews:** Gmail tests sent for XAThEZ, UpL4gQ and ThyHCd.
+
+**Popup: draft form V5Z73E (status draft, not live)**
+- Content, list UP4R5A, static WELCOME10 coupon and "Unsubscribe any time." text are identical to the live Tk5rE4.
+- Kept from live: show to unidentified visitors only; 5-day cooldown after closing or submitting.
+- Behaviour: 20 seconds OR 40% scroll ("any").
+- Pages shown: homepage (all 4 locale homepages included), */products/*, */collections/*.
+- Pages excluded: */apps/parcelpanel*, */cart*, */checkout*, */policies/*, */account*.
+- Publishing plan (needs approval): publish V5Z73E and unpublish Tk5rE4 in the same step, so two popups never run at once. Rollback: reverse both.
+- Monitoring after activation: views, submits and submit rate at +24h, +48h and +72h, against the pre-23 Dec baseline (3.72%) and the current version (1.27%).
+
+**Browse re-entry: staged, needs approval**
+- XMZW5u `reentry_criteria` changes from 14 to 30 days. Nothing else in the flow changes.
+- 90-day history: this would have excluded 26 re-entries; those re-entries had 0 attributed orders.
