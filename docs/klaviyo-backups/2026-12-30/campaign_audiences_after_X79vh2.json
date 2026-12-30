@@ -1,0 +1,11 @@
+{"read_back_utc":"2026-12-30T02:21Z","account":"QWzdRr","segment_added":"X79vh2","all_messages_status":"draft",
+"audiences":[
+{"campaign":"01MA35J4RF3MZ2MKKPF97FDXPH","name":"New year, new fit","audience_id":"01MA35J4SQP8PB07QTRZQHZ9WH","included":["RSFTCV","YmPEPY"],"excluded":["SJPazY","UcpjR4","Ufd4YQ","X79vh2","YunCMD"]},
+{"campaign":"01MA35J5YJX9T19V8D3KYEYD2D","name":"New year, new routine","audience_id":"01MA35J602Y6CF772JW7QG5Z3M","included":["Ufd4YQ"],"excluded":["SJPazY","TTaKhy","U8tghn","UcpjR4","UjJM8F","VZvsiP","X79vh2","YunCMD"]},
+{"campaign":"01MAXPQNY08SV6DQH79SVBE45E","name":"W1 Bras","audience_id":"01MAXPQNZ9KGNGWD65215T7T41","included":["U8tghn"],"excluded":["SJPazY","UcpjR4","X79vh2"]},
+{"campaign":"01MAXPQXDXZ9QQHB56VH0ZDNZA","name":"W1 Shapewear","audience_id":"01MAXPQXF901SHZ3PQXEW11DBN","included":["TTaKhy"],"excluded":["SJPazY","U8tghn","UcpjR4","X79vh2"]},
+{"campaign":"01MAXPR5BQ9Z16W4X7NHRCA5FF","name":"W1 Mixed","audience_id":"01MAXPR5CTR876XM0ZA0FWCQJT","included":["UjJM8F"],"excluded":["SJPazY","TTaKhy","U8tghn","UcpjR4","X79vh2"]},
+{"campaign":"01M76YZTQNB5CDHE5YJA3SA5J7","name":"DRAFT SCULP 10 Boxing Day v3","audience_id":"01M76YZTRTP965P7R2T6N3DCZP","included":["RSFTCV"],"excluded":["SJPazY","X79vh2"]},
+{"campaign":"01M76YZVVHHKQE3FVHGGMNMWG5","name":"DRAFT SCULP 11 New Year, new confidence","audience_id":"01M76YZVX7B5CD0GWQV056PDEF","included":["RSFTCV"],"excluded":["SJPazY","X79vh2"]}
+],
+"segment_X79vh2_definition":{"condition_groups":[{"conditions":[{"type":"profile-metric","metric_id":"XteH8d","measurement":"count","measurement_filter":{"type":"numeric","operator":"greater-than-or-equal","value":1},"timeframe_filter":{"type":"date","operator":"in-the-last","unit":"day","quantity":28}},{"type":"profile-group-membership","is_member":true,"group_ids":["SJPazY"]},{"type":"profile-group-membership","is_member":true,"group_ids":["Yg46rB"]}]},{"conditions":[{"type":"profile-metric","metric_id":"QTUrUx","measurement":"count","measurement_filter":{"type":"numeric","operator":"equals","value":0},"timeframe_filter":{"type":"date","operator":"in-the-last","unit":"day","quantity":28}},{"type":"profile-group-membership","is_member":true,"group_ids":["SJPazY"]},{"type":"profile-group-membership","is_member":true,"group_ids":["Yg46rB"]}]}]}}

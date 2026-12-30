@@ -1,0 +1,10 @@
+{"backup_taken_utc":"2026-12-30T02:18Z","account":"QWzdRr","purpose":"Before adding segment X79vh2 (EXCL — Order not yet delivered) to excluded audiences",
+"audiences":[
+{"campaign":"01MA35J4RF3MZ2MKKPF97FDXPH","name":"New year, new fit","audience_id":"01MA35J4SQP8PB07QTRZQHZ9WH","updated":"2026-12-28T06:17:14.271033+00:00","definition":{"name":"Engaged + recent shoppers, excl. activewear interest","included":["RSFTCV","YmPEPY"],"excluded":["SJPazY","UcpjR4","Ufd4YQ","YunCMD"],"priority":0}},
+{"campaign":"01MA35J5YJX9T19V8D3KYEYD2D","name":"New year, new routine","audience_id":"01MA35J602Y6CF772JW7QG5Z3M","updated":"2026-12-30T00:52:05.856220+00:00","definition":{"name":"Activewear interest 30d","included":["Ufd4YQ"],"excluded":["SJPazY","TTaKhy","U8tghn","UcpjR4","UjJM8F","VZvsiP","YunCMD"],"priority":0}},
+{"campaign":"01MAXPQNY08SV6DQH79SVBE45E","name":"W1 Bras","audience_id":"01MAXPQNZ9KGNGWD65215T7T41","updated":"2026-12-28T06:52:16.748750+00:00","definition":{"name":"W1 Bras","included":["U8tghn"],"excluded":["SJPazY","UcpjR4"],"priority":0}},
+{"campaign":"01MAXPQXDXZ9QQHB56VH0ZDNZA","name":"W1 Shapewear","audience_id":"01MAXPQXF901SHZ3PQXEW11DBN","updated":"2026-12-28T06:52:24.429200+00:00","definition":{"name":"W1 Shapewear","included":["TTaKhy"],"excluded":["SJPazY","U8tghn","UcpjR4"],"priority":0}},
+{"campaign":"01MAXPR5BQ9Z16W4X7NHRCA5FF","name":"W1 Mixed","audience_id":"01MAXPR5CTR876XM0ZA0FWCQJT","updated":"2026-12-28T06:52:32.541101+00:00","definition":{"name":"W1 Mixed","included":["UjJM8F"],"excluded":["SJPazY","TTaKhy","U8tghn","UcpjR4"],"priority":0}},
+{"campaign":"01M76YZTQNB5CDHE5YJA3SA5J7","name":"DRAFT SCULP 10 Boxing Day v3","audience_id":"01M76YZTRTP965P7R2T6N3DCZP","updated":"2026-11-12T14:55:39.473321+00:00","definition":{"name":"Explicitly subscribed & engaged 90d","included":["RSFTCV"],"excluded":[],"priority":0}},
+{"campaign":"01M76YZVVHHKQE3FVHGGMNMWG5","name":"DRAFT SCULP 11 New Year, new confidence","audience_id":"01M76YZVX7B5CD0GWQV056PDEF","updated":"2026-11-12T14:55:57.985716+00:00","definition":{"name":"Explicitly subscribed & engaged 90d","included":["RSFTCV"],"excluded":[],"priority":0}}
+]}
