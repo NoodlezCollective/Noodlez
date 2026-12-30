@@ -1,0 +1,2 @@
+24a25
+> <tr><td style="padding:0;"><a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/collections/bodysuits"><img alt="Three women smiling in SCULP shapewear in nude and black" src="https://cdn.klaviyomail.com/company/QWzdRr/images/5fb942df-1caf-4144-b233-b7a7a8e6cf46.jpeg" style="display:block;width:100%;max-width:600px;height:auto;border:0;" width="600"/></a></td></tr>
