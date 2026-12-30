@@ -1,0 +1,20 @@
+108,109c108,109
+< <a href="https://thesculpstore.com/products/seamless-sports-bra">
+< <img alt="Seamless Push-Up Sports Bra in red" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/ChatGPTImageAug8_2026_10_37_02PM.png?v=1786643395&amp;width=560&amp;height=700&amp;crop=top" style="display:block;width:100%;max-width:270px;height:auto;border:0;border-radius:8px;" width="270"/>
+---
+> <a href="https://thesculpstore.com/products/the-mesh-minimizer-bra">
+> <img alt="Full Coverage Minimiser Bra in vanilla" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/Sculp_Full_Coverage_Minimizer_Bra.png?v=1785942187&amp;width=560&amp;height=700&amp;crop=top" style="display:block;width:100%;max-width:270px;height:auto;border:0;border-radius:8px;" width="270"/>
+111,112c111,112
+< <p style="margin:10px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:15px;font-weight:800;line-height:19px;color:#111;">Seamless Push-Up Sports Bra</p>
+< <p style="margin:4px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#555;">Seamless knit with a push-up shape.</p>
+---
+> <p style="margin:10px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:15px;font-weight:800;line-height:19px;color:#111;">Full Coverage Minimiser Bra</p>
+> <p style="margin:4px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#555;">Underwire support with side smoothing.</p>
+117c117
+< <b>£29.95</b> <a href="https://thesculpstore.com/products/seamless-sports-bra" style="color:#111;font-weight:700;text-decoration:underline;">Shop</a>
+---
+> <b>£29.95</b> <a href="https://thesculpstore.com/products/the-mesh-minimizer-bra" style="color:#111;font-weight:700;text-decoration:underline;">Shop</a>
+160c160
+< <p style="margin:0;color:#555555;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;">Multi-buy savings apply automatically at checkout on eligible items, including every piece shown here. Buy 2, get 1 free applies to selected bras only, including the Max Control and Seamless Push-Up Sports Bras: add any three eligible bras and the lowest-priced one is free. The unitard and leggings are not included in that offer. The two offers can’t be combined: one applies per order, and checkout uses the bigger saving. Prices correct at the time of sending. Not every size comes in every colour.<br/>
+---
+> <p style="margin:0;color:#555555;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;">Multi-buy savings apply automatically at checkout on eligible items, including every piece shown here. Buy 2, get 1 free applies to selected bras only, including the Max Control Sports Bra and Full Coverage Minimiser Bra: add any three eligible bras and the lowest-priced one is free. The unitard and leggings are not included in that offer. The two offers can’t be combined: one applies per order, and checkout uses the bigger saving. Prices correct at the time of sending. Not every size comes in every colour.<br/>

@@ -1,0 +1,279 @@
+20,21c20,21
+<         font-size: 32px !important;
+<         line-height: 36px !important
+---
+>         font-size: 34px !important;
+>         line-height: 40px !important
+47,50c47,63
+< <td align="center" class="sc-pad" style="padding:30px 28px 26px 28px;background:#F9F06B;">
+< <p style="margin:0 0 8px 0;font-family:Helvetica,Arial,sans-serif;font-size:11px;font-weight:800;letter-spacing:0.2em;color:#111;text-transform:uppercase;">Taking two or more?</p>
+< <h1 class="sc-h1" style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:38px;font-weight:900;line-height:42px;color:#111111;">Add more, save more</h1>
+< <p style="margin:10px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:22px;color:#111111;">Up to 25% off eligible styles, applied automatically.</p>
+---
+> <td align="center" class="sc-pad" style="padding:32px 28px 30px 28px;background:#F9F06B;">
+> <p style="margin:0 0 10px 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.16em;color:#111;text-transform:uppercase;">Taking two or more?</p>
+> <h1 class="sc-h1" style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:40px;font-weight:900;line-height:46px;color:#111111;">Add more, save more</h1>
+> <p style="margin:12px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:18px;line-height:27px;color:#111111;">Up to 25% off eligible styles, applied automatically. No code needed.</p>
+> <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;margin:22px auto 0 auto;">
+> <tr>
+> <td>
+> <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;margin:0 auto;">
+> <tr>
+> <td align="center" style="border-radius:999px;background:#111111;">
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/collections/bodysuits" style="display:inline-block;padding:16px 36px;border-radius:999px;background:#111111;color:#FFFFFF;font-family:Helvetica,Arial,sans-serif;font-size:15px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;">Shop bodysuits</a>
+> </td>
+> </tr>
+> </table>
+> </td>
+> </tr>
+> </table>
+61,63c74,80
+< <td class="sc-pad" style="padding:24px 32px 0 32px;">
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:25px;color:#222222;">{% if first_name %}Hi {{ first_name }},{% else %}Hi there,{% endif %}</p>
+< <p style="margin:12px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:25px;color:#222222;">A bodysuit for under dresses, another for everyday, a bra to go with them. When you add two or more eligible styles, the saving comes off at checkout. No code needed.</p>
+---
+> <td class="sc-pad" style="padding:30px 32px 0 32px;">
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:17px;line-height:26px;color:#222222;">{% if first_name %}Hi {{ first_name }},{% else %}Hi there,{% endif %}</p>
+> <p style="margin:12px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:17px;line-height:26px;color:#222222;">A bodysuit for under dresses, another for everyday, a bra to go with them. When you add two or more eligible styles, the saving comes off at checkout.</p>
+> </td>
+> </tr>
+> <tr>
+> <td height="32" style="height:32px;font-size:0;line-height:0;">
+67c84
+< <td class="sc-pad" style="padding:22px 24px 0 24px;">
+---
+> <td class="sc-pad" style="padding:0 27px;">
+70,71c87,88
+< <td style="padding:0 3px;" valign="top" width="25%">
+< <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;background:#111111;border-radius:10px;" width="100%">
+---
+> <td style="padding:5px;" valign="top" width="50%">
+> <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;background:#111111;border-radius:12px;" width="100%">
+73,76c90,93
+< <td align="center" style="padding:14px 6px 16px 6px;">
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;color:#DDDDDD;">2 items</p>
+< <p style="margin:4px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:24px;font-weight:900;line-height:28px;color:#F9F06B;">10%</p>
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:12px;color:#DDDDDD;">off</p>
+---
+> <td align="center" style="padding:18px 8px 20px 8px;">
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:16px;font-weight:700;color:#DDDDDD;">2 items</p>
+> <p style="margin:4px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:34px;font-weight:900;line-height:40px;color:#F9F06B;">10%</p>
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:16px;color:#DDDDDD;">off</p>
+81,82c98,99
+< <td style="padding:0 3px;" valign="top" width="25%">
+< <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;background:#111111;border-radius:10px;" width="100%">
+---
+> <td style="padding:5px;" valign="top" width="50%">
+> <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;background:#111111;border-radius:12px;" width="100%">
+84,87c101,104
+< <td align="center" style="padding:14px 6px 16px 6px;">
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;color:#DDDDDD;">3 items</p>
+< <p style="margin:4px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:24px;font-weight:900;line-height:28px;color:#F9F06B;">15%</p>
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:12px;color:#DDDDDD;">off</p>
+---
+> <td align="center" style="padding:18px 8px 20px 8px;">
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:16px;font-weight:700;color:#DDDDDD;">3 items</p>
+> <p style="margin:4px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:34px;font-weight:900;line-height:40px;color:#F9F06B;">15%</p>
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:16px;color:#DDDDDD;">off</p>
+92,93c109,112
+< <td style="padding:0 3px;" valign="top" width="25%">
+< <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;background:#111111;border-radius:10px;" width="100%">
+---
+> </tr>
+> <tr>
+> <td style="padding:5px;" valign="top" width="50%">
+> <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;background:#111111;border-radius:12px;" width="100%">
+95,98c114,117
+< <td align="center" style="padding:14px 6px 16px 6px;">
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;color:#DDDDDD;">4 items</p>
+< <p style="margin:4px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:24px;font-weight:900;line-height:28px;color:#F9F06B;">20%</p>
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:12px;color:#DDDDDD;">off</p>
+---
+> <td align="center" style="padding:18px 8px 20px 8px;">
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:16px;font-weight:700;color:#DDDDDD;">4 items</p>
+> <p style="margin:4px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:34px;font-weight:900;line-height:40px;color:#F9F06B;">20%</p>
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:16px;color:#DDDDDD;">off</p>
+103,104c122,123
+< <td style="padding:0 3px;" valign="top" width="25%">
+< <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;background:#111111;border-radius:10px;" width="100%">
+---
+> <td style="padding:5px;" valign="top" width="50%">
+> <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;background:#111111;border-radius:12px;" width="100%">
+106,109c125,128
+< <td align="center" style="padding:14px 6px 16px 6px;">
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;color:#DDDDDD;">5+ items</p>
+< <p style="margin:4px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:24px;font-weight:900;line-height:28px;color:#F9F06B;">25%</p>
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:12px;color:#DDDDDD;">off</p>
+---
+> <td align="center" style="padding:18px 8px 20px 8px;">
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:16px;font-weight:700;color:#DDDDDD;">5+ items</p>
+> <p style="margin:4px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:34px;font-weight:900;line-height:40px;color:#F9F06B;">25%</p>
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:16px;color:#DDDDDD;">off</p>
+119,120c138
+< <td align="center" class="sc-pad" style="padding:26px 28px 0 28px;">
+< <h2 style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:22px;font-weight:900;line-height:27px;color:#111;">Good places to start</h2>
+---
+> <td height="36" style="height:36px;font-size:0;line-height:0;">
+124,125c142,152
+< <td class="sc-pad" style="padding:18px 20px 0 20px;">
+< <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;table-layout:fixed;" width="100%">
+---
+> <td align="center" class="sc-pad" style="padding:0 28px;">
+> <h2 style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:26px;font-weight:900;line-height:32px;color:#111;">Good places to start</h2>
+> </td>
+> </tr>
+> <tr>
+> <td height="22" style="height:22px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+> <tr>
+> <td class="sc-pad" style="padding:0 32px;">
+> <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;" width="100%">
+127c154
+< <td style="padding:0 5px 0 0;" valign="top" width="33%">
+---
+> <td>
+129c156
+< <img alt="Strapless Shapewear Bodysuit" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/SculpStore_Strapless_Sculpt_Bodysuit_-_Lift_Full_Body_Shaping1.png?v=1785553628&amp;width=400&amp;height=500&amp;crop=center" style="display:block;width:100%;max-width:180px;height:auto;border:0;border-radius:8px;" width="180"/>
+---
+> <img alt="Strapless Shapewear Bodysuit in nude" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/SculpStore_Strapless_Sculpt_Bodysuit_-_Lift_Full_Body_Shaping1.png?v=1785553628&amp;width=1072&amp;height=1100&amp;crop=center" style="display:block;width:100%;max-width:536px;height:auto;border:0;border-radius:12px;" width="536"/>
+131,135d157
+< <p class="sc-sw" style="margin:8px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;line-height:17px;color:#111;text-align:center;">
+< <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/strapless-sculpting-shapewear-bodysuit" style="color:#111;text-decoration:none;">Strapless Shapewear Bodysuit</a>
+< </p>
+< <p class="sc-sw" style="margin:3px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:16px;color:#555;text-align:center;">Built-in underwire bra</p>
+< <p style="margin:3px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#111;text-align:center;">£39.95</p>
+137c159,189
+< <td style="padding:0 3px;" valign="top" width="33%">
+---
+> </tr>
+> <tr>
+> <td align="center" style="padding:18px 0 0 0;">
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:24px;font-weight:900;line-height:30px;color:#111;">Strapless Shapewear Bodysuit</p>
+> <p style="margin:8px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:17px;line-height:26px;color:#444;">Built-in underwire bra, with shorts</p>
+> <p style="margin:8px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:20px;font-weight:800;line-height:28px;color:#111;">£39.95</p>
+> </td>
+> </tr>
+> <tr>
+> <td align="center" style="padding:16px 0 0 0;">
+> <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;margin:0 auto;">
+> <tr>
+> <td align="center" style="border-radius:999px;background:#111111;">
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/strapless-sculpting-shapewear-bodysuit" style="display:inline-block;padding:16px 36px;border-radius:999px;background:#111111;color:#FFFFFF;font-family:Helvetica,Arial,sans-serif;font-size:15px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;">Shop the bodysuit</a>
+> </td>
+> </tr>
+> </table>
+> </td>
+> </tr>
+> </table>
+> </td>
+> </tr>
+> <tr>
+> <td height="36" style="height:36px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+> <tr>
+> <td class="sc-pad" style="padding:0 24px;">
+> <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;table-layout:fixed;" width="100%">
+> <tr>
+> <td style="padding:0 8px 0 0;" valign="top" width="50%">
+139c191
+< <img alt="Backless Deep V Bodysuit" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/SculpStoreDeepVBacklessPush-UpWaist-ShapingBodysuit1.png?v=1789490229&amp;width=400&amp;height=500&amp;crop=center" style="display:block;width:100%;max-width:180px;height:auto;border:0;border-radius:8px;" width="180"/>
+---
+> <img alt="Backless Deep V Bodysuit in nude" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/SculpStoreDeepVBacklessPush-UpWaist-ShapingBodysuit1.png?v=1789490229&amp;width=520&amp;height=650&amp;crop=center" style="display:block;width:100%;max-width:260px;height:auto;border:0;border-radius:12px;" width="260"/>
+141,145c193,202
+< <p class="sc-sw" style="margin:8px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;line-height:17px;color:#111;text-align:center;">
+< <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/deep-v-backless-push-up-waist-shaping-bodysuit" style="color:#111;text-decoration:none;">Backless Deep V Bodysuit</a>
+< </p>
+< <p class="sc-sw" style="margin:3px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:16px;color:#555;text-align:center;">Push-up, waist shaping</p>
+< <p style="margin:3px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#111;text-align:center;">£39.95</p>
+---
+> <p style="margin:14px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:18px;font-weight:900;line-height:23px;color:#111;text-align:center;">Backless Deep V Bodysuit</p>
+> <p style="margin:6px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:23px;color:#444;text-align:center;">Push-up, waist shaping</p>
+> <p style="margin:6px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:18px;font-weight:800;line-height:24px;color:#111;text-align:center;">£39.95</p>
+> <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;margin:14px auto 0 auto;">
+> <tr>
+> <td align="center" style="border-radius:999px;border:2px solid #111111;">
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/deep-v-backless-push-up-waist-shaping-bodysuit" style="display:inline-block;padding:11px 20px;border-radius:999px;color:#111111;font-family:Helvetica,Arial,sans-serif;font-size:14px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;">Shop now</a>
+> </td>
+> </tr>
+> </table>
+147c204
+< <td style="padding:0 0 0 5px;" valign="top" width="33%">
+---
+> <td style="padding:0 0 0 8px;" valign="top" width="50%">
+149c206
+< <img alt="Max Control Sports Bra" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/sculpstore-max-control-high-impact-sports-bra.png?v=1787166122&amp;width=400&amp;height=500&amp;crop=center" style="display:block;width:100%;max-width:180px;height:auto;border:0;border-radius:8px;" width="180"/>
+---
+> <img alt="Max Control Sports Bra in nude" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/sculpstore-max-control-high-impact-sports-bra.png?v=1787166122&amp;width=520&amp;height=650&amp;crop=center" style="display:block;width:100%;max-width:260px;height:auto;border:0;border-radius:12px;" width="260"/>
+151,155c208,217
+< <p class="sc-sw" style="margin:8px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;line-height:17px;color:#111;text-align:center;">
+< <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/max-control-sports-bra" style="color:#111;text-decoration:none;">Max Control Sports Bra</a>
+< </p>
+< <p class="sc-sw" style="margin:3px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:16px;color:#555;text-align:center;">High-impact support</p>
+< <p style="margin:3px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#111;text-align:center;">£34.95</p>
+---
+> <p style="margin:14px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:18px;font-weight:900;line-height:23px;color:#111;text-align:center;">Max Control Sports Bra</p>
+> <p style="margin:6px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:23px;color:#444;text-align:center;">High-impact support</p>
+> <p style="margin:6px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:18px;font-weight:800;line-height:24px;color:#111;text-align:center;">£34.95</p>
+> <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;margin:14px auto 0 auto;">
+> <tr>
+> <td align="center" style="border-radius:999px;border:2px solid #111111;">
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/max-control-sports-bra" style="display:inline-block;padding:11px 20px;border-radius:999px;color:#111111;font-family:Helvetica,Arial,sans-serif;font-size:14px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;">Shop now</a>
+> </td>
+> </tr>
+> </table>
+162c224,228
+< <td class="sc-pad" style="padding:24px 32px 0 32px;">
+---
+> <td height="40" style="height:40px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+> <tr>
+> <td class="sc-pad" style="padding:0 32px;">
+165,167c231,233
+< <td align="center" style="padding:18px 20px;">
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:16px;font-weight:900;line-height:21px;color:#111;">Choosing bras? Buy 2, get 1 free</p>
+< <p style="margin:6px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#111;">On selected bras: add any three and the lowest-priced one is free. This is a separate offer and doesn’t combine with the multi-buy saving.</p>
+---
+> <td align="center" style="padding:22px 22px;">
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:20px;font-weight:900;line-height:26px;color:#111;">Choosing bras? Buy 2, get 1 free</p>
+> <p style="margin:6px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#111;">On selected bras: add any three and the lowest-priced one is free. This is a separate offer and doesn’t combine with the multi-buy saving.</p>
+174c240,244
+< <td class="sc-pad" style="padding:18px 32px 0 32px;">
+---
+> <td height="20" style="height:20px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+> <tr>
+> <td class="sc-pad" style="padding:0 32px;">
+178,180c248,250
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:11px;font-weight:800;letter-spacing:0.2em;color:#F9F06B;text-transform:uppercase;">Your welcome gift: free delivery on your first order</p>
+< <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/collections/bodysuits" style="display:block;margin:10px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:24px;font-weight:900;letter-spacing:0.08em;color:#FFFFFF;text-decoration:none;word-break:break-all;">{% coupon_code 'SCULPFREE' %}</a>
+< <p style="margin:10px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#DDDDDD;">Tap your code to apply it, or enter it at checkout. It works with Buy 2, get 1 free, but not with the multi-buy saving.</p>
+---
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.12em;line-height:19px;color:#F9F06B;text-transform:uppercase;">Your welcome gift: free delivery on your first order</p>
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/collections/bodysuits" style="display:block;margin:10px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:26px;font-weight:900;letter-spacing:0.06em;color:#FFFFFF;text-decoration:none;word-break:break-all;">{% coupon_code 'SCULPFREE' %}</a>
+> <p style="margin:10px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#DDDDDD;">Tap your code to apply it, or enter it at checkout. It works with Buy 2, get 1 free, but not with the multi-buy saving.</p>
+187c257,261
+< <td align="center" style="padding:22px 20px 0 20px;">
+---
+> <td height="28" style="height:28px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+> <tr>
+> <td align="center" style="padding:0 20px;">
+191c265
+< <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/collections/bodysuits" style="display:inline-block;padding:15px 34px;border-radius:999px;background:#111111;color:#FFFFFF;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;">Shop bodysuits</a>
+---
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/collections/bodysuits" style="display:inline-block;padding:16px 36px;border-radius:999px;background:#111111;color:#FFFFFF;font-family:Helvetica,Arial,sans-serif;font-size:15px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;">Shop bodysuits</a>
+198,199c272,277
+< <td style="padding:22px 32px 0 32px;">
+< <p style="margin:0;color:#8A8A8A;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;">Multi-buy: 10% off 2, 15% off 3, 20% off 4 and 25% off 5 or more eligible items, applied automatically at checkout. Not all styles are eligible. Buy 2, get 1 free applies to selected bras; the lowest-priced bra is free. The two offers can’t be combined in one order. Free delivery: first order only, no minimum spend, one use per customer, valid for 14 days, for delivery to the UK, Ireland, Australia and New Zealand. Not every size comes in every colour. Prices correct at the time of sending.<br/>
+---
+> <td height="30" style="height:30px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+> <tr>
+> <td style="padding:0 32px;">
+> <p style="margin:0;color:#8A8A8A;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;">Multi-buy: 10% off 2, 15% off 3, 20% off 4 and 25% off 5 or more eligible items, applied automatically at checkout. Not all styles are eligible. Buy 2, get 1 free applies to selected bras; the lowest-priced bra is free. The two offers can’t be combined in one order. Free delivery: first order only, no minimum spend, one use per customer, valid for 14 days, for delivery to the UK, Ireland, Australia and New Zealand. Not every size comes in every colour. Prices correct at the time of sending.<br/>

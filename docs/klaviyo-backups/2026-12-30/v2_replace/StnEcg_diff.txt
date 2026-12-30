@@ -1,0 +1,247 @@
+20,21c20,21
+<         font-size: 32px !important;
+<         line-height: 36px !important
+---
+>         font-size: 34px !important;
+>         line-height: 40px !important
+47,50c47,63
+< <td align="center" class="sc-pad" style="padding:30px 28px 26px 28px;background:#F9F06B;">
+< <p style="margin:0 0 8px 0;font-family:Helvetica,Arial,sans-serif;font-size:11px;font-weight:800;letter-spacing:0.2em;color:#111;text-transform:uppercase;">On selected bras</p>
+< <h1 class="sc-h1" style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:38px;font-weight:900;line-height:42px;color:#111111;">Buy 2, get 1 free</h1>
+< <p style="margin:10px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:22px;color:#111111;">Mix styles, colours and sizes.</p>
+---
+> <td align="center" class="sc-pad" style="padding:32px 28px 30px 28px;background:#F9F06B;">
+> <p style="margin:0 0 10px 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.16em;color:#111;text-transform:uppercase;">On selected bras</p>
+> <h1 class="sc-h1" style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:40px;font-weight:900;line-height:46px;color:#111111;">Buy 2, get 1 free</h1>
+> <p style="margin:12px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:18px;line-height:27px;color:#111111;">Add any three selected bras and the lowest-priced one is free.</p>
+> <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;margin:22px auto 0 auto;">
+> <tr>
+> <td>
+> <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;margin:0 auto;">
+> <tr>
+> <td align="center" style="border-radius:999px;background:#111111;">
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/collections/bras" style="display:inline-block;padding:16px 36px;border-radius:999px;background:#111111;color:#FFFFFF;font-family:Helvetica,Arial,sans-serif;font-size:15px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;">Shop bras</a>
+> </td>
+> </tr>
+> </table>
+> </td>
+> </tr>
+> </table>
+61,63c74,76
+< <td class="sc-pad" style="padding:24px 32px 0 32px;">
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:25px;color:#222222;">{% if first_name %}Hi {{ first_name }},{% else %}Hi there,{% endif %}</p>
+< <p style="margin:12px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:25px;color:#222222;">If you’re choosing bras, add any three selected bras and the lowest-priced one is free. Your free delivery code works with this offer too.</p>
+---
+> <td class="sc-pad" style="padding:30px 32px 0 32px;">
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:17px;line-height:26px;color:#222222;">{% if first_name %}Hi {{ first_name }},{% else %}Hi there,{% endif %}</p>
+> <p style="margin:12px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:17px;line-height:26px;color:#222222;">If you’re choosing bras, this is the simplest way to save. Your free delivery code works with this offer too.</p>
+67,68c80,82
+< <td class="sc-pad" style="padding:22px 20px 0 20px;">
+< <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;table-layout:fixed;" width="100%">
+---
+> <td height="32" style="height:32px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+70,78c84,92
+< <td style="padding:0 5px 0 0;" valign="top" width="33%">
+< <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/seamless-sports-bra">
+< <img alt="Seamless Push-Up Sports Bra" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/ChatGPTImageAug8_2026_10_37_02PM.png?v=1786643395&amp;width=400&amp;height=500&amp;crop=center" style="display:block;width:100%;max-width:180px;height:auto;border:0;border-radius:8px;" width="180"/>
+< </a>
+< <p class="sc-sw" style="margin:8px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;line-height:17px;color:#111;text-align:center;">
+< <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/seamless-sports-bra" style="color:#111;text-decoration:none;">Seamless Push-Up Sports Bra</a>
+< </p>
+< <p class="sc-sw" style="margin:3px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:16px;color:#555;text-align:center;">Seamless push-up support</p>
+< <p style="margin:3px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#111;text-align:center;">£29.95</p>
+---
+> <td class="sc-pad" style="padding:0 32px;">
+> <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;" width="100%">
+> <tr>
+> <td style="padding:0 0 14px 0;" valign="top" width="44">
+> <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;">
+> <tr>
+> <td align="center" height="34" style="width:34px;height:34px;border-radius:17px;background:#F9F06B;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:900;color:#111;" width="34">1</td>
+> </tr>
+> </table>
+80,88c94,102
+< <td style="padding:0 3px;" valign="top" width="33%">
+< <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/max-control-sports-bra">
+< <img alt="Max Control Sports Bra" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/sculpstore-max-control-high-impact-sports-bra.png?v=1787166122&amp;width=400&amp;height=500&amp;crop=center" style="display:block;width:100%;max-width:180px;height:auto;border:0;border-radius:8px;" width="180"/>
+< </a>
+< <p class="sc-sw" style="margin:8px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;line-height:17px;color:#111;text-align:center;">
+< <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/max-control-sports-bra" style="color:#111;text-decoration:none;">Max Control Sports Bra</a>
+< </p>
+< <p class="sc-sw" style="margin:3px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:16px;color:#555;text-align:center;">High-impact support</p>
+< <p style="margin:3px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#111;text-align:center;">£34.95</p>
+---
+> <td style="padding:0 0 14px 0;font-family:Helvetica,Arial,sans-serif;font-size:17px;line-height:25px;color:#222;" valign="middle">Pick any three selected bras.</td>
+> </tr>
+> <tr>
+> <td style="padding:0 0 14px 0;" valign="top" width="44">
+> <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;">
+> <tr>
+> <td align="center" height="34" style="width:34px;height:34px;border-radius:17px;background:#F9F06B;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:900;color:#111;" width="34">2</td>
+> </tr>
+> </table>
+90,98c104,112
+< <td style="padding:0 0 0 5px;" valign="top" width="33%">
+< <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/the-mesh-minimizer-bra">
+< <img alt="Full Coverage Minimiser Bra" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/Sculp_Full_Coverage_Minimizer_Bra.png?v=1785942187&amp;width=400&amp;height=500&amp;crop=center" style="display:block;width:100%;max-width:180px;height:auto;border:0;border-radius:8px;" width="180"/>
+< </a>
+< <p class="sc-sw" style="margin:8px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;line-height:17px;color:#111;text-align:center;">
+< <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/the-mesh-minimizer-bra" style="color:#111;text-decoration:none;">Full Coverage Minimiser Bra</a>
+< </p>
+< <p class="sc-sw" style="margin:3px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:16px;color:#555;text-align:center;">Underwire, smooth sides</p>
+< <p style="margin:3px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#111;text-align:center;">£29.95</p>
+---
+> <td style="padding:0 0 14px 0;font-family:Helvetica,Arial,sans-serif;font-size:17px;line-height:25px;color:#222;" valign="middle">Mix styles, colours and sizes.</td>
+> </tr>
+> <tr>
+> <td style="padding:0 0 14px 0;" valign="top" width="44">
+> <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;">
+> <tr>
+> <td align="center" height="34" style="width:34px;height:34px;border-radius:17px;background:#F9F06B;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:900;color:#111;" width="34">3</td>
+> </tr>
+> </table>
+99a114
+> <td style="padding:0 0 14px 0;font-family:Helvetica,Arial,sans-serif;font-size:17px;line-height:25px;color:#222;" valign="middle">The lowest-priced one is free, applied automatically.</td>
+105c120,150
+< <td align="center" style="padding:22px 20px 0 20px;">
+---
+> <td height="36" style="height:36px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+> <tr>
+> <td align="center" class="sc-pad" style="padding:0 28px;">
+> <h2 style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:26px;font-weight:900;line-height:32px;color:#111;">Three to start with</h2>
+> </td>
+> </tr>
+> <tr>
+> <td height="22" style="height:22px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+> <tr>
+> <td class="sc-pad" style="padding:0 32px;">
+> <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;" width="100%">
+> <tr>
+> <td>
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/max-control-sports-bra">
+> <img alt="Max Control Sports Bra in nude" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/sculpstore-max-control-high-impact-sports-bra.png?v=1787166122&amp;width=1072&amp;height=1100&amp;crop=center" style="display:block;width:100%;max-width:536px;height:auto;border:0;border-radius:12px;" width="536"/>
+> </a>
+> </td>
+> </tr>
+> <tr>
+> <td align="center" style="padding:18px 0 0 0;">
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:24px;font-weight:900;line-height:30px;color:#111;">Max Control Sports Bra</p>
+> <p style="margin:8px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:17px;line-height:26px;color:#444;">High-impact support</p>
+> <p style="margin:8px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:20px;font-weight:800;line-height:28px;color:#111;">£34.95</p>
+> </td>
+> </tr>
+> <tr>
+> <td align="center" style="padding:16px 0 0 0;">
+109c154,196
+< <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/collections/bras" style="display:inline-block;padding:15px 34px;border-radius:999px;background:#111111;color:#FFFFFF;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;">Shop bras</a>
+---
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/max-control-sports-bra" style="display:inline-block;padding:16px 36px;border-radius:999px;background:#111111;color:#FFFFFF;font-family:Helvetica,Arial,sans-serif;font-size:15px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;">Shop the Max Control</a>
+> </td>
+> </tr>
+> </table>
+> </td>
+> </tr>
+> </table>
+> </td>
+> </tr>
+> <tr>
+> <td height="36" style="height:36px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+> <tr>
+> <td class="sc-pad" style="padding:0 24px;">
+> <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;table-layout:fixed;" width="100%">
+> <tr>
+> <td style="padding:0 8px 0 0;" valign="top" width="50%">
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/the-mesh-minimizer-bra">
+> <img alt="Full Coverage Minimiser Bra" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/Sculp_Full_Coverage_Minimizer_Bra.png?v=1785942187&amp;width=520&amp;height=650&amp;crop=center" style="display:block;width:100%;max-width:260px;height:auto;border:0;border-radius:12px;" width="260"/>
+> </a>
+> <p style="margin:14px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:18px;font-weight:900;line-height:23px;color:#111;text-align:center;">Full Coverage Minimiser Bra</p>
+> <p style="margin:6px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:23px;color:#444;text-align:center;">Underwire, smooth sides</p>
+> <p style="margin:6px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:18px;font-weight:800;line-height:24px;color:#111;text-align:center;">£29.95</p>
+> <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;margin:14px auto 0 auto;">
+> <tr>
+> <td align="center" style="border-radius:999px;border:2px solid #111111;">
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/the-mesh-minimizer-bra" style="display:inline-block;padding:11px 20px;border-radius:999px;color:#111111;font-family:Helvetica,Arial,sans-serif;font-size:14px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;">Shop now</a>
+> </td>
+> </tr>
+> </table>
+> </td>
+> <td style="padding:0 0 0 8px;" valign="top" width="50%">
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/underwire-support-seamless-unlined-balconette-bra">
+> <img alt="Seamless Underwire Support Bra in brown" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/SculpStore_Seamless_Underwire_Support_Bra4.png?v=1786628469&amp;width=520&amp;height=650&amp;crop=center" style="display:block;width:100%;max-width:260px;height:auto;border:0;border-radius:12px;" width="260"/>
+> </a>
+> <p style="margin:14px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:18px;font-weight:900;line-height:23px;color:#111;text-align:center;">Seamless Underwire Support Bra</p>
+> <p style="margin:6px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:23px;color:#444;text-align:center;">Underwire lift, smooth cups</p>
+> <p style="margin:6px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:18px;font-weight:800;line-height:24px;color:#111;text-align:center;">£29.95</p>
+> <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;margin:14px auto 0 auto;">
+> <tr>
+> <td align="center" style="border-radius:999px;border:2px solid #111111;">
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/products/underwire-support-seamless-unlined-balconette-bra" style="display:inline-block;padding:11px 20px;border-radius:999px;color:#111111;font-family:Helvetica,Arial,sans-serif;font-size:14px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;">Shop now</a>
+114a202,208
+> </table>
+> </td>
+> </tr>
+> <tr>
+> <td height="40" style="height:40px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+116c210
+< <td class="sc-pad" style="padding:24px 32px 0 32px;">
+---
+> <td class="sc-pad" style="padding:0 32px;">
+119,121c213,215
+< <td align="center" style="padding:18px 20px;">
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:16px;font-weight:900;line-height:21px;color:#111;">Shopping shapewear too?</p>
+< <p style="margin:6px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#111;">Take two or more eligible styles for 10–25% off, applied automatically. This is a separate offer and doesn’t combine with Buy 2, get 1 free.</p>
+---
+> <td align="center" style="padding:22px 22px;">
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:20px;font-weight:900;line-height:26px;color:#111;">Shopping shapewear too?</p>
+> <p style="margin:6px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#111;">Take two or more eligible styles for 10–25% off, applied automatically. This is a separate offer and doesn’t combine with Buy 2, get 1 free.</p>
+128c222,226
+< <td class="sc-pad" style="padding:18px 32px 0 32px;">
+---
+> <td height="20" style="height:20px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+> <tr>
+> <td class="sc-pad" style="padding:0 32px;">
+132,134c230,247
+< <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:11px;font-weight:800;letter-spacing:0.2em;color:#F9F06B;text-transform:uppercase;">Your welcome gift: free delivery on your first order</p>
+< <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/collections/bras" style="display:block;margin:10px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:24px;font-weight:900;letter-spacing:0.08em;color:#FFFFFF;text-decoration:none;word-break:break-all;">{% coupon_code 'SCULPFREE' %}</a>
+< <p style="margin:10px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#DDDDDD;">Tap your code to apply it, or enter it at checkout.</p>
+---
+> <p style="margin:0;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;letter-spacing:0.12em;line-height:19px;color:#F9F06B;text-transform:uppercase;">Your welcome gift: free delivery on your first order</p>
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/collections/bras" style="display:block;margin:10px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:26px;font-weight:900;letter-spacing:0.06em;color:#FFFFFF;text-decoration:none;word-break:break-all;">{% coupon_code 'SCULPFREE' %}</a>
+> <p style="margin:10px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#DDDDDD;">Tap your code to apply it, or enter it at checkout.</p>
+> </td>
+> </tr>
+> </table>
+> </td>
+> </tr>
+> <tr>
+> <td height="28" style="height:28px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+> <tr>
+> <td align="center" style="padding:0 20px;">
+> <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;margin:0 auto;">
+> <tr>
+> <td align="center" style="border-radius:999px;background:#111111;">
+> <a href="https://thesculpstore.com/discount/{% coupon_code 'SCULPFREE' %}?redirect=/collections/bras" style="display:inline-block;padding:16px 36px;border-radius:999px;background:#111111;color:#FFFFFF;font-family:Helvetica,Arial,sans-serif;font-size:15px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;">Shop bras</a>
+141,142c254,259
+< <td style="padding:22px 32px 0 32px;">
+< <p style="margin:0;color:#8A8A8A;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;">Buy 2, get 1 free applies to selected bras: add any three (mix styles, colours and sizes) and the lowest-priced one is free. Multi-buy: 10% off 2, 15% off 3, 20% off 4 and 25% off 5 or more eligible items, applied automatically at checkout; not all styles are eligible. The two offers can’t be combined in one order. Free delivery: first order only, no minimum spend, one use per customer, valid for 14 days, for delivery to the UK, Ireland, Australia and New Zealand; it works with Buy 2, get 1 free but not with the multi-buy saving. Not every size comes in every colour. Prices correct at the time of sending.<br/>
+---
+> <td height="30" style="height:30px;font-size:0;line-height:0;">
+> </td>
+> </tr>
+> <tr>
+> <td style="padding:0 32px;">
+> <p style="margin:0;color:#8A8A8A;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;">Buy 2, get 1 free applies to selected bras: add any three (mix styles, colours and sizes) and the lowest-priced one is free. Multi-buy: 10% off 2, 15% off 3, 20% off 4 and 25% off 5 or more eligible items, applied automatically at checkout; not all styles are eligible. The two offers can’t be combined in one order. Free delivery: first order only, no minimum spend, one use per customer, valid for 14 days, for delivery to the UK, Ireland, Australia and New Zealand; it works with Buy 2, get 1 free but not with the multi-buy saving. Not every size comes in every colour. Prices correct at the time of sending.<br/>

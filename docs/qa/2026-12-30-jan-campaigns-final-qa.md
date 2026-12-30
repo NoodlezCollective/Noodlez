@@ -12,7 +12,7 @@ Nothing was scheduled, sent or test-sent, and nothing in Shopify was changed. Th
 
 | Campaign | Current content | Verdict | What changes it to GO |
 |---|---|---|---|
-| New year, new routine (Sat 2 Jan 10:00) | Template TzVLcf | **HOLD** | It features the Posture Support Sports Bra (Black M −20, Black L −52). Assign the cloned template **UQNQ8k**, which uses the Seamless Push-Up Sports Bra. Everything else passes. |
+| New year, new routine (Sat 2 Jan 10:00) | Template TzVLcf | **HOLD** | It features the Posture Support Sports Bra (Black M −20, Black L −52). Assign the cloned template **UQNQ8k**, which now uses the Full Coverage Minimiser Bra (v2, 30 Dec). Everything else passes. |
 | W1 – Bras (Mon 4 Jan 10:00) | Template XeJfgb | **HOLD** | The hero image and the first product card are the Posture bra. Assign clone **XNDywF**. Everything else passes. |
 | W1 – Mixed (Mon 4 Jan 10:00) | Template XmXKNs | **HOLD** | It has a Posture bra card; clone **RbjNKY** fixes that. It also features the Strapless Shapewear Bodysuit, which has oversold variants (Nude M −4, Nude L −26). Decision needed, see the open decisions. |
 | W1 – Shapewear (Mon 4 Jan 10:00) | Template WUddSB | **CONDITIONAL GO** | The whole email is the Strapless Shapewear Bodysuit. It has no Posture bra, but Nude M and L are oversold and the inventory policy is CONTINUE, so these sizes can still be ordered. Black is in stock in every size. Cheryl must accept this or ask for a change. |
@@ -93,16 +93,19 @@ Each fix is a **cloned draft template**. None is assigned to a campaign, and the
 
 | Campaign | Original | Clone (draft, not assigned) | Changes |
 |---|---|---|---|
-| Routine | TzVLcf | **UQNQ8k** | The Posture card becomes a Seamless Push-Up card (red image, £29.95, /products/seamless-sports-bra, keeps the "Bras: buy 2, get 1 free" badge). The small print now says "Max Control and Seamless Push-Up Sports Bras". "Bra, leggings and unitard: £97.63" becomes "Max Control Sports Bra, leggings and unitard: £97.63", so the worked price stays correct. |
-| W1 Bras | XeJfgb | **XNDywF** | The hero image changes from a Posture model shot (black) to a Seamless Push-Up model shot (red); it still links to /collections/bras. The first card is now "Seamless Push-Up: Smooth seamless knit, push-up shape" with the product link. |
-| W1 Mixed | XmXKNs | **RbjNKY** | The "Pair it with" card changes from Posture to Seamless Push-Up (image, name, link). The bodysuit card is unchanged. |
+| Routine | TzVLcf | **UQNQ8k** | The Posture card becomes a **Full Coverage Minimiser Bra** card (vanilla image, £29.95, /products/the-mesh-minimizer-bra, "Underwire support with side smoothing.", keeps the "Bras: buy 2, get 1 free" badge). The small print says "including the Max Control Sports Bra and Full Coverage Minimiser Bra". The line "Max Control Sports Bra, leggings and unitard: £97.63" is unchanged and still adds up (34.95+39.95+39.95 at 15% = 29.71+33.96+33.96). |
+| W1 Bras | XeJfgb | **XNDywF** | The hero image is now the **Full Coverage Minimiser in Iconic Black** (Sculp_Full_Coverage_Minimizer_Bra2.png); it still links to /collections/bras. The first card is "Full Coverage Minimiser: Underwire support, smooth at the sides" (vanilla image), linking to /products/the-mesh-minimizer-bra with the bras UTMs. No price, as in the original. |
+| W1 Mixed | XmXKNs | **RbjNKY** | The "Pair it with" card is now **Max Control Sports Bra**, "High-impact support for gym days." (black image sculpstore-max-control-high-impact-sports-bra6.png), linking to /products/max-control-sports-bra with the mixed UTMs. No price. The Strapless Shapewear Bodysuit card is unchanged and **still flagged as oversold** (Nude M −4, Nude L −26). |
 
-The replacement, Sculp Seamless Push-Up Sports Bra (£29.95, compare-at £55):
-- has 32 variants, all in stock (93–99 each);
-- is in the bras BXGY collection and the multi-buy collection;
-- has a product page that returns 200.
+**v2 (30 Dec, ~01:27Z):** The Seamless Push-Up Sports Bra used in v1 was removed from all three clones. Its only image is an AI-generated file (ChatGPTImage…). Backups and diffs are in `docs/klaviyo-backups/2026-12-30/template_<clone>_phase4_{before,after}.*` and `..._phase4_diff.txt`. Mobile previews are in `docs/previews/2026-12-30/v2/`.
 
-The image is the product's featured image, a red model shot.
+Choice of replacement (Shopify, last 60 days, net items / net sales): Max Control 90 / £2,513.87; Full Coverage Minimiser 85 / £1,973.67; Seamless Underwire 46 / £888.01; Seamless Push-Up 21 / £504.69.
+- **Routine and W1 Bras** already feature Max Control, so they use the Minimiser.
+- **W1 Mixed** has no Max Control, so it uses Max Control (the top seller, and relevant to "gym days").
+
+Stock and eligibility: both products are ACTIVE with no variants at 0 or below (Max Control 100 variants, Minimiser 60 variants). Both are in the bras collection (Buy 2 get 1 free) and in staffelkorting-geldig (multi-buy). Each has a single price: Max Control £34.95, Minimiser £29.95.
+
+Images: none of the filenames carry an AI marker, and no OpenAI or C2PA strings were found in the files. The Max Control images use SCULP photoshoot naming (sculpstore-…). The Minimiser images are named Sculp_Full_Coverage_Minimizer_Bra*.png. Their Shopify alt text wrongly says "2 Pack", so the emails use their own alt text. Three other Minimiser images are ChatGPT files and were not used.
 
 **To swap a clone in (approval needed):** assign the clone's template ID to the campaign variation while the campaign is still a draft.
 
