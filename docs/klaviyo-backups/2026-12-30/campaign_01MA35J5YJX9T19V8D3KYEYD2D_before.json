@@ -1,0 +1,184 @@
+{
+ "data": {
+  "type": "campaign",
+  "id": "01MA35J5YJX9T19V8D3KYEYD2D",
+  "attributes": {
+   "created_at": "2026-12-17T23:31:55.478828+00:00",
+   "updated_at": "2026-12-17T23:31:55.478846+00:00",
+   "definition": {
+    "name": "SCULP — New year, new routine — Activewear — Activewear interest 30d (Wed 30 Dec 10:00)",
+    "builder": "canvas",
+    "archived": false,
+    "color": "F2EC91",
+    "description": null,
+    "send_settings": {
+     "send_timezone": "Europe/London",
+     "send_strategy": "simple",
+     "send_passed_rltz_immediately": true,
+     "exit_condition_enabled": false,
+     "exit_condition_conversion_metric_id": null
+    }
+   }
+  },
+  "relationships": {
+   "campaign-audiences": {
+    "data": [
+     {
+      "type": "campaign-audience",
+      "id": "01MA35J602Y6CF772JW7QG5Z3M",
+      "attributes": {
+       "created": "2026-12-17T23:31:55.526502+00:00",
+       "updated": "2026-12-28T06:17:20.933303+00:00",
+       "definition": {
+        "name": "Activewear interest 30d",
+        "included": [
+         "Ufd4YQ"
+        ],
+        "excluded": [
+         "SJPazY",
+         "UcpjR4",
+         "VZvsiP",
+         "YunCMD"
+        ],
+        "priority": 0
+       }
+      },
+      "relationships": {
+       "campaign": {
+        "data": {
+         "type": "campaign",
+         "id": "01MA35J5YJX9T19V8D3KYEYD2D"
+        },
+        "links": {
+         "self": "https://a.klaviyo.com/api/campaign-audiences/01MA35J602Y6CF772JW7QG5Z3M/relationships/campaign/",
+         "related": "https://a.klaviyo.com/api/campaign-audiences/01MA35J602Y6CF772JW7QG5Z3M/campaign/"
+        }
+       },
+       "campaign-messages": {
+        "data": [
+         {
+          "type": "campaign-message",
+          "id": "01MA35J62WBVT2MQJQBHF1GM27"
+         }
+        ],
+        "links": {
+         "self": "https://a.klaviyo.com/api/campaign-audiences/01MA35J602Y6CF772JW7QG5Z3M/relationships/campaign-messages/",
+         "related": "https://a.klaviyo.com/api/campaign-audiences/01MA35J602Y6CF772JW7QG5Z3M/campaign-messages/"
+        }
+       }
+      },
+      "links": {
+       "self": "https://a.klaviyo.com/api/campaign-audiences/01MA35J602Y6CF772JW7QG5Z3M/"
+      }
+     }
+    ],
+    "links": {
+     "self": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/relationships/campaign-audiences/",
+     "related": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/campaign-audiences/"
+    }
+   },
+   "campaign-messages": {
+    "data": [
+     {
+      "type": "campaign-message",
+      "id": "01MA35J62WBVT2MQJQBHF1GM27",
+      "attributes": {
+       "created": "2026-12-17T23:31:55.616254+00:00",
+       "updated": "2026-12-17T23:31:55.616271+00:00",
+       "definition": {
+        "name": "New year, new routine",
+        "status": "draft",
+        "tracking_options": {
+         "is_add_utm": true,
+         "is_tracking_clicks": true,
+         "is_tracking_opens": true,
+         "tracking_params": [
+          {
+           "type": "static",
+           "name": "utm_source",
+           "value": "Klaviyo"
+          },
+          {
+           "type": "static",
+           "name": "utm_medium",
+           "value": "email"
+          },
+          {
+           "type": "static",
+           "name": "utm_campaign",
+           "value": "new-year-routine-30dec"
+          }
+         ]
+        },
+        "send_options": {
+         "send_time": "2026-12-30T10:00:00+00:00",
+         "send_times": null,
+         "send_strategy": "static",
+         "recipient_percentage": null,
+         "throttling_type": "throttle-for-campaigns-and-flows",
+         "throttle_unit": null,
+         "throttle_interval": null,
+         "is_ignoring_unsubscribes": false
+        },
+        "ab_test": null
+       }
+      },
+      "relationships": {
+       "campaign": {
+        "data": {
+         "type": "campaign",
+         "id": "01MA35J5YJX9T19V8D3KYEYD2D"
+        },
+        "links": {
+         "self": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/relationships/campaign/",
+         "related": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/campaign/"
+        }
+       },
+       "campaign-audience": {
+        "data": {
+         "type": "campaign-audience",
+         "id": "01MA35J602Y6CF772JW7QG5Z3M"
+        },
+        "links": {
+         "self": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/relationships/campaign-audience/",
+         "related": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/campaign-audience/"
+        }
+       },
+       "campaign-variations": {
+        "data": [
+         {
+          "type": "campaign-variation",
+          "id": "01MA35J6MBR93J58BA9G89DEWM"
+         }
+        ],
+        "links": {
+         "self": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/relationships/campaign-variations/",
+         "related": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/campaign-variations/"
+        }
+       }
+      },
+      "links": {
+       "self": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/"
+      }
+     }
+    ],
+    "links": {
+     "self": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/relationships/campaign-messages/",
+     "related": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/campaign-messages/"
+    }
+   },
+   "tags": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/relationships/tags/",
+     "related": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/tags/"
+    }
+   }
+  },
+  "links": {
+   "self": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/"
+  }
+ },
+ "links": {
+  "self": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D?include=campaign-messages%2Ccampaign-audiences"
+ }
+}

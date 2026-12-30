@@ -75,12 +75,110 @@ Bras/Shapewear/Mixed routing is unchanged, because the splits are identical. The
 - 100% since 2 Dec;
 - 0 Bras↔Shapewear misroutes.
 
-## 5. UI-only items (not done: `update_flow` is forbidden)
-1. **Trigger filter `$value` > 5.** Confirm in the UI that it shows as "Value greater than 5" and works. If metric-property filters behave like segment metric filters, **every** order would be blocked from entering. This is low risk to sales but would make v3 silent.
-2. **Flow filter group 3.** Replace it with the sum-based OR group in `cutover_groups_PROPOSED_not_applied.json`, or delete it. It is now redundant with the message filters.
+## 5. Step 2 (approved 30 Dec): entry rule
 
-## 6. Cutover decision for Cheryl (prepared, NOT applied)
-The proposed groups are in `docs/klaviyo-backups/2026-12-30/cutover_groups_PROPOSED_not_applied.json`. T is a placeholder for a London midnight.
-- **v2 Rm28YB:** add the group "Placed Order (any value) count = 0 after T". This is Variant A (recommended). Applying it is a change to a live flow, so it needs Cheryl's approval and the UI.
-- **v3 V8dQMa:** add the group "Placed Order sum > 5 after T", so that only post-cutover buyers enter.
-- Decision needed: pick T, and approve the v2 edit.
+**Placed Order properties checked.** I reviewed property types across 7,888 stored Placed Order events:
+- `$value` (float);
+- `Total Discounts` (string, but filters as a number: proven 28 Dec);
+- `Item Count` (int);
+- `Source Name`, `tags`, `Discount Codes`;
+- the nested `$extra.subtotal_price`, `$extra.total_price` and others.
+
+**Test segments** (2, both deleted, 404 confirmed):
+
+| Segment | Rule | Klaviyo | Prediction |
+|---|---|---|---|
+| V4UB5X | ≥1 order 1–28 Dec where `$extra.subtotal_price` > 5 | **0** | 1,268 |
+| RAH6yU | Placed Order **sum in the last 61 days > 5** | **3,244** | 3,243 (window from London midnight) |
+
+- **Nested `$extra.*` properties do not work** as metric filters.
+- **`sum in the last 61 days` works**, and its window starts at London midnight.
+
+**No per-event value property is reliable:**
+- `$value` and `$extra.*` match nothing as metric filters in segments.
+- A "Total Discounts < 20" trigger filter would block **638 genuine (> £5) orders** (8%), because of the Bx Gy promotion. Rejected.
+- If the trigger filter `$value > 5` behaves like the segment filters, **nobody would ever enter v3**. This cannot be tested without activating.
+
+**Decision: remove the trigger filter.** Low-value and exchange triggers are handled at send time instead.
+
+**Change applied** (draft actions only; status draft; read back via `get_flow`): a 3rd message-filter group, "Placed Order **sum in the last 61 days > 5**", added to 130265043, 130265045 and 130265046.
+- At the send point (trigger + 60 days), a £0–£5 exchange trigger has a 61-day sum of £5 or less, so it is skipped.
+- A genuine trigger always has a sum over £5, so it passes.
+- Backups:
+  - before this step: `V8dQMa_<id>_before_step2.json`;
+  - after: `V8dQMa_<id>_after.json`.
+
+**Simulation** (`2026-12-28-winback-v3-retest/sim30_trigger_options.py`). Journeys with a full 60-day horizon. The results are identical whether `$value` metric filters work or not:
+
+| Trigger / what happened next | Current saved config (if the trigger filter works) | **Recommended config** (trigger filter removed, flow group 3 deleted) |
+|---|---|---|
+| Genuine > £5, no other order | 3,963 sent | 3,963 sent |
+| Genuine > £5, only ≤ £5 follow-ups | 142 sent | 142 sent |
+| Genuine > £5, genuine repeat | 118 no send | 118 no send |
+| Genuine > £5, top-up only | 50 no send | 50 no send |
+| ≤ £5 exchange trigger | 94 never enter | 93 skipped, **1 sent** |
+| Top-up > £5 trigger (known limit) | 40 sent | 40 sent |
+
+- If the current trigger filter fails like segment filters, the current config sends **0**. The recommended config does not depend on it.
+- **Residual case.** It shows up as 1 here and 1–2 per quarter in the cutover simulation: a genuine order followed **within a day** by a £3.99 exchange gives two v3 emails 12–20 hours apart.
+  - 16-hour smart sending suppresses the second when the gap is under 16 hours.
+  - Accept this.
+
+## 6. UI instructions for Cheryl (the API cannot change these: `update_flow` is not used)
+Open **Flows → "Winback v3 — bras / shapewear / mixed, 60d (DRAFT — not for activation)" → Edit**, then click the **Trigger** card at the top.
+
+1. **Trigger filters:** delete "Value is greater than 5" with the bin icon. Leave the trigger as Placed Order with no trigger filter. Save.
+2. **Flow filters:** delete the third condition, "Placed Order zero times since starting this flow where Value is greater than 5".
+   - **Keep** "Is not in Sunset (UcpjR4)".
+   - **Keep** "Can receive email marketing".
+   - Deleting it is recommended over replacing it: the message filters already do the job, as verified via the API, and it avoids the unreliable `$value` filter.
+3. **Cutover (section 7):** in Flow filters, click **AND** and add:
+   - What someone has done: **Placed Order — at least once — after 12 Jan 2027 00:00** (any value, no "where" filter).
+4. Click Save. **Keep the flow in Draft** until the activation is approved.
+
+## 7. Cutover v2 (Rm28YB, live) → v3: recommended T = **12 Jan 2027 00:00 London (GMT, `2027-01-12T00:00:00+00:00`)**
+
+**Rules.** These are identical "after T" conditions on both flows. JSON is in `klaviyo-backups/2026-12-30/cutover_groups_PROPOSED_not_applied.json` (not applied):
+- **v2 flow filter, new AND group:** Placed Order (any value) **zero times after T**.
+  - UI: Flows → Winback v2 → Trigger card → Flow filters → AND → "Placed Order zero times after 12 Jan 2027".
+  - This is a change to a live flow and needs Cheryl's approval.
+- **v3 flow filter, new AND group:** Placed Order (any value) **at least once after T**.
+  - Because every v3 email also requires a 61-day sum over £5, exchange-only post-T customers are skipped. No `sum` option is needed in the UI.
+
+**Why this gives no duplicates and no gaps:**
+- Every order before T is handled by v2:
+  - its existing "zero orders since flow start" email filter already drops anyone who reorders;
+  - the new group only stops v2 journeys triggered by orders after T.
+- Every order after T is handled by v3:
+  - the new group blocks v3 for orders placed between v3 activation and T.
+- Using the same T string and operator in both flows means any day-boundary rounding is identical on both sides.
+
+**Historical simulation** (`sim30_cutover.py`): T = 1 Oct and T = 27 Oct, v3 switched on 7 days before T.
+- **v2+v3 duplicates: 0.**
+- **Gaps: 0.** Every genuine > £5 order with no follow-up order gets WB1 (if before T) or a v3 email (if after T).
+- The only remaining case is the v3+v3 exchange-within-a-day case above (2 and 1).
+
+**Why 12 Jan:**
+- Steps 1–3 above, the v2 group, and the v3 activation approval must all be in place **before** T. Orders between T and v3 activation would otherwise get neither flow.
+- 12 Jan leaves time after the New Year campaigns.
+- Any later London midnight is equally safe, provided the same T is used in both flows. If anything is not ready by 11 Jan, move T in **both** flows.
+
+**Timeline:**
+- v2 serves orders from 16 Dec to 11 Jan: WB1 from 14 Feb to 12 Mar, WB2 until about 11 Apr. It empties at T + 90 days.
+- v3's first emails go out from about 13 Mar.
+
+**Old Winback YrrSuu (Draft since 28 Dec):**
+- The catch-up campaigns W1–W7 (to 15 Feb) cover orders up to 16 Dec 04:08. v2 covers orders from 16 Dec. The cutover does not affect either.
+- At the **11 Feb** reminder, also check:
+  - YrrSuu is still Draft (and can be archived);
+  - both cutover groups are saved with the identical T;
+  - v3 is Live;
+  - v3 has had trigger entries since T.
+
+## 8. Decisions for Cheryl
+1. Approve the UI edits to v3 (section 6, steps 1–3). The flow stays Draft.
+2. Approve **T = 12 Jan 2027** and the v2 flow-filter group (a change to a live flow).
+3. Approve v3 activation before T.
+4. Accept the residual cases:
+   - top-up > £5 triggers still enter (about 40 in the history);
+   - about 1 duplicate per quarter for a genuine order plus an exchange within a day.

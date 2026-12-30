@@ -1,0 +1,10 @@
+148c148
+< <p style="margin:0 0 16px 0;font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:22px;color:#111111;">Bra, leggings and unitard: <b>£97.63</b> together when you buy all 3, with free UK delivery.</p>
+---
+> <p style="margin:0 0 16px 0;font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:22px;color:#111111;">Bra, leggings and unitard: <b>£97.63</b> together when you buy all 3.</p>
+156d155
+< <p style="margin:12px 0 0 0;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#555;">Free UK delivery on orders over £50.</p>
+161c160
+< <p style="margin:0;color:#555555;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;">Multi-buy savings apply automatically at checkout on eligible items, including every piece shown here. Free UK delivery applies when your total after savings is over £50. Buy 2, get 1 free applies to selected bras only, including the Max Control and Posture Support Sports Bras: add any three eligible bras and the lowest-priced one is free. The unitard and leggings are not included in that offer. The two offers can’t be combined: one applies per order, and checkout uses the bigger saving. Prices correct at the time of sending. Not every size comes in every colour.<br/>
+---
+> <p style="margin:0;color:#555555;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;">Multi-buy savings apply automatically at checkout on eligible items, including every piece shown here. Buy 2, get 1 free applies to selected bras only, including the Max Control and Posture Support Sports Bras: add any three eligible bras and the lowest-priced one is free. The unitard and leggings are not included in that offer. The two offers can’t be combined: one applies per order, and checkout uses the bigger saving. Prices correct at the time of sending. Not every size comes in every colour.<br/>

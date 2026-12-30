@@ -1,0 +1,26 @@
+{
+ "NOT_APPLIED": "Optional XS1 freshness group, prepared only. Only needed if the Needs Review queue is released on/after 6 Jan 2027 (oldest queued delivery 16 Dec 12:41 UTC).",
+ "append_to": "129040594 additional_filters.condition_groups (keep the 3 existing groups unchanged)",
+ "group": {
+  "conditions": [
+   {
+    "type": "profile-metric",
+    "metric_id": "QTUrUx",
+    "measurement": "count",
+    "measurement_filter": {
+     "type": "numeric",
+     "operator": "greater-than-or-equal",
+     "value": 1
+    },
+    "timeframe_filter": {
+     "type": "date",
+     "operator": "in-the-last",
+     "unit": "day",
+     "quantity": 21
+    },
+    "metric_filters": null
+   }
+  ]
+ },
+ "remove_after": "once the Needs Review queue is empty"
+}

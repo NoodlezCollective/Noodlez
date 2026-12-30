@@ -1,0 +1,120 @@
+{
+ "data": {
+  "type": "campaign-message",
+  "id": "01MA35J62WBVT2MQJQBHF1GM27",
+  "attributes": {
+   "created": "2026-12-17T23:31:55.616254+00:00",
+   "updated": "2026-12-17T23:31:55.616271+00:00",
+   "definition": {
+    "name": "New year, new routine",
+    "status": "draft",
+    "tracking_options": {
+     "is_add_utm": true,
+     "is_tracking_clicks": true,
+     "is_tracking_opens": true,
+     "tracking_params": [
+      {
+       "type": "static",
+       "name": "utm_source",
+       "value": "Klaviyo"
+      },
+      {
+       "type": "static",
+       "name": "utm_medium",
+       "value": "email"
+      },
+      {
+       "type": "static",
+       "name": "utm_campaign",
+       "value": "new-year-routine-30dec"
+      }
+     ]
+    },
+    "send_options": {
+     "send_time": "2026-12-30T10:00:00+00:00",
+     "send_times": null,
+     "send_strategy": "static",
+     "recipient_percentage": null,
+     "throttling_type": "throttle-for-campaigns-and-flows",
+     "throttle_unit": null,
+     "throttle_interval": null,
+     "is_ignoring_unsubscribes": false
+    },
+    "ab_test": null
+   }
+  },
+  "relationships": {
+   "campaign": {
+    "data": {
+     "type": "campaign",
+     "id": "01MA35J5YJX9T19V8D3KYEYD2D"
+    },
+    "links": {
+     "self": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/relationships/campaign/",
+     "related": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/campaign/"
+    }
+   },
+   "campaign-audience": {
+    "data": {
+     "type": "campaign-audience",
+     "id": "01MA35J602Y6CF772JW7QG5Z3M"
+    },
+    "links": {
+     "self": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/relationships/campaign-audience/",
+     "related": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/campaign-audience/"
+    }
+   },
+   "campaign-variations": {
+    "data": [
+     {
+      "type": "campaign-variation",
+      "id": "01MA35J6MBR93J58BA9G89DEWM",
+      "attributes": {
+       "created": "2026-12-17T23:31:56.175265+00:00",
+       "updated": "2026-12-17T23:31:56.175282+00:00",
+       "definition": {
+        "name": "New year, new routine",
+        "details": {
+         "channel": "email",
+         "template_id": "TzVLcf",
+         "from_label": "TheSculpStore",
+         "from_email": "info@thesculpstore.com",
+         "reply_to_email": "info@thesculpstore.com",
+         "cc_email": "",
+         "bcc_email": "",
+         "subject": "Your new routine: buy 2, save 10%",
+         "preview_text": "Mix bras, leggings and one-pieces: buy 2, save 10%, up to 25% off 5 or more."
+        }
+       }
+      },
+      "relationships": {
+       "campaign-message": {
+        "data": {
+         "type": "campaign-message",
+         "id": "01MA35J62WBVT2MQJQBHF1GM27"
+        },
+        "links": {
+         "self": "https://a.klaviyo.com/api/campaign-variations/01MA35J6MBR93J58BA9G89DEWM/relationships/campaign-message/",
+         "related": "https://a.klaviyo.com/api/campaign-variations/01MA35J6MBR93J58BA9G89DEWM/campaign-message/"
+        }
+       }
+      },
+      "links": {
+       "self": "https://a.klaviyo.com/api/campaign-variations/01MA35J6MBR93J58BA9G89DEWM/"
+      }
+     }
+    ],
+    "links": {
+     "self": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/relationships/campaign-variations/",
+     "related": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/campaign-variations/"
+    }
+   }
+  },
+  "links": {
+   "self": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27/"
+  }
+ },
+ "links": {
+  "self": "https://a.klaviyo.com/api/campaign-messages/01MA35J62WBVT2MQJQBHF1GM27?include=campaign-variations"
+ }
+}

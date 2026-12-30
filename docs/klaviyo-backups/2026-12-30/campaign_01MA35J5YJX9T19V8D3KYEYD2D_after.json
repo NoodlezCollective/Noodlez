@@ -1,0 +1,62 @@
+{
+ "data": {
+  "type": "campaign",
+  "id": "01MA35J5YJX9T19V8D3KYEYD2D",
+  "attributes": {
+   "created_at": "2026-12-17T23:31:55.478828+00:00",
+   "updated_at": "2026-12-30T00:50:32.470867+00:00",
+   "definition": {
+    "name": "SCULP — New year, new routine — Activewear — Activewear interest 30d (Sat 2 Jan 10:00)",
+    "builder": "canvas",
+    "archived": false,
+    "color": "F2EC91",
+    "description": null,
+    "send_settings": {
+     "send_timezone": "Europe/London",
+     "send_strategy": "simple",
+     "send_passed_rltz_immediately": true,
+     "exit_condition_enabled": false,
+     "exit_condition_conversion_metric_id": null
+    }
+   }
+  },
+  "relationships": {
+   "campaign-audiences": {
+    "data": [
+     {
+      "type": "campaign-audience",
+      "id": "01MA35J602Y6CF772JW7QG5Z3M"
+     }
+    ],
+    "links": {
+     "self": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/relationships/campaign-audiences/",
+     "related": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/campaign-audiences/"
+    }
+   },
+   "campaign-messages": {
+    "data": [
+     {
+      "type": "campaign-message",
+      "id": "01MA35J62WBVT2MQJQBHF1GM27"
+     }
+    ],
+    "links": {
+     "self": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/relationships/campaign-messages/",
+     "related": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/campaign-messages/"
+    }
+   },
+   "tags": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/relationships/tags/",
+     "related": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/tags/"
+    }
+   }
+  },
+  "links": {
+   "self": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D/"
+  }
+ },
+ "links": {
+  "self": "https://a.klaviyo.com/api/campaigns/01MA35J5YJX9T19V8D3KYEYD2D"
+ }
+}

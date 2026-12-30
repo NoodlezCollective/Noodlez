@@ -1,0 +1,182 @@
+{
+ "data": {
+  "type": "segment",
+  "id": "UjJM8F",
+  "attributes": {
+   "name": "WB3 catch-up W1 — Base (orders 29 Oct–5 Nov)",
+   "definition": {
+    "condition_groups": [
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "XteH8d",
+        "measurement": "sum",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "greater-than",
+         "value": 5
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "between-static",
+         "start": "2026-10-29T02:55:53+00:00",
+         "end": "2026-11-05T02:55:53+00:00"
+        },
+        "metric_filters": null
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "XteH8d",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "equals",
+         "value": 0
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "after",
+         "date": "2026-11-05T02:55:53+00:00"
+        },
+        "metric_filters": null
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-marketing-consent",
+        "consent": {
+         "channel": "email",
+         "can_receive_marketing": true,
+         "consent_status": {
+          "subscription": "subscribed",
+          "filters": null
+         }
+        }
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-property",
+        "property": "properties['Sunset Suppressed']",
+        "filter": {
+         "type": "boolean",
+         "operator": "equals",
+         "value": false
+        }
+       },
+       {
+        "type": "profile-property",
+        "property": "properties['Sunset Suppressed']",
+        "filter": {
+         "type": "existence",
+         "operator": "not-set"
+        }
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-group-membership",
+        "is_member": false,
+        "group_ids": [
+         "SJPazY"
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "St6kbd",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "equals",
+         "value": 0
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "alltime"
+        },
+        "metric_filters": [
+         {
+          "property": "Campaign Name",
+          "filter": {
+           "type": "string",
+           "operator": "contains",
+           "value": "Winback v3 catch-up"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "St6kbd",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "equals",
+         "value": 0
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "in-the-last",
+         "unit": "day",
+         "quantity": 1
+        },
+        "metric_filters": null
+       }
+      ]
+     }
+    ]
+   },
+   "created": "2026-12-28T06:32:59+00:00",
+   "updated": "2026-12-28T06:45:12+00:00",
+   "is_active": true,
+   "is_processing": false,
+   "is_starred": false,
+   "profile_count": 237
+  },
+  "relationships": {
+   "profiles": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/segments/UjJM8F/relationships/profiles/",
+     "related": "https://a.klaviyo.com/api/segments/UjJM8F/profiles/"
+    }
+   },
+   "tags": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/segments/UjJM8F/relationships/tags/",
+     "related": "https://a.klaviyo.com/api/segments/UjJM8F/tags/"
+    }
+   },
+   "flow-triggers": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/segments/UjJM8F/relationships/flow-triggers/",
+     "related": "https://a.klaviyo.com/api/segments/UjJM8F/flow-triggers/"
+    }
+   }
+  },
+  "links": {
+   "self": "https://a.klaviyo.com/api/segments/UjJM8F/"
+  }
+ },
+ "links": {
+  "self": "https://a.klaviyo.com/api/segments/UjJM8F?additional-fields%5Bsegment%5D=profile_count"
+ }
+}

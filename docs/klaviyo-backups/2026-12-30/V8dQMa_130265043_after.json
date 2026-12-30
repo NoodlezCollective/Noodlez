@@ -1,8 +1,7 @@
 {
- "account": "QWzdRr / TheSculpStore (checked immediately before update)",
- "source": "update_flow_action 130265043 response + independent get_flow_action read-back, 2026-12-30 ~01:0x UTC",
- "flow": "V8dQMa (status draft after change)",
- "api_updated_field": "2026-12-28T04:42:04+00:00 (unchanged by API after save)",
+ "account": "QWzdRr / TheSculpStore",
+ "source": "update_flow_action 130265043 step 2 (61-day sum group) + get_flow V8dQMa read-back 2026-12-30",
+ "flow": "V8dQMa draft",
  "definition": {
   "id": "130265043",
   "type": "send-email",
@@ -62,6 +61,27 @@
          "timeframe_filter": {
           "type": "date",
           "operator": "flow-start"
+         },
+         "metric_filters": null
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-metric",
+         "metric_id": "XteH8d",
+         "measurement": "sum",
+         "measurement_filter": {
+          "type": "numeric",
+          "operator": "greater-than",
+          "value": 5
+         },
+         "timeframe_filter": {
+          "type": "date",
+          "operator": "in-the-last",
+          "unit": "day",
+          "quantity": 61
          },
          "metric_filters": null
         }

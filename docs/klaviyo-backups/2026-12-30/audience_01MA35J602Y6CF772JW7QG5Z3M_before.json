@@ -1,0 +1,48 @@
+{
+ "type": "campaign-audience",
+ "id": "01MA35J602Y6CF772JW7QG5Z3M",
+ "attributes": {
+  "created": "2026-12-17T23:31:55.526502+00:00",
+  "updated": "2026-12-28T06:17:20.933303+00:00",
+  "definition": {
+   "name": "Activewear interest 30d",
+   "included": [
+    "Ufd4YQ"
+   ],
+   "excluded": [
+    "SJPazY",
+    "UcpjR4",
+    "VZvsiP",
+    "YunCMD"
+   ],
+   "priority": 0
+  }
+ },
+ "relationships": {
+  "campaign": {
+   "data": {
+    "type": "campaign",
+    "id": "01MA35J5YJX9T19V8D3KYEYD2D"
+   },
+   "links": {
+    "self": "https://a.klaviyo.com/api/campaign-audiences/01MA35J602Y6CF772JW7QG5Z3M/relationships/campaign/",
+    "related": "https://a.klaviyo.com/api/campaign-audiences/01MA35J602Y6CF772JW7QG5Z3M/campaign/"
+   }
+  },
+  "campaign-messages": {
+   "data": [
+    {
+     "type": "campaign-message",
+     "id": "01MA35J62WBVT2MQJQBHF1GM27"
+    }
+   ],
+   "links": {
+    "self": "https://a.klaviyo.com/api/campaign-audiences/01MA35J602Y6CF772JW7QG5Z3M/relationships/campaign-messages/",
+    "related": "https://a.klaviyo.com/api/campaign-audiences/01MA35J602Y6CF772JW7QG5Z3M/campaign-messages/"
+   }
+  }
+ },
+ "links": {
+  "self": "https://a.klaviyo.com/api/campaign-audiences/01MA35J602Y6CF772JW7QG5Z3M/"
+ }
+}
