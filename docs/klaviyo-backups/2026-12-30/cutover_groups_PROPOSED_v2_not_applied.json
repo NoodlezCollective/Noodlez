@@ -1,0 +1,46 @@
+{
+ "NOT_APPLIED": "v2 of the proposal (30 Dec phase 3). Nothing saved to Klaviyo. Date corrected after boundary test: Klaviyo 'after <date>' is day-granular and starts at the NEXT London midnight (test 30 Dec: 'after 2026-12-20T00:00' and 'after 2026-12-20T12:00' both = 244 = orders from 21 Dec 00:00; 285 would have meant from 20 Dec). So 'after 2027-01-11' = from 12 Jan 00:00 London = intended T.",
+ "T_placeholder": "Effective cutover 2027-01-12 00:00 London (GMT). Enter the date as 11 Jan 2027 ('after Jan 11, 2027') in the UI.",
+ "v2_Rm28YB_new_flow_filter_group": {
+  "conditions": [
+   {
+    "type": "profile-metric",
+    "metric_id": "XteH8d",
+    "measurement": "count",
+    "measurement_filter": {
+     "type": "numeric",
+     "operator": "equals",
+     "value": 0
+    },
+    "timeframe_filter": {
+     "type": "date",
+     "operator": "after",
+     "date": "2027-01-11T00:00:00+00:00"
+    },
+    "metric_filters": null
+   }
+  ]
+ },
+ "v3_V8dQMa_new_flow_filter_group": {
+  "conditions": [
+   {
+    "type": "profile-metric",
+    "metric_id": "XteH8d",
+    "measurement": "count",
+    "measurement_filter": {
+     "type": "numeric",
+     "operator": "greater-than-or-equal",
+     "value": 1
+    },
+    "timeframe_filter": {
+     "type": "date",
+     "operator": "after",
+     "date": "2027-01-11T00:00:00+00:00"
+    },
+    "metric_filters": null
+   }
+  ]
+ },
+ "v3_flow_filter_group3_replacement": "SUPERSEDED: delete group 3 instead (message filters cover exit)",
+ "v3_trigger_filter": "REMOVE (UI). Replaced by message-level group 'Placed Order sum in the last 61 days > 5' (applied 30 Dec)."
+}

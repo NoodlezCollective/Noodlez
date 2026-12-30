@@ -1,0 +1,14 @@
+92,93c92,93
+< <a href="https://thesculpstore.com/products/posture-support-sports-bra?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=winback_v3_catchup&amp;utm_content=mixed">
+< <img alt="SCULP Posture Support Sports Bra" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/SculpStore_Posture_Support_Seamless_Lift_Sports_Bra2.png?v=1787233225&amp;width=520&amp;height=640&amp;crop=center" style="display:block;width:100%;max-width:260px;height:auto;border:0;border-radius:12px 0 0 12px;" width="260"/>
+---
+> <a href="https://thesculpstore.com/products/seamless-sports-bra?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=winback_v3_catchup&amp;utm_content=mixed">
+> <img alt="SCULP Seamless Push-Up Sports Bra" src="https://cdn.shopify.com/s/files/1/0962/5193/7107/files/ChatGPTImageAug8_2026_10_37_02PM.png?v=1786643395&amp;width=520&amp;height=640&amp;crop=top" style="display:block;width:100%;max-width:260px;height:auto;border:0;border-radius:12px 0 0 12px;" width="260"/>
+97c97
+< <p style="margin:0;font-size:18px;font-weight:900;line-height:22px;color:#111111;">Posture Support Sports Bra</p>
+---
+> <p style="margin:0;font-size:18px;font-weight:900;line-height:22px;color:#111111;">Seamless Push-Up Sports Bra</p>
+102c102
+< <a href="https://thesculpstore.com/products/posture-support-sports-bra?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=winback_v3_catchup&amp;utm_content=mixed" style="display:inline-block;padding:11px 18px;border-radius:999px;background:#111111;color:#FFFFFF;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;">Shop now</a>
+---
+> <a href="https://thesculpstore.com/products/seamless-sports-bra?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=winback_v3_catchup&amp;utm_content=mixed" style="display:inline-block;padding:11px 18px;border-radius:999px;background:#111111;color:#FFFFFF;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;">Shop now</a>

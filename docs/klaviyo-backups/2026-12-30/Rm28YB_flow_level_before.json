@@ -1,0 +1,30 @@
+{
+ "_source": "get_flow Rm28YB read-only, 30 Dec ~01:05 UTC",
+ "name": "Winback v2 — Posture Support + check-in (DRAFT — awaiting approval)",
+ "status": "live",
+ "updated": "2026-12-16T04:38:21+00:00",
+ "triggers": [
+  {
+   "type": "metric",
+   "id": "XteH8d",
+   "trigger_filter": null
+  }
+ ],
+ "profile_filter": {
+  "condition_groups": [
+   {
+    "conditions": [
+     {
+      "type": "profile-group-membership",
+      "is_member": false,
+      "group_ids": [
+       "UcpjR4"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reentry_criteria": null,
+ "entry_action_id": "129040606"
+}

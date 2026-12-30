@@ -1,0 +1,64 @@
+{
+ "_source": "get_flow_action read-only 30 Dec",
+ "_updated": "2026-12-16T04:38:20+00:00",
+ "id": "129040613",
+ "type": "send-email",
+ "data": {
+  "message": {
+   "from_email": "info@thesculpstore.com",
+   "from_label": "TheSculpStore",
+   "reply_to_email": "info@thesculpstore.com",
+   "cc_email": null,
+   "bcc_email": null,
+   "subject_line": "Anything we can help with?",
+   "preview_text": "If something put you off, we'd like to know.",
+   "template_id": "T4NL9G",
+   "smart_sending_enabled": true,
+   "transactional": false,
+   "add_tracking_params": true,
+   "custom_tracking_params": [
+    {
+     "param": "utm_source",
+     "value": "Klaviyo"
+    },
+    {
+     "param": "utm_medium",
+     "value": "{message_type}"
+    },
+    {
+     "param": "utm_campaign",
+     "value": "winback"
+    }
+   ],
+   "additional_filters": {
+    "condition_groups": [
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "XteH8d",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "equals",
+         "value": 0
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "flow-start"
+        },
+        "metric_filters": null
+       }
+      ]
+     }
+    ]
+   },
+   "name": "WB2 — Anything we can help with",
+   "id": "RgnSDd"
+  },
+  "status": "live"
+ },
+ "links": {
+  "next": null
+ }
+}

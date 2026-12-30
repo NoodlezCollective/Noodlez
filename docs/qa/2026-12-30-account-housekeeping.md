@@ -2,7 +2,8 @@
 
 - Account: Klaviyo QWzdRr / TheSculpStore (verified with get_account_details, 2026-12-30 00:43 UTC)
 - Method: get_flows (all flows, status + archived), get_flows with flow-actions included for every **live** flow (message status, message name, template_id), and get_email_template (name) for every template used by a live flow message.
-- Scope: documentation only. **Nothing was renamed.** The names below are proposals for Cheryl to approve.
+- Scope (Phase 2): documentation only.
+- **Update, Phase 3 (30 Dec, about 01:09 UTC):** Cheryl approved name-only renames. Templates 3–8 in table 1 **have been renamed** (see section 7). Flows 1–2 were **not** renamed, because the API cannot change a flow's name alone. UI steps are in section 7.
 - Checked at: 2026-12-30 ~00:55 UTC
 
 ## 1. Live, or used by a live message, but labelled DRAFT / "awaiting approval"
@@ -73,3 +74,54 @@ Flows that are already labelled correctly as draft are left as they are:
 | DRAFT — TRK0 v3 (posture bra replaced, awaiting approval) | YuYmt3 | TRK0 replacement |
 | DRAFT — WEL2 v5 multi-buy (awaiting approval) | USPAjn | WEL2 redesign |
 | DRAFT — WEL3 v5 multi-buy (awaiting approval) | StnEcg | WEL3 redesign |
+
+## 7. Phase 3 renames: applied 30 Dec 2026, about 01:09 UTC (name only)
+
+### Pre-checks
+
+- Account QWzdRr / TheSculpStore verified with get_account_details. It was checked at about 01:03 UTC before the writes and re-checked after them.
+- Live status re-confirmed. get_flows with status=live, at about 01:07 UTC, shows each template below still attached to a live message in a live flow.
+
+### Method
+
+- Each template was renamed with update_email_template. The request body contained `name` and nothing else.
+- The tool was first tested on my own draft clone UTM6k8. It was renamed, read back (HTML byte-identical), then restored.
+- Afterwards, each template's HTML was read back and compared with the before copy.
+
+### Backups
+
+- Folder: `docs/klaviyo-backups/2026-12-30/renames/`
+- Before: `<id>_before.json`, containing the name, `updated`, the HTML and its sha256.
+- After: `<id>_after.json`.
+
+### Results
+
+| Template | Old name | New name | HTML sha256 (first 16) | Before = after |
+|---|---|---|---|---|
+| UiQRnW | Flow DRAFT — Winback v2 — WB1 Posture Support | Winback v2 — WB1 Our bestselling everyday bra (live) | 930325250eb281a2 | identical |
+| T4NL9G | Flow DRAFT — Winback v2 — WB2 Anything we can help with | Winback v2 — WB2 Anything we can help with (live) | 6d5c39f324d493fe | identical |
+| RRUJTp | DRAFT — AC2 v5 — Your checkout is saved (awaiting approval) | AC2 v5 — Your checkout is saved (live) | 2f94f453cfda8973 | identical |
+| WUFn3g | DRAFT — ATC2 v2 — Still in your bag (awaiting approval) | ATC2 v2 — Still in your bag (live) | 72e6cb4da728d622 | identical |
+| RviKh3 | DRAFT — TRK0 Packed and on its way v2 (awaiting approval) | TRK0 v2 — Packed and on its way (live) | 392b9fe61ec4e255 | identical |
+| WBp8JD | DRAFT — TRK2 v2 — On its way + pairs well (awaiting approval) | TRK2 v2 — On its way + pairs well (live) | 6beea5223b349756 | identical |
+
+- No flow, message, subject, preview text, filter or status was touched.
+
+### Flows RATU2M and Rm28YB: not renamed (UI steps for Cheryl)
+
+The API offers no safe name-only route:
+
+- update_flow accepts only `status`;
+- update_flow_action sends a full action definition.
+
+Neither was used. UI steps:
+
+1. Klaviyo → Flows → open "Review Request v2 — R2B to openers only (DRAFT — awaiting approval)" (RATU2M).
+2. Click the flow name at the top left and type: `Review Request v2 — R2B to openers only — LIVE`.
+3. Press Enter or Save. **Do not** change the status drop-down. It must still read Live.
+4. Repeat for Rm28YB ("Winback v2 — Posture Support + check-in (DRAFT — awaiting approval)"). New name: `Winback v2 — Posture Support + check-in — LIVE (to be replaced by v3)`.
+
+### Notes
+
+- The UiQRnW name still contains "bestselling", because it mirrors the live content. If the WB1 swap to UTM6k8 is approved, consider renaming it at that time.
+- The live WB1 message itself (WJhMw4) is still named "WB1 — Our bestselling everyday bra", with the preview text "Our bestselling everyday bra, plus buy 2, get 1 free". Change both in the UI if the swap is approved.

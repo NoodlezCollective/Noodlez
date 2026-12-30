@@ -1,0 +1,64 @@
+{
+ "_source": "get_flow_action read-only 30 Dec",
+ "_updated": "2026-12-16T04:38:20+00:00",
+ "id": "129040607",
+ "type": "send-email",
+ "data": {
+  "message": {
+   "from_email": "info@thesculpstore.com",
+   "from_label": "TheSculpStore",
+   "reply_to_email": "info@thesculpstore.com",
+   "cc_email": null,
+   "bcc_email": null,
+   "subject_line": "It's been a little while",
+   "preview_text": "Our bestselling everyday bra, plus buy 2, get 1 free",
+   "template_id": "UiQRnW",
+   "smart_sending_enabled": true,
+   "transactional": false,
+   "add_tracking_params": true,
+   "custom_tracking_params": [
+    {
+     "param": "utm_source",
+     "value": "Klaviyo"
+    },
+    {
+     "param": "utm_medium",
+     "value": "{message_type}"
+    },
+    {
+     "param": "utm_campaign",
+     "value": "winback"
+    }
+   ],
+   "additional_filters": {
+    "condition_groups": [
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "XteH8d",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "equals",
+         "value": 0
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "flow-start"
+        },
+        "metric_filters": null
+       }
+      ]
+     }
+    ]
+   },
+   "name": "WB1 — Our bestselling everyday bra",
+   "id": "WJhMw4"
+  },
+  "status": "live"
+ },
+ "links": {
+  "next": "129040611"
+ }
+}

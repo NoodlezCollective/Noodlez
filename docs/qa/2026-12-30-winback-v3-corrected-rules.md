@@ -136,6 +136,11 @@ Open **Flows → "Winback v3 — bras / shapewear / mixed, 60d (DRAFT — not fo
    - What someone has done: **Placed Order — at least once — after 12 Jan 2027 00:00** (any value, no "where" filter).
 4. Click Save. **Keep the flow in Draft** until the activation is approved.
 
+> **Correction (30 Dec, phase 3 boundary test):** In Klaviyo, a condition "after <date>" works at **day granularity** and starts at the **next** London midnight.
+> - In the UI, enter **"after 11 Jan 2027"** (`2027-01-11T00:00:00+00:00`) to get a cutover at 12 Jan 00:00.
+> - Anywhere below that says "after 12 Jan 2027" means the **effective** boundary. Do **not** enter 12 Jan.
+> - Details are in `2026-12-30-winback-v3-implementation-checklist.md`.
+
 ## 7. Cutover v2 (Rm28YB, live) → v3: recommended T = **12 Jan 2027 00:00 London (GMT, `2027-01-12T00:00:00+00:00`)**
 
 **Rules.** These are identical "after T" conditions on both flows. JSON is in `klaviyo-backups/2026-12-30/cutover_groups_PROPOSED_not_applied.json` (not applied):

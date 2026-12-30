@@ -1,0 +1,286 @@
+{
+ "name": "WB3 catch-up W7 — Bras (orders 11–16 Dec)",
+ "definition": {
+  "condition_groups": [
+   {
+    "conditions": [
+     {
+      "type": "profile-metric",
+      "metric_id": "XteH8d",
+      "measurement": "sum",
+      "measurement_filter": {
+       "type": "numeric",
+       "operator": "greater-than",
+       "value": 5
+      },
+      "timeframe_filter": {
+       "type": "date",
+       "operator": "between-static",
+       "start": "2026-12-11T00:00:00+00:00",
+       "end": "2026-12-16T04:07:59+00:00"
+      },
+      "metric_filters": null
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-metric",
+      "metric_id": "XteH8d",
+      "measurement": "count",
+      "measurement_filter": {
+       "type": "numeric",
+       "operator": "equals",
+       "value": 0
+      },
+      "timeframe_filter": {
+       "type": "date",
+       "operator": "after",
+       "date": "2026-12-16T04:07:59+00:00"
+      },
+      "metric_filters": null
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-marketing-consent",
+      "consent": {
+       "channel": "email",
+       "can_receive_marketing": true,
+       "consent_status": {
+        "subscription": "subscribed",
+        "filters": null
+       }
+      }
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-property",
+      "property": "properties['Sunset Suppressed']",
+      "filter": {
+       "type": "boolean",
+       "operator": "equals",
+       "value": false
+      }
+     },
+     {
+      "type": "profile-property",
+      "property": "properties['Sunset Suppressed']",
+      "filter": {
+       "type": "existence",
+       "operator": "not-set"
+      }
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-group-membership",
+      "is_member": false,
+      "group_ids": [
+       "SJPazY"
+      ]
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-metric",
+      "metric_id": "St6kbd",
+      "measurement": "count",
+      "measurement_filter": {
+       "type": "numeric",
+       "operator": "equals",
+       "value": 0
+      },
+      "timeframe_filter": {
+       "type": "date",
+       "operator": "alltime"
+      },
+      "metric_filters": [
+       {
+        "property": "Campaign Name",
+        "filter": {
+         "type": "string",
+         "operator": "contains",
+         "value": "Winback v3 catch-up"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-metric",
+      "metric_id": "St6kbd",
+      "measurement": "count",
+      "measurement_filter": {
+       "type": "numeric",
+       "operator": "equals",
+       "value": 0
+      },
+      "timeframe_filter": {
+       "type": "date",
+       "operator": "in-the-last",
+       "unit": "day",
+       "quantity": 1
+      },
+      "metric_filters": null
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-metric",
+      "metric_id": "VENPBJ",
+      "measurement": "count",
+      "measurement_filter": {
+       "type": "numeric",
+       "operator": "greater-than-or-equal",
+       "value": 1
+      },
+      "timeframe_filter": {
+       "type": "date",
+       "operator": "between-static",
+       "start": "2026-12-11T00:00:00+00:00",
+       "end": "2026-12-16T04:07:59+00:00"
+      },
+      "metric_filters": [
+       {
+        "property": "ProductID",
+        "filter": {
+         "type": "numeric",
+         "operator": "not-equals",
+         "value": 11060052361555
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-metric",
+      "metric_id": "VENPBJ",
+      "measurement": "count",
+      "measurement_filter": {
+       "type": "numeric",
+       "operator": "equals",
+       "value": 0
+      },
+      "timeframe_filter": {
+       "type": "date",
+       "operator": "between-static",
+       "start": "2026-12-11T00:00:00+00:00",
+       "end": "2026-12-16T04:07:59+00:00"
+      },
+      "metric_filters": [
+       {
+        "property": "Collections",
+        "filter": {
+         "type": "list",
+         "operator": "not-contains-any",
+         "value": [
+          "Bras",
+          "Full Bust Bras (D+)",
+          "Curve Bras"
+         ]
+        }
+       },
+       {
+        "property": "ProductID",
+        "filter": {
+         "type": "numeric",
+         "operator": "not-equals",
+         "value": 10838515450195
+        }
+       },
+       {
+        "property": "ProductID",
+        "filter": {
+         "type": "numeric",
+         "operator": "not-equals",
+         "value": 11141472977235
+        }
+       },
+       {
+        "property": "ProductID",
+        "filter": {
+         "type": "numeric",
+         "operator": "not-equals",
+         "value": 10873418580307
+        }
+       },
+       {
+        "property": "ProductID",
+        "filter": {
+         "type": "numeric",
+         "operator": "not-equals",
+         "value": 10873685606739
+        }
+       },
+       {
+        "property": "ProductID",
+        "filter": {
+         "type": "numeric",
+         "operator": "not-equals",
+         "value": 10873864520019
+        }
+       },
+       {
+        "property": "ProductID",
+        "filter": {
+         "type": "numeric",
+         "operator": "not-equals",
+         "value": 11060052361555
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-metric",
+      "metric_id": "VENPBJ",
+      "measurement": "count",
+      "measurement_filter": {
+       "type": "numeric",
+       "operator": "equals",
+       "value": 0
+      },
+      "timeframe_filter": {
+       "type": "date",
+       "operator": "between-static",
+       "start": "2026-12-11T00:00:00+00:00",
+       "end": "2026-12-16T04:07:59+00:00"
+      },
+      "metric_filters": [
+       {
+        "property": "ProductID",
+        "filter": {
+         "type": "numeric",
+         "operator": "equals",
+         "value": 10763254235475
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
