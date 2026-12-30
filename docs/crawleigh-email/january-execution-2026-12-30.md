@@ -148,3 +148,70 @@ The email work goes ahead without waiting for these.
 6. Delivery-promise lines in UHghRf and U6ffeC: keep, soften or remove.
 7. Popup P1–P4 and browse B1–B3.
 8. Gmail tests (to the approved test address only), then build J1 after the 72-hour review.
+
+---
+
+## Addendum: 30 Dec pre-replacement checks (aggregate figures only)
+
+### Tomorrow (31 Dec)
+No campaign is scheduled. Nothing was created or scheduled. The next planned send is J1 (7 Jan), which is held until the campaign 09 72h review on 1 Jan.
+
+### Gmail tests sent (to the approved test inbox only)
+| Group | Template | What it is |
+|---|---|---|
+| A1 | Sz5ECU | Checkout 2 v4: the chosen piece + questions about it (colour, fabric, styling); no sizing content |
+| A2 | WqZGLL | Checkout 3: fit / delivery / returns risk |
+| B1 | UQdk8v | Welcome 2 |
+| B2 | RD66Jk | Welcome 3 (WELCOME10) |
+| C1 | U6U32S | Order journey "Packed": no delivery estimate, order info + tracking only |
+| C2 | XxFMrL | Order journey "Nearly there": no morning-email promise, tracking only |
+
+Footer drafts XAThEZ / UpL4gQ / ThyHCd are prepared but no test has been sent (awaiting approval).
+
+Checkout objection split: email 1 (live) = reminder; email 2 = reconnect with the chosen piece + questions about it; email 3 = fit, delivery, returns.
+A render check with a 2-item GBP basket confirmed the hero image, item names, £ prices, the "also in your bag" row and the checkout CTA.
+
+### WELCOME10 (Klaviyo order data, since Sep)
+- 189 orders, 189 distinct customers, 0 repeat uses. This is consistent with one use per customer.
+- Applied to all items ("all/across"), at about 10% of the basket. The smallest order using it was £26.96.
+- Last used 25 Dec. There is no Klaviyo coupon object; the code lives in Shopify only.
+- The site FAQ and terms publish no code terms.
+- Still unverifiable without Shopify admin: active status, expiry, minimum spend.
+- The RD66Jk copy ("10% off. Enter the code at checkout. One use per customer.") matches the observed behaviour.
+
+### Popup Tk5rE4
+| Period | Views | Submits | Rate |
+|---|---|---|---|
+| Previous version, last 90d | 22,744 | 847 | 3.72% |
+| Current version 30560813 (since 23 Dec) | 158 | 2 | 1.27% |
+| Whole form, last 30d | 6,662 | 188 | 2.82% |
+
+Daily views fell from about 160–340/day (13–22 Dec) to about 15–35/day after 23 Dec. That coincides with the homepage-only allow list plus the */products/* deny list.
+
+Landing pages (Active on Site, identified visitors, last 90d; excluding the tracking page):
+| Landing page | Sessions | Share of shopping landings |
+|---|---|---|
+| Product | 2,095 | about 57% |
+| Homepage | 858 | about 23% |
+| Collection | 605 | about 16% |
+| Other | ~150 | about 4% |
+
+- All paid sessions landed on product pages (942).
+- Tracking pages (/apps/parcelpanel, all locales) accounted for 8,869 sessions. These are existing customers and should stay excluded.
+- Caveat: Active on Site covers identified visitors only, so anonymous ad traffic is under-counted. That makes the product-page share a floor.
+
+Proposed targeting (draft only, not applied):
+- Allow product + collection + homepage.
+- Exclude /apps/parcelpanel*, /cart, /checkout and policies.
+- Product pages: show after 20s, or at 40% scroll.
+
+### Browse abandonment XMZW5u: 90-day impact
+- Baseline sends:
+  - email 1: 817 sends, 8 attributed orders, £503
+  - email 2: 923 sends, 4 attributed orders, £213
+  - email 3: 817 sends, 2 attributed orders, £128
+- **B1 (email 2 delay 1d to 2d):**
+  - Within 24h of email 2, 3 recipients ordered (£138) and 12 added to cart. They would be filtered out of a later email 2.
+  - 2 of email 2's 4 attributed orders (£104) fell inside that 24h window. Attribution would likely move to email 1 rather than be lost.
+- **B2 (no-order filter on email 2):** 0 orders occurred between email 1 and email 2. The flow filter already covers this, so B2 is redundant. Drop it.
+- **B3 (re-entry 14 to 30 days):** this excludes 26 re-entries (25 profiles) in 90 days, which produced 0 attributed orders. Low risk.
