@@ -252,7 +252,7 @@ Proposed targeting (draft only, not applied):
 - Verified: the Klaviyo onsite script (company VXSrV6) loads on homepage, collection, product and cart pages.
 - Verified: a URL-rule simulation shows it on home, locale homepages, products and collections, and hides it on parcelpanel, cart, checkout, policies, account, FAQ and search pages.
 - Verified: list UP4R5A still triggers the live welcome flow WVjBYy.
-- Not verified: a real desktop/mobile render in a browser. This environment cannot load static.klaviyo.com, so a manual check on a phone and a desktop is needed.
+- Desktop/mobile render: checked manually by the user on 30 Dec, displays correctly.
 - Monitoring: +24h 31 Dec, +48h 1 Jan, +72h 2 Jan (01:30 UTC each).
 
 **Browse re-entry: not applied**
