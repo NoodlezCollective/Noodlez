@@ -1,0 +1,59 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "Wbft4a",
+ "source": "get_flow_action live read 2026-12-30 before phase2 write",
+ "definition": {
+  "id": "116525692",
+  "type": "send-email",
+  "data": {
+   "message": {
+    "from_email": "info@thesculpstore.com",
+    "from_label": "TheSculpStore",
+    "reply_to_email": "info@thesculpstore.com",
+    "cc_email": null,
+    "bcc_email": null,
+    "subject_line": "Still in your bag",
+    "preview_text": "Your bag is saved. Here\u2019s what you added.",
+    "template_id": "WUFn3g",
+    "smart_sending_enabled": true,
+    "transactional": false,
+    "add_tracking_params": true,
+    "custom_tracking_params": [
+     {
+      "param": "utm_source",
+      "value": "Klaviyo"
+     },
+     {
+      "param": "utm_medium",
+      "value": "{message_type}"
+     },
+     {
+      "param": "utm_campaign",
+      "value": "added-to-cart"
+     }
+    ],
+    "additional_filters": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SJPazY"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "name": "ATC2 \u2014 Added to cart 24h \u2014 Still in your bag v2",
+    "id": "UVdmNU"
+   },
+   "status": "live"
+  },
+  "links": {
+   "next": null
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "SL2sGn",
+ "source": "get_flow_action read-back after phase2 update 2026-12-30",
+ "verified": true,
+ "definition": {
+  "data": {
+   "status": "manual",
+   "message": {
+    "template_id": "UtWCtb",
+    "id": "UyskcR",
+    "name": "PP2 \u2014 Complete the set",
+    "subject_line": "Complete the set",
+    "additional_filters": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SJPazY"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "S9ZS6C"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

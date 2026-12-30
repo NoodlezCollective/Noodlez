@@ -1,0 +1,45 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "Rv2Rsn",
+ "source": "get_flow_action live read 2026-12-30 before phase2 write",
+ "definition": {
+  "id": "116525657",
+  "type": "send-email",
+  "data": {
+   "message": {
+    "from_email": "info@thesculpstore.com",
+    "from_label": "TheSculpStore",
+    "reply_to_email": "info@thesculpstore.com",
+    "cc_email": null,
+    "bcc_email": null,
+    "subject_line": "Welcome to SCULP. Your first delivery is on us.",
+    "preview_text": "Meet your next wardrobe favourite\u2014with free delivery on your first order.",
+    "template_id": "Ug6muu",
+    "smart_sending_enabled": false,
+    "transactional": false,
+    "add_tracking_params": true,
+    "custom_tracking_params": [
+     {
+      "param": "utm_source",
+      "value": "Klaviyo"
+     },
+     {
+      "param": "utm_medium",
+      "value": "{message_type}"
+     },
+     {
+      "param": "utm_campaign",
+      "value": "welcome"
+     }
+    ],
+    "additional_filters": null,
+    "name": "WEL1 \u2014 Welcome",
+    "id": "ThsJWR"
+   },
+   "status": "live"
+  },
+  "links": {
+   "next": "116525658"
+  }
+ }
+}

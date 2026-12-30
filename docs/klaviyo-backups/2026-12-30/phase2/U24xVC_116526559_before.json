@@ -1,0 +1,59 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "U24xVC",
+ "source": "get_flow_action live read 2026-12-30 before phase2 write",
+ "definition": {
+  "id": "116526559",
+  "type": "send-email",
+  "data": {
+   "message": {
+    "from_email": "info@thesculpstore.com",
+    "from_label": "TheSculpStore",
+    "reply_to_email": "info@thesculpstore.com",
+    "cc_email": null,
+    "bcc_email": null,
+    "subject_line": "Ready when you are",
+    "preview_text": "Add another piece and save up to 25%.",
+    "template_id": "RkRpn4",
+    "smart_sending_enabled": true,
+    "transactional": false,
+    "add_tracking_params": true,
+    "custom_tracking_params": [
+     {
+      "param": "utm_source",
+      "value": "Klaviyo"
+     },
+     {
+      "param": "utm_medium",
+      "value": "{message_type}"
+     },
+     {
+      "param": "utm_campaign",
+      "value": "browse-abandonment"
+     }
+    ],
+    "additional_filters": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SJPazY"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "name": "AB2 \u2014 Browse abandonment 2",
+    "id": "RABBNw"
+   },
+   "status": "live"
+  },
+  "links": {
+   "next": null
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "Rm28YB",
+ "source": "get_flow_action read-back after phase2 update 2026-12-30",
+ "verified": true,
+ "definition": {
+  "data": {
+   "status": "live",
+   "message": {
+    "template_id": "UiQRnW",
+    "id": "WJhMw4",
+    "name": "WB1 \u2014 Our bestselling everyday bra",
+    "subject_line": "It's been a little while",
+    "additional_filters": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-metric",
+         "metric_id": "XteH8d",
+         "measurement": "count",
+         "measurement_filter": {
+          "type": "numeric",
+          "operator": "equals",
+          "value": 0
+         },
+         "timeframe_filter": {
+          "type": "date",
+          "operator": "flow-start"
+         },
+         "metric_filters": null
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SJPazY"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "X79vh2"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "S9ZS6C"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

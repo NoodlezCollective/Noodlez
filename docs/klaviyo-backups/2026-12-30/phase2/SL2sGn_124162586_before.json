@@ -1,0 +1,45 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "SL2sGn",
+ "source": "get_flow_action live read 2026-12-30 before phase2 write",
+ "definition": {
+  "id": "124162586",
+  "type": "send-email",
+  "data": {
+   "message": {
+    "from_email": "info@thesculpstore.com",
+    "from_label": "TheSculpStore",
+    "reply_to_email": "info@thesculpstore.com",
+    "cc_email": null,
+    "bcc_email": null,
+    "subject_line": "Complete the set",
+    "preview_text": "What goes with what.",
+    "template_id": "WRb4G3",
+    "smart_sending_enabled": true,
+    "transactional": false,
+    "add_tracking_params": true,
+    "custom_tracking_params": [
+     {
+      "param": "utm_source",
+      "value": "Klaviyo"
+     },
+     {
+      "param": "utm_medium",
+      "value": "{message_type}"
+     },
+     {
+      "param": "utm_campaign",
+      "value": "cross-sell"
+     }
+    ],
+    "additional_filters": null,
+    "name": "PP2 \u2014 Second colour \u2014 TEST.",
+    "id": "V4Kbby"
+   },
+   "status": "draft"
+  },
+  "links": {
+   "next": null
+  }
+ }
+}

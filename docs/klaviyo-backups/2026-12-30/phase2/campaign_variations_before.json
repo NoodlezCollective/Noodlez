@@ -1,0 +1,6 @@
+{"account":"QWzdRr / TheSculpStore","source":"get_campaign_variation 2026-12-30 before phase2 template assignment","variations":[
+{"variation":"01MA35J6MBR93J58BA9G89DEWM","name":"New year, new routine","campaign":"01MA35J5YJX9T19V8D3KYEYD2D","message":"01MA35J62WBVT2MQJQBHF1GM27","message_status":"draft","template_id_before":"TzVLcf","subject":"Your new routine: buy 2, save 10%","preview_text":"Mix bras, leggings and one-pieces: buy 2, save 10%, up to 25% off 5 or more.","from_label":"TheSculpStore","variation_updated":"2026-12-17T23:31:56.175282+00:00","template_to_assign":"UQNQ8k"},
+{"variation":"01MAXPQP2M291C3G9Y74Q5VCQ8","name":"A (W1 Bras)","campaign":"01MAXPQNY08SV6DQH79SVBE45E","message":"01MAXPQP1YX1SHBCKCTBK9AN0S","message_status":"draft","template_id_before":"XeJfgb","subject":"One on. One in the wash. One spare.","preview_text":"Buy 2 selected bras, get the third free.","from_label":"TheSculpStore","variation_updated":"2026-12-28T06:52:16.855762+00:00","template_to_assign":"XNDywF"}
+],
+"inventory_precheck":"Shopify read-only 2026-12-30: max-control-sports-bra, the-mesh-minimizer-bra, underwire-support-seamless-unlined-balconette-bra, sculp-butt-lift-gym-leggings-pockets, sculp-open-back-gym-unitard-sleeveless-shorts-one-piece — all ACTIVE, min variant inventory >= 83, no negative (oversold) variants."
+}

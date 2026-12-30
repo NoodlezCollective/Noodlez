@@ -1,0 +1,59 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "SL2sGn",
+ "source": "get_flow_action live read 2026-12-30 before phase2 write",
+ "definition": {
+  "id": "116526562",
+  "type": "send-email",
+  "data": {
+   "message": {
+    "from_email": "info@thesculpstore.com",
+    "from_label": "TheSculpStore",
+    "reply_to_email": "info@thesculpstore.com",
+    "cc_email": null,
+    "bcc_email": null,
+    "subject_line": "Complete the set",
+    "preview_text": "What goes with what.",
+    "template_id": "UtWCtb",
+    "smart_sending_enabled": true,
+    "transactional": false,
+    "add_tracking_params": true,
+    "custom_tracking_params": [
+     {
+      "param": "utm_source",
+      "value": "Klaviyo"
+     },
+     {
+      "param": "utm_medium",
+      "value": "{message_type}"
+     },
+     {
+      "param": "utm_campaign",
+      "value": "cross-sell"
+     }
+    ],
+    "additional_filters": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SJPazY"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "name": "PP2 \u2014 Complete the set",
+    "id": "UyskcR"
+   },
+   "status": "manual"
+  },
+  "links": {
+   "next": "124162586"
+  }
+ }
+}

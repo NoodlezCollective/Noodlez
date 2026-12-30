@@ -1,0 +1,54 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "QVLK3y",
+ "source": "get_flow_action read-back after phase2 update 2026-12-30",
+ "verified": true,
+ "definition": {
+  "data": {
+   "status": "live",
+   "message": {
+    "template_id": "XutesR",
+    "id": "VG3kWn",
+    "name": "[REDACTED]",
+    "subject_line": "{% if person|lookup:'$country' == 'Ireland' %}\u20ac5{% elif person|lookup:'$country' == 'New Zealand' %}NZ$10{% elif person|lookup:'$country' == 'Australia' %}A$10{% else %}\u00a35{% endif %} off your basket",
+    "additional_filters": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SJPazY"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "X79vh2"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "S9ZS6C"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

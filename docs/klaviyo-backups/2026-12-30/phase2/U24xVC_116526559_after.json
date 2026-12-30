@@ -1,0 +1,54 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "U24xVC",
+ "source": "get_flow_action read-back after phase2 update 2026-12-30",
+ "verified": true,
+ "definition": {
+  "data": {
+   "status": "live",
+   "message": {
+    "template_id": "RkRpn4",
+    "id": "RABBNw",
+    "name": "AB2 \u2014 Browse abandonment 2",
+    "subject_line": "Ready when you are",
+    "additional_filters": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SJPazY"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "X79vh2"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "S9ZS6C"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

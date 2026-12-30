@@ -1,0 +1,8 @@
+{"account":"QWzdRr / TheSculpStore","source":"update_campaign_audience responses + read-back 2026-12-30","change":"added YunCMD to excluded; included and all other exclusions unchanged","audiences":[
+{"campaign":"01MAXPQNY08SV6DQH79SVBE45E","audience_id":"01MAXPQNZ9KGNGWD65215T7T41","updated":"2026-12-30T05:33:34.125852+00:00","included":["U8tghn"],"excluded":["S9ZS6C","SJPazY","UcpjR4","X79vh2","Y2tNE5","YunCMD"],"message_status":"draft"},
+{"campaign":"01MAXPQXDXZ9QQHB56VH0ZDNZA","audience_id":"01MAXPQXF901SHZ3PQXEW11DBN","updated":"2026-12-30T05:33:43.666494+00:00","included":["TTaKhy"],"excluded":["S9ZS6C","SJPazY","U8tghn","UcpjR4","X79vh2","Y2tNE5","YunCMD"],"message_status":"draft"},
+{"campaign":"01MAXPR5BQ9Z16W4X7NHRCA5FF","audience_id":"01MAXPR5CTR876XM0ZA0FWCQJT","updated":"2026-12-30T05:33:53.967003+00:00","included":["UjJM8F"],"excluded":["S9ZS6C","SJPazY","TTaKhy","U8tghn","UcpjR4","X79vh2","Y2tNE5","YunCMD"],"message_status":"draft"},
+{"campaign":"01M76YZTQNB5CDHE5YJA3SA5J7","audience_id":"01M76YZTRTP965P7R2T6N3DCZP","updated":"2026-12-30T05:34:01.602471+00:00","included":["RSFTCV"],"excluded":["S9ZS6C","SJPazY","UcpjR4","X79vh2","Y2tNE5","YunCMD"],"message_status":"draft"},
+{"campaign":"01M76YZVVHHKQE3FVHGGMNMWG5","audience_id":"01M76YZVX7B5CD0GWQV056PDEF","updated":"2026-12-30T05:34:13.001418+00:00","included":["RSFTCV"],"excluded":["S9ZS6C","SJPazY","UcpjR4","X79vh2","Y2tNE5","YunCMD"],"message_status":"draft"},
+{"campaign":"01MA35J4RF3MZ2MKKPF97FDXPH","note":"New fit — NOT edited; re-read shows audience updated timestamp unchanged 2026-12-30T05:11:01.509560+00:00 and identical included/excluded"}
+]}

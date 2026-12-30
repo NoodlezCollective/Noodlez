@@ -1,0 +1,121 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "YyJFb4",
+ "source": "get_flow_action read-back after phase2 update 2026-12-30",
+ "verified": true,
+ "definition": {
+  "data": {
+   "status": "manual",
+   "message": {
+    "template_id": "W9hK3W",
+    "id": "SyrY2Y",
+    "name": "XS1 \u2014 Make it a set of three",
+    "subject_line": "Make it a set of three",
+    "additional_filters": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-metric",
+         "metric_id": "XteH8d",
+         "measurement": "count",
+         "measurement_filter": {
+          "type": "numeric",
+          "operator": "equals",
+          "value": 0
+         },
+         "timeframe_filter": {
+          "type": "date",
+          "operator": "in-the-last",
+          "unit": "day",
+          "quantity": 45
+         },
+         "metric_filters": [
+          {
+           "property": "Total Discounts",
+           "filter": {
+            "type": "numeric",
+            "operator": "greater-than-or-equal",
+            "value": 20
+           }
+          }
+         ]
+        },
+        {
+         "type": "profile-metric",
+         "metric_id": "XteH8d",
+         "measurement": "sum",
+         "measurement_filter": {
+          "type": "numeric",
+          "operator": "greater-than",
+          "value": 30
+         },
+         "timeframe_filter": {
+          "type": "date",
+          "operator": "in-the-last",
+          "unit": "day",
+          "quantity": 45
+         },
+         "metric_filters": [
+          {
+           "property": "Total Discounts",
+           "filter": {
+            "type": "numeric",
+            "operator": "greater-than-or-equal",
+            "value": 20
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SJPazY"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SYGsqL"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "Yg46rB"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "S9ZS6C"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

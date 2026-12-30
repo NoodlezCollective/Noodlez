@@ -1,0 +1,101 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "V8dQMa",
+ "source": "get_flow_action live read 2026-12-30 before phase2 write",
+ "definition": {
+  "id": "130265043",
+  "type": "send-email",
+  "data": {
+   "message": {
+    "from_email": "info@thesculpstore.com",
+    "from_label": "TheSculpStore",
+    "reply_to_email": "info@thesculpstore.com",
+    "cc_email": null,
+    "bcc_email": null,
+    "subject_line": "One on. One in the wash. One spare.",
+    "preview_text": "Buy 2 selected bras, get the third free.",
+    "template_id": "SGLUE4",
+    "smart_sending_enabled": true,
+    "transactional": false,
+    "add_tracking_params": false,
+    "custom_tracking_params": null,
+    "additional_filters": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SJPazY"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-metric",
+         "metric_id": "XteH8d",
+         "measurement": "count",
+         "measurement_filter": {
+          "type": "numeric",
+          "operator": "equals",
+          "value": 0
+         },
+         "timeframe_filter": {
+          "type": "date",
+          "operator": "flow-start"
+         },
+         "metric_filters": null
+        },
+        {
+         "type": "profile-metric",
+         "metric_id": "XteH8d",
+         "measurement": "sum",
+         "measurement_filter": {
+          "type": "numeric",
+          "operator": "less-than-or-equal",
+          "value": 5
+         },
+         "timeframe_filter": {
+          "type": "date",
+          "operator": "flow-start"
+         },
+         "metric_filters": null
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-metric",
+         "metric_id": "XteH8d",
+         "measurement": "sum",
+         "measurement_filter": {
+          "type": "numeric",
+          "operator": "greater-than",
+          "value": 5
+         },
+         "timeframe_filter": {
+          "type": "date",
+          "operator": "in-the-last",
+          "unit": "day",
+          "quantity": 61
+         },
+         "metric_filters": null
+        }
+       ]
+      }
+     ]
+    },
+    "name": "WB3-B \u2014 Bras (60d)",
+    "id": "QUm39z"
+   },
+   "status": "draft"
+  },
+  "links": {
+   "next": null
+  }
+ }
+}

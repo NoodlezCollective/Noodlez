@@ -1,0 +1,54 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "Rv2Rsn",
+ "source": "get_flow_action read-back after phase2 update 2026-12-30",
+ "verified": true,
+ "definition": {
+  "data": {
+   "status": "live",
+   "message": {
+    "template_id": "Ug6muu",
+    "id": "ThsJWR",
+    "name": "WEL1 \u2014 Welcome",
+    "subject_line": "Welcome to SCULP. Your first delivery is on us.",
+    "additional_filters": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SJPazY"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "X79vh2"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "S9ZS6C"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "RATU2M",
+ "source": "get_flow_action read-back after phase2 update 2026-12-30",
+ "verified": true,
+ "definition": {
+  "data": {
+   "status": "live",
+   "message": {
+    "template_id": "VbKF3K",
+    "id": "TpjMxg",
+    "name": "R1 \u2014 How did we do",
+    "subject_line": "How did we do?",
+    "additional_filters": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SJPazY"
+         ]
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "S9ZS6C"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

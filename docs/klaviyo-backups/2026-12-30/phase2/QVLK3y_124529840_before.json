@@ -1,0 +1,59 @@
+{
+ "account": "QWzdRr / TheSculpStore",
+ "flow": "QVLK3y",
+ "source": "get_flow_action live read 2026-12-30 before phase2 write",
+ "definition": {
+  "id": "124529840",
+  "type": "send-email",
+  "data": {
+   "message": {
+    "from_email": "info@thesculpstore.com",
+    "from_label": "TheSculpStore",
+    "reply_to_email": "info@thesculpstore.com",
+    "cc_email": null,
+    "bcc_email": null,
+    "subject_line": "{% if person|lookup:'$country' == 'Ireland' %}\u20ac5{% elif person|lookup:'$country' == 'New Zealand' %}NZ$10{% elif person|lookup:'$country' == 'Australia' %}A$10{% else %}\u00a35{% endif %} off your basket",
+    "preview_text": "",
+    "template_id": "XutesR",
+    "smart_sending_enabled": false,
+    "transactional": false,
+    "add_tracking_params": true,
+    "custom_tracking_params": [
+     {
+      "param": "utm_source",
+      "value": "Klaviyo"
+     },
+     {
+      "param": "utm_medium",
+      "value": "{message_type}"
+     },
+     {
+      "param": "utm_campaign",
+      "value": "abandoned-checkout"
+     }
+    ],
+    "additional_filters": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-group-membership",
+         "is_member": false,
+         "group_ids": [
+          "SJPazY"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "name": "[REDACTED \u2014 full copy kept privately; re-read live]",
+    "id": "VG3kWn"
+   },
+   "status": "live"
+  },
+  "links": {
+   "next": null
+  }
+ }
+}
