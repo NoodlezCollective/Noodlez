@@ -160,7 +160,7 @@ Rules for every campaign:
 
 Before each campaign is built:
 - Check every product with a live UK/GBP request for availability, price and a working link, and confirm the images are original Crawleigh photography.
-- Back up templates, read back the saved version, send a Gmail test to mrldngc11@gmail.com, and get your approval.
+- Back up templates, read back the saved version, send a Gmail test to the approved test inbox, and get your approval.
 - Schedule only after your explicit approval.
 
 J2–J4 are **provisional**. Each will be confirmed, changed or replaced after the review of the campaign before it.
