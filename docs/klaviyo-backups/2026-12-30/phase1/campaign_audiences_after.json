@@ -1,0 +1,135 @@
+{
+ "captured": "2026-12-30T05:13Z readback",
+ "campaigns": [
+  {
+   "campaign_id": "01MA35J5YJX9T19V8D3KYEYD2D",
+   "name": "SCULP \u2014 New year, new routine \u2014 Activewear \u2014 Activewear interest 30d (Sat 2 Jan 10:00)",
+   "audience_id": "01MA35J602Y6CF772JW7QG5Z3M",
+   "message_id": "01MA35J62WBVT2MQJQBHF1GM27",
+   "message_status": "draft",
+   "included": [
+    "Ufd4YQ"
+   ],
+   "excluded": [
+    "S9ZS6C",
+    "SJPazY",
+    "TTaKhy",
+    "U8tghn",
+    "UcpjR4",
+    "UjJM8F",
+    "VZvsiP",
+    "X79vh2",
+    "Y2tNE5",
+    "YunCMD"
+   ]
+  },
+  {
+   "campaign_id": "01MAXPR5BQ9Z16W4X7NHRCA5FF",
+   "name": "Winback v3 catch-up \u2013 W1 \u2013 Mixed",
+   "audience_id": "01MAXPR5CTR876XM0ZA0FWCQJT",
+   "message_id": "01MAXPR5FX8M3B2ZBG28DW0SZP",
+   "message_status": "draft",
+   "included": [
+    "UjJM8F"
+   ],
+   "excluded": [
+    "S9ZS6C",
+    "SJPazY",
+    "TTaKhy",
+    "U8tghn",
+    "UcpjR4",
+    "X79vh2",
+    "Y2tNE5"
+   ]
+  },
+  {
+   "campaign_id": "01MAXPQXDXZ9QQHB56VH0ZDNZA",
+   "name": "Winback v3 catch-up \u2013 W1 \u2013 Shapewear",
+   "audience_id": "01MAXPQXF901SHZ3PQXEW11DBN",
+   "message_id": "01MAXPQXGK3DDXN9JNZ908HKVD",
+   "message_status": "draft",
+   "included": [
+    "TTaKhy"
+   ],
+   "excluded": [
+    "S9ZS6C",
+    "SJPazY",
+    "U8tghn",
+    "UcpjR4",
+    "X79vh2",
+    "Y2tNE5"
+   ]
+  },
+  {
+   "campaign_id": "01MAXPQNY08SV6DQH79SVBE45E",
+   "name": "Winback v3 catch-up \u2013 W1 \u2013 Bras",
+   "audience_id": "01MAXPQNZ9KGNGWD65215T7T41",
+   "message_id": "01MAXPQP1YX1SHBCKCTBK9AN0S",
+   "message_status": "draft",
+   "included": [
+    "U8tghn"
+   ],
+   "excluded": [
+    "S9ZS6C",
+    "SJPazY",
+    "UcpjR4",
+    "X79vh2",
+    "Y2tNE5"
+   ]
+  },
+  {
+   "campaign_id": "01MA35J4RF3MZ2MKKPF97FDXPH",
+   "name": "SCULP \u2014 New year, new fit \u2014 Shapewear \u2014 Engaged + recent shoppers, excl. activewear interest (Tue 29 Dec 10:00)",
+   "audience_id": "01MA35J4SQP8PB07QTRZQHZ9WH",
+   "message_id": "01MA35J4W7141BTWN8VYN6105Y",
+   "message_status": "draft",
+   "included": [
+    "RSFTCV",
+    "YmPEPY"
+   ],
+   "excluded": [
+    "S9ZS6C",
+    "SJPazY",
+    "UcpjR4",
+    "Ufd4YQ",
+    "X79vh2",
+    "Y2tNE5",
+    "YunCMD"
+   ]
+  },
+  {
+   "campaign_id": "01M76YZVVHHKQE3FVHGGMNMWG5",
+   "name": "DRAFT \u2014 SCULP 11 \u2014 New Year, new confidence (Wed 30 Dec 10:00 London, OPTIONAL) \u2014 v3 \u2014 DO NOT SCHEDULE",
+   "audience_id": "01M76YZVX7B5CD0GWQV056PDEF",
+   "message_id": "01M76YZVZTN00ZHX7YFSDTFRPG",
+   "message_status": "draft",
+   "included": [
+    "RSFTCV"
+   ],
+   "excluded": [
+    "S9ZS6C",
+    "SJPazY",
+    "UcpjR4",
+    "X79vh2",
+    "Y2tNE5"
+   ]
+  },
+  {
+   "campaign_id": "01M76YZTQNB5CDHE5YJA3SA5J7",
+   "name": "DRAFT \u2014 SCULP 10 \u2014 Boxing Day (Sat 26 Dec 10:00 London) \u2014 v3 \u2014 DO NOT SCHEDULE",
+   "audience_id": "01M76YZTRTP965P7R2T6N3DCZP",
+   "message_id": "01M76YZTTF87CZ4920N4YB78JP",
+   "message_status": "draft",
+   "included": [
+    "RSFTCV"
+   ],
+   "excluded": [
+    "S9ZS6C",
+    "SJPazY",
+    "UcpjR4",
+    "X79vh2",
+    "Y2tNE5"
+   ]
+  }
+ ]
+}
