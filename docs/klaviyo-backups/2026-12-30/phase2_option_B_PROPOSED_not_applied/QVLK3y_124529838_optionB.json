@@ -1,0 +1,43 @@
+{
+  "account": "QWzdRr / TheSculpStore",
+  "flow": "QVLK3y",
+  "source": "get_flow_action read-back after phase2 update 2026-12-30",
+  "verified": true,
+  "definition": {
+    "data": {
+      "status": "live",
+      "message": {
+        "template_id": "RRUJTp",
+        "id": "Y7uh5u",
+        "name": "AC2 — Abandoned checkout 22h — Your checkout is saved v5",
+        "subject_line": "Your checkout is saved",
+        "additional_filters": {
+          "condition_groups": [
+            {
+              "conditions": [
+                {
+                  "type": "profile-group-membership",
+                  "is_member": false,
+                  "group_ids": [
+                    "SJPazY"
+                  ]
+                }
+              ]
+            },
+            {
+              "conditions": [
+                {
+                  "type": "profile-group-membership",
+                  "is_member": false,
+                  "group_ids": [
+                    "S9ZS6C"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

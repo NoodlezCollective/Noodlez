@@ -1,0 +1,43 @@
+{
+  "account": "QWzdRr / TheSculpStore",
+  "flow": "Wbft4a",
+  "source": "get_flow_action read-back after phase2 update 2026-12-30",
+  "verified": true,
+  "definition": {
+    "data": {
+      "status": "live",
+      "message": {
+        "template_id": "WUFn3g",
+        "id": "UVdmNU",
+        "name": "ATC2 — Added to cart 24h — Still in your bag v2",
+        "subject_line": "Still in your bag",
+        "additional_filters": {
+          "condition_groups": [
+            {
+              "conditions": [
+                {
+                  "type": "profile-group-membership",
+                  "is_member": false,
+                  "group_ids": [
+                    "SJPazY"
+                  ]
+                }
+              ]
+            },
+            {
+              "conditions": [
+                {
+                  "type": "profile-group-membership",
+                  "is_member": false,
+                  "group_ids": [
+                    "S9ZS6C"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}
