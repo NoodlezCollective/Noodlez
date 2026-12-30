@@ -271,3 +271,17 @@ Proposed targeting (draft only, not applied):
 - The proposed "sale is ending" version was dropped: the site shows no end date (the countdown code is left over from Black Friday and ended 1 Dec).
 - Content claims are limited to free delivery (per the FAQ), 30-day returns, and Bundle & Save at 10% for 2 or more items (applied automatically). No deadlines, no 50% or 15% offers, no delivery dates.
 - Two Gmail tests were sent; the second carries the final preview text.
+
+---
+
+## Addendum 5: January strategy decision (30 Dec): adjusted plan A
+The approved baseline stays `january-2027-recovery-strategy.md`; that file is unedited. These adjustments apply on top of it:
+1. The campaign 09 review (1 Jan 19:15) is judged mainly on clicks, because campaign 10 overlaps it. Campaign 10 gets its own 72h review on 2 Jan at 19:15.
+2. J1 (Thu 7 Jan) is built by Mon 4 Jan for a Gmail test and approval.
+3. Checkout email upgrades move to 4–8 Jan, after the user's Gmail review.
+4. The welcome email 2/3 rebuild is brought forward, still pending WELCOME10 confirmation in Shopify.
+5. A/B tests are judged on clicks; orders are a sanity check only (samples too small).
+6. A January list-cleanup (sunset) step is added to protect deliverability: draft segment and proposal only, needs approval.
+7. J2–J4 are decided after each 72h review, not fixed.
+8. Fallback plan B (J1 and J3 only, flow-first) applies if both 09 and 10 show unsubscribes of 1% or more.
+9. Owner-side website trust items (outside email): the open-ended "Up to 50% off" banner, leftover countdown code, and product-page claims.
