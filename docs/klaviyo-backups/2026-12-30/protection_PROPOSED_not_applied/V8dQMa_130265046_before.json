@@ -1,0 +1,97 @@
+{
+ "_source": "get_flow read-only 30 Dec 2026 (definition field of flow V8dQMa)",
+ "id": "130265046",
+ "type": "send-email",
+ "data": {
+  "message": {
+   "from_email": "info@thesculpstore.com",
+   "from_label": "TheSculpStore",
+   "reply_to_email": "info@thesculpstore.com",
+   "cc_email": null,
+   "bcc_email": null,
+   "subject_line": "Complete what you started.",
+   "preview_text": "Add the pieces that go with your SCULP favourites.",
+   "template_id": "TfaGVh",
+   "smart_sending_enabled": true,
+   "transactional": false,
+   "add_tracking_params": false,
+   "custom_tracking_params": null,
+   "additional_filters": {
+    "condition_groups": [
+     {
+      "conditions": [
+       {
+        "type": "profile-group-membership",
+        "is_member": false,
+        "group_ids": [
+         "SJPazY"
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "XteH8d",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "equals",
+         "value": 0
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "flow-start"
+        },
+        "metric_filters": null
+       },
+       {
+        "type": "profile-metric",
+        "metric_id": "XteH8d",
+        "measurement": "sum",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "less-than-or-equal",
+         "value": 5
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "flow-start"
+        },
+        "metric_filters": null
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "XteH8d",
+        "measurement": "sum",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "greater-than",
+         "value": 5
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "in-the-last",
+         "unit": "day",
+         "quantity": 61
+        },
+        "metric_filters": null
+       }
+      ]
+     }
+    ]
+   },
+   "name": "WB3-C — Mixed (60d)",
+   "id": "RsJPqN"
+  },
+  "status": "draft"
+ },
+ "links": {
+  "next": null
+ }
+}

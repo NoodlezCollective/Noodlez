@@ -1,0 +1,252 @@
+{
+ "_status": "PROPOSED — NOT APPLIED",
+ "_date": "2026-12-30",
+ "actions": [
+  {
+   "flow": "QVLK3y",
+   "action_id": "124529836",
+   "email": "AC1",
+   "status": "live",
+   "existing_groups": 1,
+   "groups_added": [
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Checkout abandonment (promotional)"
+  },
+  {
+   "flow": "QVLK3y",
+   "action_id": "124529838",
+   "email": "AC2",
+   "status": "live",
+   "existing_groups": 1,
+   "groups_added": [
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Checkout abandonment (promotional)"
+  },
+  {
+   "flow": "QVLK3y",
+   "action_id": "124529840",
+   "email": "AC3",
+   "status": "live",
+   "existing_groups": 1,
+   "groups_added": [
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Checkout abandonment discount (promotional). Name field redacted in this file: re-read live before applying."
+  },
+  {
+   "flow": "U24xVC",
+   "action_id": "116526557",
+   "email": "AB1",
+   "status": "live",
+   "existing_groups": 1,
+   "groups_added": [
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Browse (promotional)"
+  },
+  {
+   "flow": "U24xVC",
+   "action_id": "116526559",
+   "email": "AB2",
+   "status": "live",
+   "existing_groups": 1,
+   "groups_added": [
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Browse (promotional)"
+  },
+  {
+   "flow": "Wbft4a",
+   "action_id": "116525689",
+   "email": "ATC1",
+   "status": "live",
+   "existing_groups": 1,
+   "groups_added": [
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Cart (promotional)"
+  },
+  {
+   "flow": "Wbft4a",
+   "action_id": "116525692",
+   "email": "ATC2",
+   "status": "live",
+   "existing_groups": 1,
+   "groups_added": [
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Cart (promotional)"
+  },
+  {
+   "flow": "Rv2Rsn",
+   "action_id": "116525657",
+   "email": "WEL1",
+   "status": "live",
+   "existing_groups": 0,
+   "groups_added": [
+    "SJPazY",
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Welcome (promotional). Currently no filter at all."
+  },
+  {
+   "flow": "Rv2Rsn",
+   "action_id": "116525659",
+   "email": "WEL2",
+   "status": "live",
+   "existing_groups": 1,
+   "groups_added": [
+    "SJPazY",
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Welcome (promotional). X79vh2 largely redundant with existing Placed Order = 0 since flow start; harmless."
+  },
+  {
+   "flow": "Rv2Rsn",
+   "action_id": "116525661",
+   "email": "WEL3",
+   "status": "live",
+   "existing_groups": 1,
+   "groups_added": [
+    "SJPazY",
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Welcome (promotional). Same as WEL2."
+  },
+  {
+   "flow": "Rm28YB",
+   "action_id": "129040607",
+   "email": "WB1",
+   "status": "live",
+   "existing_groups": 1,
+   "groups_added": [
+    "SJPazY",
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Winback (promotional). Currently has NO SJPazY exclusion."
+  },
+  {
+   "flow": "Rm28YB",
+   "action_id": "129040613",
+   "email": "WB2",
+   "status": "live",
+   "existing_groups": 1,
+   "groups_added": [
+    "SJPazY",
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Winback (promotional). Currently has NO SJPazY exclusion."
+  },
+  {
+   "flow": "RATU2M",
+   "action_id": "129040600",
+   "email": "R1",
+   "status": "live",
+   "existing_groups": 1,
+   "groups_added": [
+    "HOLD"
+   ],
+   "note": "Review request, triggered by Delivered Shipment. X79vh2 NOT added: the trigger itself means a delivery in the last 28 days, so X79vh2 can only match via SJPazY/Yg46rB, which is redundant."
+  },
+  {
+   "flow": "RATU2M",
+   "action_id": "129040603",
+   "email": "R2B",
+   "status": "live",
+   "existing_groups": 1,
+   "groups_added": [
+    "HOLD"
+   ],
+   "note": "Review request. Same reasoning as R1."
+  },
+  {
+   "flow": "YyJFb4",
+   "action_id": "129040594",
+   "email": "XS1",
+   "status": "manual",
+   "existing_groups": 4,
+   "groups_added": [
+    "HOLD"
+   ],
+   "note": "Cross-sell (manual). Triggered by Delivered Shipment + 14 days: X79vh2 redundant. Hold list only."
+  },
+  {
+   "flow": "SL2sGn",
+   "action_id": "116526562",
+   "email": "PP2",
+   "status": "manual",
+   "existing_groups": 1,
+   "groups_added": [
+    "HOLD"
+   ],
+   "note": "Cross-sell (manual). Delivered Shipment + 21 days: X79vh2 redundant."
+  },
+  {
+   "flow": "SL2sGn",
+   "action_id": "124162586",
+   "email": "PP2",
+   "status": "draft",
+   "existing_groups": 0,
+   "groups_added": [
+    "SJPazY",
+    "HOLD"
+   ],
+   "note": "Draft test branch with no filters. Optional."
+  },
+  {
+   "flow": "V8dQMa",
+   "action_id": "130265043",
+   "email": "WB3-B",
+   "status": "draft",
+   "existing_groups": 3,
+   "groups_added": [
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Draft winback v3."
+  },
+  {
+   "flow": "V8dQMa",
+   "action_id": "130265045",
+   "email": "WB3-A",
+   "status": "draft",
+   "existing_groups": 3,
+   "groups_added": [
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Draft winback v3."
+  },
+  {
+   "flow": "V8dQMa",
+   "action_id": "130265046",
+   "email": "WB3-C",
+   "status": "draft",
+   "existing_groups": 3,
+   "groups_added": [
+    "X79vh2",
+    "HOLD"
+   ],
+   "note": "Draft winback v3."
+  }
+ ],
+ "excluded_from_changes": {
+  "XsRdFz": "Order journey TRK0 118643698 / TRK2 118643700 — transactional tracking, never touch",
+  "VZcEFt": "Sunset / Re-engagement (manual) — list hygiene, not a sales promotion; filters would stop the suppression path",
+  "SW8a9s,V4JAHZ,Wm5pHw,UJQfVH,WjaYUD,UscutS,YrrSuu,VkNmKa": "Drafts marked do-not-activate / test — apply the same template before any future activation"
+ }
+}

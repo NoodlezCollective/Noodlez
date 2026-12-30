@@ -1,0 +1,55 @@
+{
+ "_source": "get_flow read-only 30 Dec 2026 (definition field of flow RATU2M)",
+ "id": "129040600",
+ "type": "send-email",
+ "data": {
+  "message": {
+   "from_email": "info@thesculpstore.com",
+   "from_label": "TheSculpStore",
+   "reply_to_email": "info@thesculpstore.com",
+   "cc_email": null,
+   "bcc_email": null,
+   "subject_line": "How did we do?",
+   "preview_text": "One tap, and it genuinely does get read.",
+   "template_id": "VbKF3K",
+   "smart_sending_enabled": true,
+   "transactional": false,
+   "add_tracking_params": true,
+   "custom_tracking_params": [
+    {
+     "param": "utm_source",
+     "value": "Klaviyo"
+    },
+    {
+     "param": "utm_medium",
+     "value": "{message_type}"
+    },
+    {
+     "param": "utm_campaign",
+     "value": "reviews"
+    }
+   ],
+   "additional_filters": {
+    "condition_groups": [
+     {
+      "conditions": [
+       {
+        "type": "profile-group-membership",
+        "is_member": false,
+        "group_ids": [
+         "SJPazY"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "name": "R1 — How did we do",
+   "id": "TpjMxg"
+  },
+  "status": "live"
+ },
+ "links": {
+  "next": "129040601"
+ }
+}

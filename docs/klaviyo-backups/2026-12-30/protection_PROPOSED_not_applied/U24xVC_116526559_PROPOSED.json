@@ -1,0 +1,79 @@
+{
+ "_source": "PROPOSED — NOT APPLIED. Built from the backup next to it. Only data.message.additional_filters changes; every existing group is kept and new groups are appended (groups are ANDed).",
+ "id": "116526559",
+ "type": "send-email",
+ "data": {
+  "message": {
+   "from_email": "info@thesculpstore.com",
+   "from_label": "TheSculpStore",
+   "reply_to_email": "info@thesculpstore.com",
+   "cc_email": null,
+   "bcc_email": null,
+   "subject_line": "Ready when you are",
+   "preview_text": "Add another piece and save up to 25%.",
+   "template_id": "RkRpn4",
+   "smart_sending_enabled": true,
+   "transactional": false,
+   "add_tracking_params": true,
+   "custom_tracking_params": [
+    {
+     "param": "utm_source",
+     "value": "Klaviyo"
+    },
+    {
+     "param": "utm_medium",
+     "value": "{message_type}"
+    },
+    {
+     "param": "utm_campaign",
+     "value": "browse-abandonment"
+    }
+   ],
+   "additional_filters": {
+    "condition_groups": [
+     {
+      "conditions": [
+       {
+        "type": "profile-group-membership",
+        "is_member": false,
+        "group_ids": [
+         "SJPazY"
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-group-membership",
+        "is_member": false,
+        "group_ids": [
+         "X79vh2"
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-group-membership",
+        "is_member": false,
+        "group_ids": [
+         "<HOLD_LIST_ID>"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "name": "AB2 — Browse abandonment 2",
+   "id": "RABBNw"
+  },
+  "status": "live"
+ },
+ "links": {
+  "next": null
+ },
+ "_note": "Browse (promotional)",
+ "_placeholder": "Replace <HOLD_LIST_ID> with the id of the approved 'HOLD — Order issue (promo exclusion)' list before use."
+}

@@ -1,0 +1,99 @@
+{
+ "_source": "PROPOSED — NOT APPLIED. Adds the hold list as an extra OR option in BOTH groups, so X79vh2 = (ordered in 28d AND no delivery in 28d) OR SJPazY OR Yg46rB OR HOLD. Every campaign and flow that already excludes X79vh2 then also excludes the hold list. Keep SJPazY in the definition until migration is signed off.",
+ "id": "X79vh2",
+ "name": "EXCL — Order not yet delivered (promo exclusion)",
+ "definition": {
+  "condition_groups": [
+   {
+    "conditions": [
+     {
+      "type": "profile-metric",
+      "metric_id": "XteH8d",
+      "measurement": "count",
+      "measurement_filter": {
+       "type": "numeric",
+       "operator": "greater-or-equal",
+       "value": 1
+      },
+      "timeframe_filter": {
+       "type": "date",
+       "operator": "in-the-last",
+       "unit": "day",
+       "quantity": 28
+      },
+      "metric_filters": null
+     },
+     {
+      "type": "profile-group-membership",
+      "is_member": true,
+      "group_ids": [
+       "SJPazY"
+      ],
+      "timeframe_filter": null
+     },
+     {
+      "type": "profile-group-membership",
+      "is_member": true,
+      "group_ids": [
+       "Yg46rB"
+      ],
+      "timeframe_filter": null
+     },
+     {
+      "type": "profile-group-membership",
+      "is_member": true,
+      "group_ids": [
+       "<HOLD_LIST_ID>"
+      ],
+      "timeframe_filter": null
+     }
+    ]
+   },
+   {
+    "conditions": [
+     {
+      "type": "profile-metric",
+      "metric_id": "QTUrUx",
+      "measurement": "count",
+      "measurement_filter": {
+       "type": "numeric",
+       "operator": "equals",
+       "value": 0
+      },
+      "timeframe_filter": {
+       "type": "date",
+       "operator": "in-the-last",
+       "unit": "day",
+       "quantity": 28
+      },
+      "metric_filters": null
+     },
+     {
+      "type": "profile-group-membership",
+      "is_member": true,
+      "group_ids": [
+       "SJPazY"
+      ],
+      "timeframe_filter": null
+     },
+     {
+      "type": "profile-group-membership",
+      "is_member": true,
+      "group_ids": [
+       "Yg46rB"
+      ],
+      "timeframe_filter": null
+     },
+     {
+      "type": "profile-group-membership",
+      "is_member": true,
+      "group_ids": [
+       "<HOLD_LIST_ID>"
+      ],
+      "timeframe_filter": null
+     }
+    ]
+   }
+  ]
+ }
+}

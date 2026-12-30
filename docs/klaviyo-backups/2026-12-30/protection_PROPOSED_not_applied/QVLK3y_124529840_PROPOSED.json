@@ -1,0 +1,79 @@
+{
+ "_source": "PROPOSED — NOT APPLIED. Built from the backup next to it. Only data.message.additional_filters changes; every existing group is kept and new groups are appended (groups are ANDed).",
+ "id": "124529840",
+ "type": "send-email",
+ "data": {
+  "message": {
+   "from_email": "info@thesculpstore.com",
+   "from_label": "TheSculpStore",
+   "reply_to_email": "info@thesculpstore.com",
+   "cc_email": null,
+   "bcc_email": null,
+   "subject_line": "{% if person|lookup:'$country' == 'Ireland' %}€5{% elif person|lookup:'$country' == 'New Zealand' %}NZ$10{% elif person|lookup:'$country' == 'Australia' %}A$10{% else %}£5{% endif %} off your basket",
+   "preview_text": "",
+   "template_id": "XutesR",
+   "smart_sending_enabled": false,
+   "transactional": false,
+   "add_tracking_params": true,
+   "custom_tracking_params": [
+    {
+     "param": "utm_source",
+     "value": "Klaviyo"
+    },
+    {
+     "param": "utm_medium",
+     "value": "{message_type}"
+    },
+    {
+     "param": "utm_campaign",
+     "value": "abandoned-checkout"
+    }
+   ],
+   "additional_filters": {
+    "condition_groups": [
+     {
+      "conditions": [
+       {
+        "type": "profile-group-membership",
+        "is_member": false,
+        "group_ids": [
+         "SJPazY"
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-group-membership",
+        "is_member": false,
+        "group_ids": [
+         "X79vh2"
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-group-membership",
+        "is_member": false,
+        "group_ids": [
+         "<HOLD_LIST_ID>"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "name": "AC3 — Abandoned checkout 46h — £5 off [CODE REDACTED]",
+   "id": "VG3kWn"
+  },
+  "status": "live"
+ },
+ "links": {
+  "next": null
+ },
+ "_note": "Checkout abandonment discount (promotional). Name field redacted in this file: re-read live before applying.",
+ "_placeholder": "Replace <HOLD_LIST_ID> with the id of the approved 'HOLD — Order issue (promo exclusion)' list before use."
+}

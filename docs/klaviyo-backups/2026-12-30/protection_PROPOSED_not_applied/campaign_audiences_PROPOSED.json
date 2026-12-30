@@ -1,0 +1,177 @@
+{
+ "_status": "PROPOSED — NOT APPLIED",
+ "_rule": "Add <HOLD_LIST_ID> to excluded on every draft/scheduled campaign. If segment_X79vh2_PROPOSED is approved this is belt-and-braces only. Never remove an existing exclusion.",
+ "campaigns": [
+  {
+   "campaign_id": "01MA35J5YJX9T19V8D3KYEYD2D",
+   "name": "New year, new routine (draft, 2 Jan 10:00)",
+   "included": [
+    "Ufd4YQ"
+   ],
+   "excluded_before": [
+    "SJPazY",
+    "TTaKhy",
+    "U8tghn",
+    "UcpjR4",
+    "UjJM8F",
+    "VZvsiP",
+    "X79vh2",
+    "YunCMD"
+   ],
+   "excluded_PROPOSED": [
+    "<HOLD_LIST_ID>",
+    "SJPazY",
+    "TTaKhy",
+    "U8tghn",
+    "UcpjR4",
+    "UjJM8F",
+    "VZvsiP",
+    "X79vh2",
+    "YunCMD"
+   ],
+   "flags": []
+  },
+  {
+   "campaign_id": "01MAXPR5BQ9Z16W4X7NHRCA5FF",
+   "name": "Winback v3 catch-up W1 Mixed (draft, 4 Jan 10:00)",
+   "included": [
+    "UjJM8F"
+   ],
+   "excluded_before": [
+    "SJPazY",
+    "TTaKhy",
+    "U8tghn",
+    "UcpjR4",
+    "X79vh2"
+   ],
+   "excluded_PROPOSED": [
+    "<HOLD_LIST_ID>",
+    "SJPazY",
+    "TTaKhy",
+    "U8tghn",
+    "UcpjR4",
+    "X79vh2"
+   ],
+   "flags": []
+  },
+  {
+   "campaign_id": "01MAXPQXDXZ9QQHB56VH0ZDNZA",
+   "name": "Winback v3 catch-up W1 Shapewear (draft, 4 Jan 10:00)",
+   "included": [
+    "TTaKhy"
+   ],
+   "excluded_before": [
+    "SJPazY",
+    "U8tghn",
+    "UcpjR4",
+    "X79vh2"
+   ],
+   "excluded_PROPOSED": [
+    "<HOLD_LIST_ID>",
+    "SJPazY",
+    "U8tghn",
+    "UcpjR4",
+    "X79vh2"
+   ],
+   "flags": []
+  },
+  {
+   "campaign_id": "01MAXPQNY08SV6DQH79SVBE45E",
+   "name": "Winback v3 catch-up W1 Bras (draft, 4 Jan 10:00)",
+   "included": [
+    "U8tghn"
+   ],
+   "excluded_before": [
+    "SJPazY",
+    "UcpjR4",
+    "X79vh2"
+   ],
+   "excluded_PROPOSED": [
+    "<HOLD_LIST_ID>",
+    "SJPazY",
+    "UcpjR4",
+    "X79vh2"
+   ],
+   "flags": []
+  },
+  {
+   "campaign_id": "01MA35J4RF3MZ2MKKPF97FDXPH",
+   "name": "New year, new fit (draft; stored send time 29 Dec has passed)",
+   "included": [
+    "RSFTCV",
+    "YmPEPY"
+   ],
+   "excluded_before": [
+    "SJPazY",
+    "UcpjR4",
+    "Ufd4YQ",
+    "X79vh2",
+    "YunCMD"
+   ],
+   "excluded_PROPOSED": [
+    "<HOLD_LIST_ID>",
+    "SJPazY",
+    "UcpjR4",
+    "Ufd4YQ",
+    "X79vh2",
+    "YunCMD"
+   ],
+   "flags": []
+  },
+  {
+   "campaign_id": "01M76YZTQNB5CDHE5YJA3SA5J7",
+   "name": "DRAFT SCULP 10 Boxing Day (DO NOT SCHEDULE)",
+   "included": [
+    "RSFTCV"
+   ],
+   "excluded_before": [
+    "SJPazY",
+    "X79vh2"
+   ],
+   "excluded_PROPOSED": [
+    "<HOLD_LIST_ID>",
+    "SJPazY",
+    "X79vh2"
+   ],
+   "flags": [
+    "missing UcpjR4 (sunset) exclusion: add if this draft is ever used"
+   ]
+  },
+  {
+   "campaign_id": "01M76YZVVHHKQE3FVHGGMNMWG5",
+   "name": "DRAFT SCULP 11 New Year (DO NOT SCHEDULE)",
+   "included": [
+    "RSFTCV"
+   ],
+   "excluded_before": [
+    "SJPazY",
+    "X79vh2"
+   ],
+   "excluded_PROPOSED": [
+    "<HOLD_LIST_ID>",
+    "SJPazY",
+    "X79vh2"
+   ],
+   "flags": [
+    "missing UcpjR4 (sunset) exclusion: add if this draft is ever used"
+   ]
+  },
+  {
+   "campaign_id": "01M6HB54N84T178JQZ3T7XFP9D",
+   "name": "Campaign Exclusion TEST DRAFT",
+   "included": [
+    "VWTsg9"
+   ],
+   "excluded_before": [
+    "UcpjR4"
+   ],
+   "excluded_PROPOSED": [
+    "<HOLD_LIST_ID>",
+    "UcpjR4"
+   ],
+   "flags": [
+    "missing X79vh2: add if ever used"
+   ]
+  }
+ ]
+}

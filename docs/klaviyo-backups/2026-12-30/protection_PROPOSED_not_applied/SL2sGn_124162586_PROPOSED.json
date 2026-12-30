@@ -1,0 +1,68 @@
+{
+ "_source": "PROPOSED — NOT APPLIED. Built from the backup next to it. Only data.message.additional_filters changes; every existing group is kept and new groups are appended (groups are ANDed).",
+ "id": "124162586",
+ "type": "send-email",
+ "data": {
+  "message": {
+   "from_email": "info@thesculpstore.com",
+   "from_label": "TheSculpStore",
+   "reply_to_email": "info@thesculpstore.com",
+   "cc_email": null,
+   "bcc_email": null,
+   "subject_line": "Complete the set",
+   "preview_text": "What goes with what.",
+   "template_id": "WRb4G3",
+   "smart_sending_enabled": true,
+   "transactional": false,
+   "add_tracking_params": true,
+   "custom_tracking_params": [
+    {
+     "param": "utm_source",
+     "value": "Klaviyo"
+    },
+    {
+     "param": "utm_medium",
+     "value": "{message_type}"
+    },
+    {
+     "param": "utm_campaign",
+     "value": "cross-sell"
+    }
+   ],
+   "additional_filters": {
+    "condition_groups": [
+     {
+      "conditions": [
+       {
+        "type": "profile-group-membership",
+        "is_member": false,
+        "group_ids": [
+         "SJPazY"
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-group-membership",
+        "is_member": false,
+        "group_ids": [
+         "<HOLD_LIST_ID>"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "name": "PP2 — Second colour — TEST.",
+   "id": "V4Kbby"
+  },
+  "status": "draft"
+ },
+ "links": {
+  "next": null
+ },
+ "_note": "Draft test branch with no filters. Optional.",
+ "_placeholder": "Replace <HOLD_LIST_ID> with the id of the approved 'HOLD — Order issue (promo exclusion)' list before use."
+}

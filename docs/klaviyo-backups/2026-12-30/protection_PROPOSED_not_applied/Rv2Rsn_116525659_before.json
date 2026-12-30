@@ -1,0 +1,63 @@
+{
+ "_source": "get_flow read-only 30 Dec 2026 (definition field of flow Rv2Rsn)",
+ "id": "116525659",
+ "type": "send-email",
+ "data": {
+  "message": {
+   "from_email": "info@thesculpstore.com",
+   "from_label": "TheSculpStore",
+   "reply_to_email": "info@thesculpstore.com",
+   "cc_email": null,
+   "bcc_email": null,
+   "subject_line": "How shapewear should actually fit",
+   "preview_text": "Snug, never squeezing. Plus your free delivery code, ready to tap.",
+   "template_id": "UwbQBf",
+   "smart_sending_enabled": false,
+   "transactional": false,
+   "add_tracking_params": true,
+   "custom_tracking_params": [
+    {
+     "param": "utm_source",
+     "value": "Klaviyo"
+    },
+    {
+     "param": "utm_medium",
+     "value": "{message_type}"
+    },
+    {
+     "param": "utm_campaign",
+     "value": "welcome"
+    }
+   ],
+   "additional_filters": {
+    "condition_groups": [
+     {
+      "conditions": [
+       {
+        "type": "profile-metric",
+        "metric_id": "XteH8d",
+        "measurement": "count",
+        "measurement_filter": {
+         "type": "numeric",
+         "operator": "equals",
+         "value": 0
+        },
+        "timeframe_filter": {
+         "type": "date",
+         "operator": "flow-start"
+        },
+        "metric_filters": null
+       }
+      ]
+     }
+    ]
+   },
+   "name": "WEL2 — How it should feel v3",
+   "id": "SErGke"
+  },
+  "status": "live"
+ },
+ "links": {
+  "next": "116525660"
+ }
+}

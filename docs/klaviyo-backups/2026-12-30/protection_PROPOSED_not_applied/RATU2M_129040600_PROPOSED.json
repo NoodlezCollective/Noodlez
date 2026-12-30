@@ -1,0 +1,68 @@
+{
+ "_source": "PROPOSED — NOT APPLIED. Built from the backup next to it. Only data.message.additional_filters changes; every existing group is kept and new groups are appended (groups are ANDed).",
+ "id": "129040600",
+ "type": "send-email",
+ "data": {
+  "message": {
+   "from_email": "info@thesculpstore.com",
+   "from_label": "TheSculpStore",
+   "reply_to_email": "info@thesculpstore.com",
+   "cc_email": null,
+   "bcc_email": null,
+   "subject_line": "How did we do?",
+   "preview_text": "One tap, and it genuinely does get read.",
+   "template_id": "VbKF3K",
+   "smart_sending_enabled": true,
+   "transactional": false,
+   "add_tracking_params": true,
+   "custom_tracking_params": [
+    {
+     "param": "utm_source",
+     "value": "Klaviyo"
+    },
+    {
+     "param": "utm_medium",
+     "value": "{message_type}"
+    },
+    {
+     "param": "utm_campaign",
+     "value": "reviews"
+    }
+   ],
+   "additional_filters": {
+    "condition_groups": [
+     {
+      "conditions": [
+       {
+        "type": "profile-group-membership",
+        "is_member": false,
+        "group_ids": [
+         "SJPazY"
+        ]
+       }
+      ]
+     },
+     {
+      "conditions": [
+       {
+        "type": "profile-group-membership",
+        "is_member": false,
+        "group_ids": [
+         "<HOLD_LIST_ID>"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "name": "R1 — How did we do",
+   "id": "TpjMxg"
+  },
+  "status": "live"
+ },
+ "links": {
+  "next": "129040601"
+ },
+ "_note": "Review request, triggered by Delivered Shipment. X79vh2 NOT added: the trigger itself means a delivery in the last 28 days, so X79vh2 can only match via SJPazY/Yg46rB, which is redundant.",
+ "_placeholder": "Replace <HOLD_LIST_ID> with the id of the approved 'HOLD — Order issue (promo exclusion)' list before use."
+}
