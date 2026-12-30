@@ -240,3 +240,22 @@ Proposed targeting (draft only, not applied):
 **Browse re-entry: staged, needs approval**
 - XMZW5u `reentry_criteria` changes from 14 to 30 days. Nothing else in the flow changes.
 - 90-day history: this would have excluded 26 re-entries; those re-entries had 0 attributed orders.
+
+---
+
+## Addendum 3: activation, 30 Dec ~01:26 UTC
+
+**Popup: live**
+- 01:24 UTC: Tk5rE4 unpublished (now draft; kept for rollback). 01:26 UTC: V5Z73E published (live version 30660695).
+- Check afterwards: V5Z73E is the only live form in the account.
+- Rollback: republish Tk5rE4 (its draft version 28353018 has the same content and homepage-only targeting), then unpublish V5Z73E.
+- Verified: the Klaviyo onsite script (company VXSrV6) loads on homepage, collection, product and cart pages.
+- Verified: a URL-rule simulation shows it on home, locale homepages, products and collections, and hides it on parcelpanel, cart, checkout, policies, account, FAQ and search pages.
+- Verified: list UP4R5A still triggers the live welcome flow WVjBYy.
+- Not verified: a real desktop/mobile render in a browser. This environment cannot load static.klaviyo.com, so a manual check on a phone and a desktop is needed.
+- Monitoring: +24h 31 Dec, +48h 1 Jan, +72h 2 Jan (01:30 UTC each).
+
+**Browse re-entry: not applied**
+- The Klaviyo API/MCP can only change a flow's status, not its re-entry setting. The flow is unchanged (14 days).
+- Manual step in the Klaviyo UI: Flows → "Claude - Browse abandonment" → Trigger → Re-entry: change 14 to 30 days. Nothing else changes.
+- Monitoring: +7d 6 Jan, +14d 13 Jan, +30d 29 Jan. Each check first confirms that re-entry is 30 days.
