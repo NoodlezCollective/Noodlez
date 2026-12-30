@@ -261,3 +261,13 @@ Proposed targeting (draft only, not applied):
 - Monitoring: +7d 6 Jan, +14d 13 Jan, +30d 29 Jan. Each check first confirms that re-entry is 30 days.
 
 **Browse re-entry: applied (30 Dec, manually in the Klaviyo UI).** Verified through the API: XMZW5u `reentry_criteria` = 30 days. Trigger, filters, emails, templates and the 2h/1d/3d delays are unchanged; the flow is still live. Monitoring on 6, 13 and 29 Jan.
+
+---
+
+## Addendum 4: campaign 10, New Year thank-you (scheduled 30 Dec 19:00 UK)
+- Campaign 01MB2AMN8M09PWYX0XW073PCNE, template copy Xvzx2F (source TGQZ84). Status: scheduled for 2026-12-30 19:00 UTC/UK.
+- Subject: "Happy New Year from Craw-leigh 🥂". Preview: "Thank you for a wonderful year. Wishing you a warm start to the new season."
+- Audience: same as 09. List VB4nKJ, excluding RbTymS, TcR6Bf, WzqGSf and XkRVCd. Smart Sending on.
+- The proposed "sale is ending" version was dropped: the site shows no end date (the countdown code is left over from Black Friday and ended 1 Dec).
+- Content claims are limited to free delivery (per the FAQ), 30-day returns, and Bundle & Save at 10% for 2 or more items (applied automatically). No deadlines, no 50% or 15% offers, no delivery dates.
+- Two Gmail tests were sent; the second carries the final preview text.
