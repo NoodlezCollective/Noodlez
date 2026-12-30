@@ -12,6 +12,7 @@ These files are the permanent reference for future Crawleigh email work.
 | [live-email-audit-2026-12-29.md](live-email-audit-2026-12-29.md) | One-pass audit of all live emails (28–29 Dec 2026): fixes applied, footer finding, items awaiting approval, international/WELCOME10 findings. |
 | [sales-audit-2026-12-30.md](sales-audit-2026-12-30.md) | Why December campaigns produced almost no sales: store-wide traffic and order collapse, email share, campaign diagnostics, confirmed vs assumed causes. |
 | [january-2027-recovery-strategy.md](january-2027-recovery-strategy.md) | January 2027 email recovery plan: journey audit, campaign review, popup audit, flow priorities, weekly campaign calendar, targets, review process and timeline. |
+| [january-execution-2026-12-30.md](january-execution-2026-12-30.md) | 30 Dec execution log: LOW ROAS investigation, live preview-text change, 11 draft templates with IDs, J1 prep, popup and browse proposals, external dependencies, approvals needed. |
 
 Rules for anyone editing these files:
 - Aggregate figures only. Never add profile IDs, email addresses or other customer data.

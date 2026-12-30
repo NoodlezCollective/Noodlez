@@ -1,0 +1,150 @@
+# Crawleigh January recovery — execution log, 30 Dec 2026
+
+Klaviyo account VXSrV6 (Craw-leigh, craw-leigh.com, Europe/London), confirmed before every change.
+Scope: the approved January recovery plan (`january-2027-recovery-strategy.md`). Shopify was not touched. Nobody was contacted.
+Every new piece of work below is a **draft template not attached to any flow or campaign**, unless it is marked LIVE.
+
+## 1. LOW ROAS notes: investigation (priority 1)
+
+**Question:** can the internal ad notes in product titles (e.g. "[LOW ROAS 23-11 …]") reach a customer through a live email or a dynamic product block?
+
+| Source checked | Result |
+|---|---|
+| Klaviyo catalog | 888 items carry a "ROAS" or "CVR" note in the title. All of them are unpublished on the storefront (their product `.js` returns 404). |
+| Viewed Product, Added to Cart, Lasso Checkout Started, Placed Order (1 Nov – 30 Dec) | 0 events with a note in the product name fields that live emails use |
+| Fulfilled Order, Ordered Product | 0 |
+| Delivered Shipment | 211 of 2,019 events have the note in `line_items[].product.title` only. `line_items[].title`, the field shown to customers, has 0 matches. |
+| Live flow templates (all flows) and the campaign 09 HTML | No "ROAS"/"CVR" text |
+| Dynamic fields used by live templates | Browse: `event.Name`. Cart: `event['Product Name']`. Checkout: `event.cart_items[].name`. Post-purchase (Rwpvcd, Y63eEM): `event.extra.fulfillment.line_items.0.title`. None of them reads `product.title` or catalog titles. |
+
+**Conclusion:** no customer-facing exposure was found.
+
+**Remaining risk:**
+- A future block that uses `line_items[].product.title`, or a catalog/feed block, would show the notes.
+- The rule from now on: dynamic product blocks must use the event's line-item title or name, never `product.title` or catalog titles.
+- The real fix sits outside Klaviyo: the store owner cleans the Shopify titles (section 6).
+
+The affected products with the most orders are a one-shoulder satin maxi dress, a strapless corset maxi and a halter sequin mini.
+
+## 2. Live change made today (approved)
+
+| ID | What | Change | Unchanged and verified |
+|---|---|---|---|
+| XaYTsR (flow action 114449642), Browse email 2 | Preview text | "…Explore our winter favourites." → "Still thinking about it? Explore our winter pieces." | Subject, template TuUdZs, filters, Smart Sending, tracking and live status were re-read after the update. A backup of the previous settings is kept in the session scratchpad. |
+
+## 3. Draft templates created today (none in any flow)
+
+| ID | Replaces (live) | What changed |
+|---|---|---|
+| **Sz5ECU** | Checkout 2, YyYfiH / VVDzQD | Redesign: the first cart item is the hero (image, name, price), then an "Also in your bag" list, one "Return to checkout" CTA, a trust strip and a sizing help panel |
+| **WqZGLL** | Checkout 3 (currently a draft, TZaEbp) | Rebuild: cart list of up to 3 items, then Q&A panels for size chart, delivery (free, with shipping confirmation and tracking where available, linked to the shipping policy) and returns (30 days, linked to the refund policy), and the CTA |
+| **UQdk8v** | Welcome 2, Yr8Leg | Best-selling women's sherpa coat hero at £59.95, a two-up of the men's puffer and the cable-knit cardigan, a "Finding your fit" panel and a trust strip |
+| **RD66Jk** | Welcome 3, TvBDCE | WELCOME10 reminder ("10% off. One use per customer." No expiry and no first-order claim), the best-selling coat and a men's link |
+| **U6U32S** | Order journey "Packed", UHghRf | Order information only. Removed the promo banner, "Before you forget", the Buy 2–5+ tiers, "Most often bought together" and "Add to your order". Kept the status, progress bar, tracking button and tracking note. Added the footer fix. |
+| **XxFMrL** | Order journey "Nearly there", U6ffeC | The same removals plus "Pairs with" and the second "Add to your order". Kept the returns-portal block. Added the footer fix. |
+| **XAThEZ** | Checkout 1, TJMZ3C | Footer fix only: Preferences link and `{{ organization.name }}, {{ organization.full_address }}` |
+| **UpL4gQ** | Browse 1, TNPZkE | Footer fix only |
+| **ThyHCd** | Browse 3, Wn7G4p | Footer fix only |
+| **QNF3er** | Campaign J1, variant A | Best-selling women's longline sherpa coat (data-backed: the top-selling product this winter) |
+| **WqqGFT** | Campaign J1, variant B | Men's hooded quilted puffer, for men's-product viewers |
+
+**Checks done on every draft:**
+- It renders through the Klaviyo render API. The order-journey drafts need `person.locale` and `fulfillments` in the context; the live UHghRf fails the same way without them.
+- Product images come from the store's own CDN (HTTP 200) and were checked by eye against the product.
+- Prices and sizes were read from the live product pages on 30 Dec. Only the current price is shown, with no compare-at or strike-through price.
+- There are no discounts other than WELCOME10 on the welcome emails, no delivery dates, no urgency, no reviews and no customer counts.
+
+**Rule for the footer address:** the drafts use Klaviyo's organisation fields, so no address is hard-coded.
+
+**Address verification:**
+- The site's legal pages (contact, terms, privacy, refund, about) name **SLCollective Limited, Office 3906, 39th [floor] The Center, 99 Queen's Road Central, Central, Hong Kong**.
+- The Klaviyo account address (Office 3906, 99 Queen's Road Central, Central, Hong Kong Island) matches it.
+- Klaviyo leaves out "The Center" and the legal entity name. Whether to add them is the owner's call (section 6).
+
+**Flagged in the existing live copy (not changed):**
+- UHghRf: "it usually arrives in around 2 weeks from dispatch"
+- U6ffeC: "We'll email you on the morning it goes out for delivery"
+
+Both read as delivery promises. Drafts U6U32S and XxFMrL keep these lines word for word until the owner decides.
+
+## 4. J1 campaign (Thu 7 Jan): prepared, not created as a campaign
+
+- Templates: QNF3er (A, women's coat) and WqqGFT (B, men's puffer).
+- **Subject line ideas** (pick at approval):
+  - A: "Our best-selling coat this winter"
+  - B: "The hooded puffer for cold, windy days"
+- **Audience:** built on send day under `AUDIENCE_QUALIFICATION_STANDARD.md`:
+  - who: viewed or added a coat or jacket in the last 60 days with no coat bought, plus engaged in the last 30 days and never bought;
+  - routing: men's-product viewers get B and everyone else gets A;
+  - exclusions: the four standing exclusion segments, plus anyone who ordered in the last 14 days or got a post-purchase or browse email in the last 48 hours.
+- **Not created yet, on purpose:**
+  - The campaign object and its static list wait for the campaign 09 72-hour review (reminder set for 1 Jan, 19:15 UK). That review can change the audience rules, per strategy section 7.
+  - Nothing will be scheduled without approval and a passing Gmail test.
+- **Before sending:** recheck the price (£59.95), stock and sizes on the day.
+
+## 5. Popup and browse frequency: proposals only (need approval)
+
+### Popup Tk5rE4 (live version 30560813)
+
+**Current settings, read today:**
+- shows to unidentified visitors only;
+- **homepage only** (product pages blocked);
+- 10-second delay;
+- shown again 5 days after a close or submit;
+- no teaser.
+
+| # | Proposal | Why |
+|---|---|---|
+| P1 | Also show on `/collections/*` (keep product pages blocked) | Assumed, not verified: most paid traffic lands on collection and product pages, so the homepage-only rule likely hides the form from most visitors. Check the landing-page split in Shopify analytics first. |
+| P2 | Trigger at 20 seconds **or** 40% scroll, instead of a flat 10 seconds | Shows to engaged visitors only. It targets the 85% close rate. |
+| P3 | Add a minimised "10% off" teaser tab after a close | Recovers people who close it but would sign up later |
+| P4 | Show again after 14 days instead of 5 | Lowers repeat interruptions for people who closed it |
+
+Keep the offer as it is (10%, WELCOME10). The discount strategy is the owner's call.
+
+**Ways to apply it:**
+- build a new draft form version and A/B test it against the live version, which keeps a backup; or
+- edit the live version.
+
+Both are form edits that need approval. **Target:** submit rate of 4% or more, up from 3.0%.
+
+### Browse abandonment XMZW5u (live)
+
+**Current setup:**
+- Email 1 after 2 hours.
+- Email 2 (XaYTsR) 1 day later.
+- The FAQ email 3 days after that.
+- Re-entry every 14 days.
+- Email 2 had unsubscribes of 1.7–2.7%.
+
+| # | Proposal | Why |
+|---|---|---|
+| B1 | Delay before email 2: 1 day → 2 days | Two emails within about 26 hours of one product view feels like pressure |
+| B2 | Add an email 2 filter: no Placed Order since the flow started (keep the existing filters) | Belt and braces: a buyer should never get the next email |
+| B3 | Flow re-entry: 14 days → 30 days | Frequent browsers currently get the full series twice a month |
+| B4 | Watch for 14 days | Target: email 2 unsubscribes under 1% |
+
+These are live-flow edits and need approval. Each one would be made with the full action definition, preserving the existing filters and status, and read back afterwards.
+
+## 6. External dependencies (outside email; owner action)
+
+The email work goes ahead without waiting for these.
+
+| # | Issue | Owner | Effect on email |
+|---|---|---|---|
+| E1 | Ad spend dropped from 14 Dec (sessions and new sign-ups fell) | Ads / owner | Fewer new browsers, carts and sign-ups feeding the flows |
+| E2 | Unverified product-page claims (see the sales audit) | Store owner | Emails avoid repeating them, but the landing pages still carry them |
+| E3 | "[LOW ROAS …]" notes in Shopify product titles (888 items, all unpublished) | Store owner | No email exposure today (section 1). Clean them before any product is republished or any catalog/feed block is used. |
+| E4 | GBP-only checkout, with about 24–30% of product views from non-UK visitors | Store owner | Limits conversion from EU traffic. The emails are English only. |
+| E5 | The address wording on the site ("39th The Center" probably needs "Floor") and the Klaviyo organisation address (no "The Center" or legal name) | Store owner | The footers use the Klaviyo organisation fields. Correct the account address in Klaviyo settings if the owner confirms the full form. |
+
+## 7. Approvals needed (one by one)
+
+1. Swap Sz5ECU into checkout email 2 (YyYfiH).
+2. Put WqZGLL into checkout email 3 and set it live.
+3. Swap UQdk8v and RD66Jk into Welcome emails 2 and 3.
+4. Swap U6U32S and XxFMrL into the order-journey flow.
+5. Apply the footer fixes (XAThEZ, UpL4gQ, ThyHCd) to checkout 1, browse 1 and browse 3.
+6. Delivery-promise lines in UHghRf and U6ffeC: keep, soften or remove.
+7. Popup P1–P4 and browse B1–B3.
+8. Gmail tests (to the approved test address only), then build J1 after the 72-hour review.
