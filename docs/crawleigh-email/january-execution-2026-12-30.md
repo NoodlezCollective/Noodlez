@@ -299,3 +299,20 @@ Approved by the user. These are added alongside the Thursday main sends. All are
 - Frequency guard: a new segment excluding anyone who got 2 or more campaigns in the previous 5 days. It's built and tested before M1 and applied to every January send. Limit: at most 2 campaigns per person in any 6 days.
 - Plan B: if it's triggered (09 and 10 both have unsubscribes of 1% or more), M1-M3 are dropped first.
 - The January strategy document is unchanged.
+
+## Addendum 7 (2 Jan): popup V5Z73E, final 72-hour check
+
+This was a read-only check and nothing was changed. V5Z73E is the only live form, and Tk5rE4 is still a draft, kept for rollback.
+
+| Day (UK) | Views | Sign-ups | Sign-up rate |
+|---|---|---|---|
+| Wed 30 Dec | 255 | 3 | 1.18% |
+| Thu 31 Dec | 206 | 7 | 3.40% |
+| Fri 1 Jan | 254 | 5 | 1.97% |
+| **3 days** | **715 (about 238/day)** | **15** | **2.10%** |
+
+(Another 17 views and 0 sign-ups came early on 2 Jan, up to 01:30.)
+
+- Baselines: the old version 28353063 got 3.72% from about 160-340 views a day. The homepage-only version 30560813 got 1.27% from about 15-35 views a day.
+- Welcome flow WVjBYy: email 1 reached 15 recipients, matching the 15 sign-ups, and email 2 reached 4. One order worth £42.61 was credited to welcome email 1.
+- Verdict: **keep** the new popup. Views are back at the old level, and the sign-up rate is above the homepage-only version but below the old 3.72%. With only 15 sign-ups, the gap isn't conclusive yet. After a 7-day check, a single adjustment could be proposed for approval, such as the delay timing.
