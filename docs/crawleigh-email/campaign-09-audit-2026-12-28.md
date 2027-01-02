@@ -162,3 +162,24 @@ Also in the report: TGrCSn (now set to manual) and UV7yht (now in draft) still s
 2. Review the content and timing of post-purchase message VD4Z4g.
 3. Extend the bot and typo-domain filter to abandoned-checkout emails 3 and 4 (item B2 in the action plan).
 4. Turn on address validation in Lasso checkout, which needs Justin (item B4).
+
+## 29 Dec recheck (10:13 UTC)
+
+**Campaign status:** scheduled for 29 Dec 19:00 UK, at the user's approval. Before scheduling, the copy was corrected:
+- subject "Winter Looks. Bundle & Save."
+- only the 10% tier shown
+- "sale", "favourites", "eligible" and "tracked" wording removed
+- pre-change backup kept as template WWBRHb
+
+I did not refresh the audience list VB4nKJ, because doing so would change the audience the user approved.
+
+**Website claims (read-only, UK/GBP).** All five are still live on the 4 product pages:
+- "Save 50%" against the compare-at price
+- "Ends today"
+- "Almost sold out", although every variant is available
+- "4.8 · 6500 reviews", hard-coded (`data-cr-manual-count="6500"`)
+- "Order before midnight · Ships next day", which contradicts the shipping policy
+
+The site-wide bar "Winter Sale · Up to 50% off · Ends in 00h 00m 00s" is also still shown on the home and best-sellers pages.
+
+**Recommendation:** HOLD under the 28 Dec rule. The email itself is accurate, but it sends recipients to pages carrying these claims. The decision to unschedule or send is the user's.
